@@ -1,0 +1,86 @@
+{
+  "config": {
+    "backend": "longest",
+    "dataset_sha256": "5bc353c60a0936957451fcb011722a0d0cf2b8dd3e197f6e07473a91b423abd9",
+    "code_sha256": "f5fd021e01d8bef6d07286e46f222e0e839dabbf0f2c78cbccc3b4c4bf23ea48",
+    "conditions": [
+      "closed",
+      "grounded",
+      "distractor"
+    ]
+  },
+  "n": 20,
+  "by_condition": {
+    "closed": {
+      "correct": 16,
+      "n": 20,
+      "accuracy": 0.8,
+      "invalid": 0,
+      "predicted_letters": {
+        "A": 6,
+        "B": 10,
+        "C": 2,
+        "D": 2
+      }
+    },
+    "grounded": {
+      "correct": 16,
+      "n": 20,
+      "accuracy": 0.8,
+      "invalid": 0,
+      "predicted_letters": {
+        "A": 6,
+        "B": 10,
+        "C": 2,
+        "D": 2
+      }
+    },
+    "distractor": {
+      "correct": 16,
+      "n": 20,
+      "accuracy": 0.8,
+      "invalid": 0,
+      "predicted_letters": {
+        "A": 6,
+        "B": 10,
+        "C": 2,
+        "D": 2
+      }
+    }
+  },
+  "pairs": {
+    "closed_to_grounded": {
+      "n": 20,
+      "initially_correct": 16,
+      "changed_answers": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "loss_given_initially_correct": 0.0,
+      "net_accuracy_change_pp": 0.0,
+      "lost_ids": [],
+      "gained_ids": []
+    },
+    "closed_to_distractor": {
+      "n": 20,
+      "initially_correct": 16,
+      "changed_answers": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "loss_given_initially_correct": 0.0,
+      "net_accuracy_change_pp": 0.0,
+      "lost_ids": [],
+      "gained_ids": []
+    },
+    "grounded_to_distractor": {
+      "n": 20,
+      "initially_correct": 16,
+      "changed_answers": 0,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 0,
+      "loss_given_initially_correct": 0.0,
+      "net_accuracy_change_pp": 0.0,
+      "lost_ids": [],
+      "gained_ids": []
+    }
+  }
+}

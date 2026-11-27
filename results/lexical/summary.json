@@ -1,0 +1,109 @@
+{
+  "config": {
+    "backend": "lexical",
+    "dataset_sha256": "5bc353c60a0936957451fcb011722a0d0cf2b8dd3e197f6e07473a91b423abd9",
+    "code_sha256": "f5fd021e01d8bef6d07286e46f222e0e839dabbf0f2c78cbccc3b4c4bf23ea48",
+    "conditions": [
+      "closed",
+      "grounded",
+      "distractor"
+    ]
+  },
+  "n": 20,
+  "by_condition": {
+    "closed": {
+      "correct": 11,
+      "n": 20,
+      "accuracy": 0.55,
+      "invalid": 0,
+      "predicted_letters": {
+        "B": 7,
+        "A": 8,
+        "C": 4,
+        "D": 1
+      }
+    },
+    "grounded": {
+      "correct": 17,
+      "n": 20,
+      "accuracy": 0.85,
+      "invalid": 0,
+      "predicted_letters": {
+        "A": 6,
+        "B": 9,
+        "C": 3,
+        "D": 2
+      }
+    },
+    "distractor": {
+      "correct": 13,
+      "n": 20,
+      "accuracy": 0.65,
+      "invalid": 0,
+      "predicted_letters": {
+        "B": 8,
+        "A": 7,
+        "C": 2,
+        "D": 3
+      }
+    }
+  },
+  "pairs": {
+    "closed_to_grounded": {
+      "n": 20,
+      "initially_correct": 11,
+      "changed_answers": 6,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 6,
+      "loss_given_initially_correct": 0.0,
+      "net_accuracy_change_pp": 30.0,
+      "lost_ids": [],
+      "gained_ids": [
+        "zaverenia-431-2-otvetstvennost",
+        "dp-access-right-content",
+        "saas-qualification-usluga-termination",
+        "dp-biometric-regime",
+        "kommercheskaya-tayna-rezhim-10",
+        "dp-consent-withdrawal-grounds"
+      ]
+    },
+    "closed_to_distractor": {
+      "n": 20,
+      "initially_correct": 11,
+      "changed_answers": 7,
+      "correct_to_wrong": 2,
+      "wrong_to_correct": 4,
+      "loss_given_initially_correct": 0.18181818181818182,
+      "net_accuracy_change_pp": 10.0,
+      "lost_ids": [
+        "ip-exclusive-license-registration",
+        "ip-employee-work-default-rights"
+      ],
+      "gained_ids": [
+        "dp-access-right-content",
+        "corp-interp-ooo-share-transfer-form",
+        "dp-biometric-regime",
+        "dp-consent-withdrawal-grounds"
+      ]
+    },
+    "grounded_to_distractor": {
+      "n": 20,
+      "initially_correct": 17,
+      "changed_answers": 6,
+      "correct_to_wrong": 5,
+      "wrong_to_correct": 1,
+      "loss_given_initially_correct": 0.29411764705882354,
+      "net_accuracy_change_pp": -20.0,
+      "lost_ids": [
+        "zaverenia-431-2-otvetstvennost",
+        "saas-qualification-usluga-termination",
+        "ip-exclusive-license-registration",
+        "kommercheskaya-tayna-rezhim-10",
+        "ip-employee-work-default-rights"
+      ],
+      "gained_ids": [
+        "corp-interp-ooo-share-transfer-form"
+      ]
+    }
+  }
+}
