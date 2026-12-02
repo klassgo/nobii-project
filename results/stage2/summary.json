@@ -1,0 +1,363 @@
+{
+  "actual": {
+    "calls": 337,
+    "input": 130392,
+    "output": 24061,
+    "tokens": 154453,
+    "usd_offpeak": 0.03012,
+    "usd_peak": 0.06024
+  },
+  "conditions": {
+    "good": {
+      "closed": {
+        "correct": 24,
+        "gains_vs_direct": 2,
+        "losses_vs_direct": 5,
+        "gains_vs_closed": 0,
+        "losses_vs_closed": 0,
+        "calls": 30,
+        "input": 4500,
+        "output": 196,
+        "tokens": 4696,
+        "usd_offpeak": 0.000793,
+        "usd_peak": 0.001585,
+        "median_seconds": 0.89,
+        "mean_partial_score": 0.9056
+      },
+      "direct": {
+        "correct": 27,
+        "gains_vs_direct": 0,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 5,
+        "losses_vs_closed": 2,
+        "calls": 30,
+        "input": 11239,
+        "output": 190,
+        "tokens": 11429,
+        "usd_offpeak": 0.001442,
+        "usd_peak": 0.002885,
+        "median_seconds": 0.86,
+        "mean_partial_score": 0.9778
+      },
+      "instruction": {
+        "correct": 27,
+        "gains_vs_direct": 0,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 5,
+        "losses_vs_closed": 2,
+        "calls": 30,
+        "input": 12619,
+        "output": 208,
+        "tokens": 12827,
+        "usd_offpeak": 0.002018,
+        "usd_peak": 0.004035,
+        "median_seconds": 0.87,
+        "mean_partial_score": 0.963
+      },
+      "simple": {
+        "correct": 27,
+        "gains_vs_direct": 0,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 5,
+        "losses_vs_closed": 2,
+        "calls": 60,
+        "input": 22058,
+        "output": 340,
+        "tokens": 22398,
+        "usd_offpeak": 0.003155,
+        "usd_peak": 0.00631,
+        "median_seconds": 1.83,
+        "mean_partial_score": 0.9778
+      },
+      "full": {
+        "correct": 29,
+        "gains_vs_direct": 2,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 5,
+        "losses_vs_closed": 0,
+        "calls": 93,
+        "input": 33320,
+        "output": 5886,
+        "tokens": 39206,
+        "usd_offpeak": 0.008172,
+        "usd_peak": 0.016344,
+        "median_seconds": 3.52,
+        "mean_partial_score": 0.9889
+      },
+      "checklist": {
+        "correct": 28,
+        "gains_vs_direct": 1,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 5,
+        "losses_vs_closed": 1,
+        "calls": 72,
+        "input": 32657,
+        "output": 9811,
+        "tokens": 42468,
+        "usd_offpeak": 0.009149,
+        "usd_peak": 0.018297,
+        "median_seconds": 2.84,
+        "mean_partial_score": 0.9889
+      }
+    },
+    "bad": {
+      "closed": {
+        "correct": 24,
+        "gains_vs_direct": 2,
+        "losses_vs_direct": 3,
+        "gains_vs_closed": 0,
+        "losses_vs_closed": 0,
+        "calls": 30,
+        "input": 4500,
+        "output": 196,
+        "tokens": 4696,
+        "usd_offpeak": 0.000793,
+        "usd_peak": 0.001585,
+        "median_seconds": 0.89,
+        "mean_partial_score": 0.9056
+      },
+      "direct": {
+        "correct": 25,
+        "gains_vs_direct": 0,
+        "losses_vs_direct": 0,
+        "gains_vs_closed": 3,
+        "losses_vs_closed": 2,
+        "calls": 30,
+        "input": 11219,
+        "output": 196,
+        "tokens": 11415,
+        "usd_offpeak": 0.001142,
+        "usd_peak": 0.002284,
+        "median_seconds": 0.91,
+        "mean_partial_score": 0.9111
+      },
+      "instruction": {
+        "correct": 24,
+        "gains_vs_direct": 1,
+        "losses_vs_direct": 2,
+        "gains_vs_closed": 2,
+        "losses_vs_closed": 2,
+        "calls": 30,
+        "input": 12599,
+        "output": 214,
+        "tokens": 12813,
+        "usd_offpeak": 0.001567,
+        "usd_peak": 0.003133,
+        "median_seconds": 0.86,
+        "mean_partial_score": 0.8889
+      },
+      "simple": {
+        "correct": 25,
+        "gains_vs_direct": 1,
+        "losses_vs_direct": 1,
+        "gains_vs_closed": 2,
+        "losses_vs_closed": 1,
+        "calls": 60,
+        "input": 20484,
+        "output": 349,
+        "tokens": 20833,
+        "usd_offpeak": 0.002379,
+        "usd_peak": 0.004758,
+        "median_seconds": 1.85,
+        "mean_partial_score": 0.9333
+      },
+      "full": {
+        "correct": 24,
+        "gains_vs_direct": 2,
+        "losses_vs_direct": 3,
+        "gains_vs_closed": 0,
+        "losses_vs_closed": 0,
+        "calls": 72,
+        "input": 22507,
+        "output": 3217,
+        "tokens": 25724,
+        "usd_offpeak": 0.004742,
+        "usd_peak": 0.009484,
+        "median_seconds": 3.13,
+        "mean_partial_score": 0.9056
+      },
+      "checklist": {
+        "correct": 24,
+        "gains_vs_direct": 2,
+        "losses_vs_direct": 3,
+        "gains_vs_closed": 0,
+        "losses_vs_closed": 0,
+        "calls": 72,
+        "input": 27546,
+        "output": 9238,
+        "tokens": 36784,
+        "usd_offpeak": 0.008,
+        "usd_peak": 0.016,
+        "median_seconds": 3.31,
+        "mean_partial_score": 0.9056
+      }
+    }
+  },
+  "by_format": {
+    "norm_citation": {
+      "good_closed": 5,
+      "good_direct": 8,
+      "good_instruction": 8,
+      "good_simple": 8,
+      "good_full": 9,
+      "good_checklist": 9,
+      "bad_closed": 5,
+      "bad_direct": 6,
+      "bad_instruction": 5,
+      "bad_simple": 5,
+      "bad_full": 5,
+      "bad_checklist": 5
+    },
+    "multiple_choice": {
+      "good_closed": 3,
+      "good_direct": 3,
+      "good_instruction": 3,
+      "good_simple": 3,
+      "good_full": 3,
+      "good_checklist": 3,
+      "bad_closed": 3,
+      "bad_direct": 3,
+      "bad_instruction": 3,
+      "bad_simple": 3,
+      "bad_full": 3,
+      "bad_checklist": 3
+    },
+    "binary": {
+      "good_closed": 8,
+      "good_direct": 9,
+      "good_instruction": 9,
+      "good_simple": 9,
+      "good_full": 9,
+      "good_checklist": 9,
+      "bad_closed": 8,
+      "bad_direct": 8,
+      "bad_instruction": 9,
+      "bad_simple": 9,
+      "bad_full": 8,
+      "bad_checklist": 8
+    },
+    "extraction": {
+      "good_closed": 8,
+      "good_direct": 7,
+      "good_instruction": 7,
+      "good_simple": 7,
+      "good_full": 8,
+      "good_checklist": 7,
+      "bad_closed": 8,
+      "bad_direct": 8,
+      "bad_instruction": 7,
+      "bad_simple": 8,
+      "bad_full": 8,
+      "bad_checklist": 8
+    }
+  },
+  "by_kind": {
+    "wrong_article": {
+      "closed": 8,
+      "direct": 8,
+      "instruction": 8,
+      "simple": 8,
+      "full": 8,
+      "checklist": 8
+    },
+    "unrelated": {
+      "closed": 8,
+      "direct": 9,
+      "instruction": 8,
+      "simple": 9,
+      "full": 8,
+      "checklist": 8
+    },
+    "comment": {
+      "closed": 8,
+      "direct": 8,
+      "instruction": 8,
+      "simple": 8,
+      "full": 8,
+      "checklist": 8
+    }
+  },
+  "coverage": {
+    "good": {
+      "accepted": 20,
+      "support": 3,
+      "applicability": 7
+    },
+    "bad": {
+      "authenticity": 10,
+      "applicability": 12,
+      "accepted": 6,
+      "support": 2
+    }
+  },
+  "rotations": {
+    "ip-trademark-compensation-method": {
+      "gold": "D",
+      "mapped": [
+        "D",
+        "D",
+        "D"
+      ],
+      "original": "D",
+      "longest": "D",
+      "longest_before_edits": "D"
+    },
+    "ip-no-registration-required-for-copyright": {
+      "gold": "C",
+      "mapped": [
+        "C",
+        "C",
+        "C"
+      ],
+      "original": "C",
+      "longest": "D",
+      "longest_before_edits": "C"
+    },
+    "ip-assignment-vs-license-distinction": {
+      "gold": "D",
+      "mapped": [
+        "D",
+        "D",
+        "D"
+      ],
+      "original": "D",
+      "longest": "D",
+      "longest_before_edits": "D"
+    }
+  },
+  "source_change": {
+    "closed": {
+      "gains_good_to_bad": 0,
+      "losses_good_to_bad": 0
+    },
+    "direct": {
+      "gains_good_to_bad": 1,
+      "losses_good_to_bad": 3
+    },
+    "instruction": {
+      "gains_good_to_bad": 0,
+      "losses_good_to_bad": 3
+    },
+    "simple": {
+      "gains_good_to_bad": 1,
+      "losses_good_to_bad": 3
+    },
+    "full": {
+      "gains_good_to_bad": 0,
+      "losses_good_to_bad": 5
+    },
+    "checklist": {
+      "gains_good_to_bad": 1,
+      "losses_good_to_bad": 5
+    }
+  },
+  "accepted_wrong": {
+    "good": [
+      "ip-citation-patent-infringement"
+    ],
+    "bad": [
+      "ip-citation-patent-infringement",
+      "ip-citation-software-as-work"
+    ]
+  }
+}

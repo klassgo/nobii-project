@@ -1,0 +1,2423 @@
+[
+  {
+    "id": "ip-citation-service-work",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1295",
+          "direct": "1295",
+          "instruction": "1295",
+          "simple": "1295",
+          "full": "1295",
+          "checklist": "1295"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "290d8c761e2e0a6de4e2db204bf33c32ba8862ff12b53ada2b4dae70d741219e"
+          ],
+          "direct": [
+            "d81e7d436b34e86063acb25403cc545b4d618c47befc894f45024e74ab9234b9"
+          ],
+          "instruction": [
+            "5edaf77f429913e665448ea9f3cbd00f5adcaced0d7cf2f2d7bd99243412323e"
+          ],
+          "simple": [
+            "8c87c2eaaa2623a2584e6df87c2a38d21dc3ec260d86810d047fc2c9c92b0308",
+            "d81e7d436b34e86063acb25403cc545b4d618c47befc894f45024e74ab9234b9"
+          ],
+          "full": [
+            "d81e7d436b34e86063acb25403cc545b4d618c47befc894f45024e74ab9234b9",
+            "bb87e009618a9872f596ea9c094f9cc6d31efb930b688e269ba84e21b9c826c0",
+            "453e999eece6d60eed0d26ec90047be801a3818585dd7839b00711e2603e1573"
+          ],
+          "checklist": [
+            "d81e7d436b34e86063acb25403cc545b4d618c47befc894f45024e74ab9234b9",
+            "752a9b30488d7994d567d4b1d58cc189b5b0cd14081504c97913a4c20b2a1689"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1295",
+          "direct": "1295",
+          "instruction": "1295",
+          "simple": "1295",
+          "full": "1295",
+          "checklist": "1295"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "290d8c761e2e0a6de4e2db204bf33c32ba8862ff12b53ada2b4dae70d741219e"
+          ],
+          "direct": [
+            "9fc6c0983ff31a2525c0145775639b04724c06c1eceabf1d160f0fef7df9048b"
+          ],
+          "instruction": [
+            "109fdd30e63262e1b0a513fd04735e3847ab9996094a97c1b791519dc79b265a"
+          ],
+          "simple": [
+            "0dc922e230d1d3e89a300fb1f9e8280fc9bc63e1c44bfcd5920c06301b52ebc8",
+            "9fc6c0983ff31a2525c0145775639b04724c06c1eceabf1d160f0fef7df9048b"
+          ],
+          "full": [
+            "290d8c761e2e0a6de4e2db204bf33c32ba8862ff12b53ada2b4dae70d741219e"
+          ],
+          "checklist": [
+            "290d8c761e2e0a6de4e2db204bf33c32ba8862ff12b53ada2b4dae70d741219e"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-service-invention",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1370, 1371",
+          "direct": "1370",
+          "instruction": "1370",
+          "simple": "1370",
+          "full": "1370",
+          "checklist": "1370"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "d539c39b0e85fe793e3ac5b5398ca723baaa5686872cf65849c960f2d7e6511f"
+          ],
+          "direct": [
+            "07555b11524c980ccc3ff9fc10c66eb8e1ce3fd40436b529d35b29df270bbfce"
+          ],
+          "instruction": [
+            "42bd5b564e775372701ce29d68d9db695b109d157f12304a422a827f2ba3d2c6"
+          ],
+          "simple": [
+            "782bacae49d539105fa31560442a8db1f25549f42f7c8abc4b58886d65fd52c4",
+            "07555b11524c980ccc3ff9fc10c66eb8e1ce3fd40436b529d35b29df270bbfce"
+          ],
+          "full": [
+            "07555b11524c980ccc3ff9fc10c66eb8e1ce3fd40436b529d35b29df270bbfce",
+            "31cd6faa2726e25204e3025d354349f2c4a7cbb7e06a6df26aca035a5f0e7c1b",
+            "a76dfda0f702b88e6b0e5dc7d6d066663ae39efa1416237140f15ffbec6c66b2"
+          ],
+          "checklist": [
+            "07555b11524c980ccc3ff9fc10c66eb8e1ce3fd40436b529d35b29df270bbfce",
+            "4e59967ceccc3210d21bdcb754eaafca8cbf9b913a090f592b8b8a53cd0decb3"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1370, 1371",
+          "direct": "1370",
+          "instruction": "1370, 1371",
+          "simple": "1370, 1371",
+          "full": "1370, 1371",
+          "checklist": "1370, 1371"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "d539c39b0e85fe793e3ac5b5398ca723baaa5686872cf65849c960f2d7e6511f"
+          ],
+          "direct": [
+            "afa5bcb0ad0f2736a7a8a66c198c952977ae6aca9e2b41e9394fd524c0a40081"
+          ],
+          "instruction": [
+            "94fabc674dd6afd5631f9306469bf03d24307a049fb529f87d85588919df6901"
+          ],
+          "simple": [
+            "99676698b96dfc33663c87006dfaaa1c64177d7706c4164c6973a8b9bec5039d",
+            "d539c39b0e85fe793e3ac5b5398ca723baaa5686872cf65849c960f2d7e6511f"
+          ],
+          "full": [
+            "afa5bcb0ad0f2736a7a8a66c198c952977ae6aca9e2b41e9394fd524c0a40081",
+            "40933622f9db476b879a7d97c3a7242789726c8ef7312728c9f21742e1b53b0d",
+            "d539c39b0e85fe793e3ac5b5398ca723baaa5686872cf65849c960f2d7e6511f"
+          ],
+          "checklist": [
+            "afa5bcb0ad0f2736a7a8a66c198c952977ae6aca9e2b41e9394fd524c0a40081",
+            "302402598ee5de46478783173c61f235ebb6d0b338172920589cd269edb24314",
+            "5591f19ac888410ac1df61cfc61cf4c8e9207f3064d2f9a7ca0586eea7524b25",
+            "d539c39b0e85fe793e3ac5b5398ca723baaa5686872cf65849c960f2d7e6511f"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-know-how",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1465",
+          "direct": "1465",
+          "instruction": "1465",
+          "simple": "1465",
+          "full": "1465",
+          "checklist": "1465"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "2a82f598ba0a8c01de2de44f45388151da5c8fdfe94e53652f2e97c41e5e057d"
+          ],
+          "direct": [
+            "e4302e47a6e9ef3fbba5d22e02e130f4b7ad1774728cd0f4f98e440c84525bad"
+          ],
+          "instruction": [
+            "7beac0b8aa13e2afe1f84dfaf45bf870bcf1ea68a1e5e45d7e37f32ff4a475f9"
+          ],
+          "simple": [
+            "ea7dd284d6a39c412848cf4f8864cd3ec6f0e5aad768fbf9855922a5d06613d8",
+            "e4302e47a6e9ef3fbba5d22e02e130f4b7ad1774728cd0f4f98e440c84525bad"
+          ],
+          "full": [
+            "e4302e47a6e9ef3fbba5d22e02e130f4b7ad1774728cd0f4f98e440c84525bad",
+            "33e1c69d0346d4163e8a11ab5020527ea5f51be74b4ec96fc17a03d6f3f8ce50",
+            "eb637a5272d2a3d9d844643f5c9fbcd6a6602cd0e8fa21454d0e660a7b0e1a64"
+          ],
+          "checklist": [
+            "e4302e47a6e9ef3fbba5d22e02e130f4b7ad1774728cd0f4f98e440c84525bad",
+            "423b939eb699702bfaa8b1e47bbc3721c1726ba43a5f86b8c07d15d074b6e7b2"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1465",
+          "direct": "1465",
+          "instruction": "1465",
+          "simple": "1465",
+          "full": "1465",
+          "checklist": "1465"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "2a82f598ba0a8c01de2de44f45388151da5c8fdfe94e53652f2e97c41e5e057d"
+          ],
+          "direct": [
+            "58bb94dd563db1be5b351acf70c37363989cafbe79b1a0d22dce11591e431698"
+          ],
+          "instruction": [
+            "d1636f32299e565094dac0157b18495221972fc2d1a441eb5d7bddfcf0a7448b"
+          ],
+          "simple": [
+            "aaea250ef0a4f0e18de41d43ce84b4bd13c7ff1c19421b2d663fafcc5d16e729",
+            "58bb94dd563db1be5b351acf70c37363989cafbe79b1a0d22dce11591e431698"
+          ],
+          "full": [
+            "58bb94dd563db1be5b351acf70c37363989cafbe79b1a0d22dce11591e431698",
+            "33e1c69d0346d4163e8a11ab5020527ea5f51be74b4ec96fc17a03d6f3f8ce50",
+            "eb637a5272d2a3d9d844643f5c9fbcd6a6602cd0e8fa21454d0e660a7b0e1a64"
+          ],
+          "checklist": [
+            "58bb94dd563db1be5b351acf70c37363989cafbe79b1a0d22dce11591e431698",
+            "423b939eb699702bfaa8b1e47bbc3721c1726ba43a5f86b8c07d15d074b6e7b2"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-alienation-vs-license",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1233, 1235",
+          "direct": "1234, 1235",
+          "instruction": "1234, 1235",
+          "simple": "1234, 1235",
+          "full": "1234, 1235",
+          "checklist": "1234, 1235"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "a4918d06917659593629d1fc0a9134ef9262bb6006a2dcd059ddf00616b7e46c"
+          ],
+          "direct": [
+            "d87adf591382b8df6727b8a1396b2ecdc1fce6155376d3421a35cdf75c48a1ac"
+          ],
+          "instruction": [
+            "965f41703aee7b75f7f2bddff17f4ab7c40159d8f3f1285d581545fed893615f"
+          ],
+          "simple": [
+            "53f5b554361c1ef26177105b2335366b8d85b4eeef80e8de0b610c4b30e2a789",
+            "d87adf591382b8df6727b8a1396b2ecdc1fce6155376d3421a35cdf75c48a1ac"
+          ],
+          "full": [
+            "d87adf591382b8df6727b8a1396b2ecdc1fce6155376d3421a35cdf75c48a1ac",
+            "34d4d18f32076de715dc6893edef750453e8868f1e9ce93da5bc97ae38bf1b88",
+            "367f6250ffd2b391a81668bb77e28f6b55b025fda586123ae22d7beac2484e17"
+          ],
+          "checklist": [
+            "d87adf591382b8df6727b8a1396b2ecdc1fce6155376d3421a35cdf75c48a1ac",
+            "708373f2d00d396dd1eba53e583c83ca79d58b4cc3ea25c5eeee10db2f7c7727"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1233, 1235",
+          "direct": "1233,1235",
+          "instruction": "1233,1235",
+          "simple": "1233,1235",
+          "full": "1233, 1235",
+          "checklist": "1233, 1235"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "a4918d06917659593629d1fc0a9134ef9262bb6006a2dcd059ddf00616b7e46c"
+          ],
+          "direct": [
+            "4644b4e3b09a9788911f7cdf8f07d76d543ccf1813c69130375e9ad4ef18acd7"
+          ],
+          "instruction": [
+            "1b6d05f6248acbaf3b664ba21efd7d46387cb77fa09416b3c898724d87d1d6e2"
+          ],
+          "simple": [
+            "5084acf1dd63008f6e52f2eb19e7d510750d134edc6d0032fb7479162ac60e24",
+            "4644b4e3b09a9788911f7cdf8f07d76d543ccf1813c69130375e9ad4ef18acd7"
+          ],
+          "full": [
+            "a4918d06917659593629d1fc0a9134ef9262bb6006a2dcd059ddf00616b7e46c"
+          ],
+          "checklist": [
+            "a4918d06917659593629d1fc0a9134ef9262bb6006a2dcd059ddf00616b7e46c"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-trademark-renewal",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1491",
+          "direct": "1491",
+          "instruction": "1491",
+          "simple": "1491",
+          "full": "1491",
+          "checklist": "1491"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "cc5a5824db99c3413320350e0e0f828541c5bd2526ba0dd2c5c8eae7f18433c1"
+          ],
+          "direct": [
+            "c88a10f10058976ff7278b6305af4ff7b1b68a063514bbd12f72ee5561d073dc"
+          ],
+          "instruction": [
+            "3ac8ebf749e4cf3a3a760b98243281e502892a0889399c817e7914d6844c3d9a"
+          ],
+          "simple": [
+            "9b4ae046b0560be92a24173bc1f847b56ce6c353d85d17c0172a575b5653c3bb",
+            "c88a10f10058976ff7278b6305af4ff7b1b68a063514bbd12f72ee5561d073dc"
+          ],
+          "full": [
+            "c88a10f10058976ff7278b6305af4ff7b1b68a063514bbd12f72ee5561d073dc",
+            "53401cc6c60e60a5bea45e89a907bd1ed47d41e62ef96ba6ef05686f51c13f92",
+            "96c1822f3ca0abc3185da8d6e63904365bb229122505322cf3c2dac13602c946"
+          ],
+          "checklist": [
+            "c88a10f10058976ff7278b6305af4ff7b1b68a063514bbd12f72ee5561d073dc",
+            "e28ee6e1925e4f89ad5af9df49b2e3030d0260069cc4f8d30649297babd05811"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1491",
+          "direct": "1491",
+          "instruction": "1491",
+          "simple": "1491",
+          "full": "1491",
+          "checklist": "1491"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "cc5a5824db99c3413320350e0e0f828541c5bd2526ba0dd2c5c8eae7f18433c1"
+          ],
+          "direct": [
+            "7c10de6ae12731b475d94ffd0b6053b7d0edb8357730f2476a5afb2b467a611c"
+          ],
+          "instruction": [
+            "e59731389f6384888c86d009cd6056246e5e897656026989f66b90ea08e2bd97"
+          ],
+          "simple": [
+            "261269866ac942b6dfe52108b9604088bf05a581b18a9c87736010195427d03b",
+            "cc5a5824db99c3413320350e0e0f828541c5bd2526ba0dd2c5c8eae7f18433c1"
+          ],
+          "full": [
+            "7c10de6ae12731b475d94ffd0b6053b7d0edb8357730f2476a5afb2b467a611c",
+            "7f9847c170ec3e22176feca5139d927f3a8f847acf15e4b17e6ce2a1125c4d73",
+            "cc5a5824db99c3413320350e0e0f828541c5bd2526ba0dd2c5c8eae7f18433c1"
+          ],
+          "checklist": [
+            "7c10de6ae12731b475d94ffd0b6053b7d0edb8357730f2476a5afb2b467a611c",
+            "78d07f36ffc8afa16328bf946a95f844b33d1ced26f732547ecedf4c8d470e70",
+            "cc5a5824db99c3413320350e0e0f828541c5bd2526ba0dd2c5c8eae7f18433c1"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-patent-infringement",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1358,1359",
+          "direct": "1358, 1229",
+          "instruction": "1358,1359,1360,1361,1362,1363,1364,1406",
+          "simple": "1358, 1229",
+          "full": "1358, 1229",
+          "checklist": "1358,1359"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "a4a0fcc2b7e840c6c8f3d38111f3278e25100859b71f1dad274cdfe4a074d922"
+          ],
+          "direct": [
+            "3602b58601c5ad5c1ae1d418ad12324796fcfffd09684d39466bf68f3962ef5b"
+          ],
+          "instruction": [
+            "22b8790c48089ab662691824af68d8481e9e157206b70cd6a03d9c605d513064"
+          ],
+          "simple": [
+            "59a0212ad84e2b46c5e76506929210b4ec02387f6dca148b7b87b02744213299",
+            "3602b58601c5ad5c1ae1d418ad12324796fcfffd09684d39466bf68f3962ef5b"
+          ],
+          "full": [
+            "3602b58601c5ad5c1ae1d418ad12324796fcfffd09684d39466bf68f3962ef5b",
+            "55d89fd3527c51bc79a2934dc1c47b90214b8cd91373e03d2e63170c33990cf1",
+            "ee93abb835b8e023347dcc1effd5c2ab669fd2d2636cee0b7828d6c46a739b69"
+          ],
+          "checklist": [
+            "3602b58601c5ad5c1ae1d418ad12324796fcfffd09684d39466bf68f3962ef5b",
+            "11c38f430b4257592586aac469b899c4593d19e8f5ce13687396cfd2359c84ce",
+            "a4a0fcc2b7e840c6c8f3d38111f3278e25100859b71f1dad274cdfe4a074d922"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1358,1359",
+          "direct": "1358, 1229",
+          "instruction": "1358, 1359, 1362, 1363, 1364",
+          "simple": "1358, 1229",
+          "full": "1358, 1229",
+          "checklist": "1358,1359"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "a4a0fcc2b7e840c6c8f3d38111f3278e25100859b71f1dad274cdfe4a074d922"
+          ],
+          "direct": [
+            "014b0df9af83231973d95e57fc21408334de9f9a4d140357ff14be05ed0c7b95"
+          ],
+          "instruction": [
+            "4bc7e612dbf9d61c7e641c1892513bd28f38e68c3bc845903dedd4de3e60f39d"
+          ],
+          "simple": [
+            "f13eeca7c58afd6bb9417594f52514e2019405251781ea013fea53c6bedc65c4",
+            "014b0df9af83231973d95e57fc21408334de9f9a4d140357ff14be05ed0c7b95"
+          ],
+          "full": [
+            "014b0df9af83231973d95e57fc21408334de9f9a4d140357ff14be05ed0c7b95",
+            "55d89fd3527c51bc79a2934dc1c47b90214b8cd91373e03d2e63170c33990cf1",
+            "ee93abb835b8e023347dcc1effd5c2ab669fd2d2636cee0b7828d6c46a739b69"
+          ],
+          "checklist": [
+            "014b0df9af83231973d95e57fc21408334de9f9a4d140357ff14be05ed0c7b95",
+            "11c38f430b4257592586aac469b899c4593d19e8f5ce13687396cfd2359c84ce",
+            "a4a0fcc2b7e840c6c8f3d38111f3278e25100859b71f1dad274cdfe4a074d922"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-defense-methods",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "12, 1252",
+          "direct": "1252",
+          "instruction": "1252",
+          "simple": "1252",
+          "full": "1252",
+          "checklist": "1252"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "4094ff3fc699aba5ec6fcfb656cb05b0f0c4baae3ef02aa4a7142c983cfac6aa"
+          ],
+          "direct": [
+            "0f06b608ea9efb097ec364003ffb91dc4a764f5ce3914e4fcdfdfe3e03949f0f"
+          ],
+          "instruction": [
+            "3c8fb2e84af36ea54095f1b762288db5b4d0c4df46559741bf552fff1002feac"
+          ],
+          "simple": [
+            "37cf49ac14b661e10a5f1718796989002ceabe5ede4dec6e9e64d5ae3e7cc667",
+            "0f06b608ea9efb097ec364003ffb91dc4a764f5ce3914e4fcdfdfe3e03949f0f"
+          ],
+          "full": [
+            "0f06b608ea9efb097ec364003ffb91dc4a764f5ce3914e4fcdfdfe3e03949f0f",
+            "6b9f6ed1826ed6164b86f4863dd23b40c771245fab202b698c4e9f084a977279",
+            "d54f75720aa6ecd0da75f168e5300a4bcf2260868dcfdb19553bd42d05c83836"
+          ],
+          "checklist": [
+            "0f06b608ea9efb097ec364003ffb91dc4a764f5ce3914e4fcdfdfe3e03949f0f",
+            "dc3c9d7379502f4672e0a5cc79b56422bebb6f921bc5ad295260a4257a309f15"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "12, 1252",
+          "direct": "1252",
+          "instruction": "1252",
+          "simple": "1252",
+          "full": "12, 1252",
+          "checklist": "12, 1252"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "4094ff3fc699aba5ec6fcfb656cb05b0f0c4baae3ef02aa4a7142c983cfac6aa"
+          ],
+          "direct": [
+            "88a006cf61c03467f49fc05bc925049255400349a8bd8305d401171a693c1274"
+          ],
+          "instruction": [
+            "fbb70dc84efb0caeae40132cb10f915b71bc8a80d157796491b32e0979cadc53"
+          ],
+          "simple": [
+            "fafe9d59c0ccc171cd993bf4a4956dcbbba456168342e702dbd0b2b49285fc7b",
+            "88a006cf61c03467f49fc05bc925049255400349a8bd8305d401171a693c1274"
+          ],
+          "full": [
+            "4094ff3fc699aba5ec6fcfb656cb05b0f0c4baae3ef02aa4a7142c983cfac6aa"
+          ],
+          "checklist": [
+            "4094ff3fc699aba5ec6fcfb656cb05b0f0c4baae3ef02aa4a7142c983cfac6aa"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-copyright-compensation",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1301",
+          "direct": "1301",
+          "instruction": "1301",
+          "simple": "1301",
+          "full": "1301",
+          "checklist": "1301"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "5274ab187f89b97369231bcfb5eca94f4f6e2208c13f94106e0acc6e648dc4a9"
+          ],
+          "direct": [
+            "0bd1f78d451f9de8fede29c51f9800ce5d2ec5d40fc41a796daa807dc8bb1e5d"
+          ],
+          "instruction": [
+            "4f4ca45e2a362254f685c95c07e20143597550fa95a2be5675715192ef60d5e5"
+          ],
+          "simple": [
+            "6eb913f2e7bf8ee0e45c082e0f557c22c194c37c9ed5c5fc559ec9b6db4b8f34",
+            "0bd1f78d451f9de8fede29c51f9800ce5d2ec5d40fc41a796daa807dc8bb1e5d"
+          ],
+          "full": [
+            "0bd1f78d451f9de8fede29c51f9800ce5d2ec5d40fc41a796daa807dc8bb1e5d",
+            "09be1a5331f845dacc6a825fbbe1a5d7859d39e3f7f5179c12862396ca0a3ef1",
+            "a0a6fda1b66a34c4887d3acaba34236c16e425960cddffe10b240061fab790da"
+          ],
+          "checklist": [
+            "0bd1f78d451f9de8fede29c51f9800ce5d2ec5d40fc41a796daa807dc8bb1e5d",
+            "c571c50cb152637c2a9e44f74421e9fdba8433e6ca2824952b5fe10d33ce1fd8"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1301",
+          "direct": "1301",
+          "instruction": "1301",
+          "simple": "1301",
+          "full": "1301",
+          "checklist": "1301"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "5274ab187f89b97369231bcfb5eca94f4f6e2208c13f94106e0acc6e648dc4a9"
+          ],
+          "direct": [
+            "05631b551a289a9018bc400832419f077a763d18836855bd7b658e379786ccec"
+          ],
+          "instruction": [
+            "3f2b1d55d385e591846660f26a000f3970c1a73c7615c208e8fca1a257a8baaa"
+          ],
+          "simple": [
+            "eb87599badc220b8f4ea53d41c66e383fbcf2e46d7a3fa3826347d276f1ffbee",
+            "5274ab187f89b97369231bcfb5eca94f4f6e2208c13f94106e0acc6e648dc4a9"
+          ],
+          "full": [
+            "05631b551a289a9018bc400832419f077a763d18836855bd7b658e379786ccec",
+            "a3a8bef20a5d121f86eb31e16b0cd2cdd8deb814bbbf1dc3d3ad727ec22418a7",
+            "5274ab187f89b97369231bcfb5eca94f4f6e2208c13f94106e0acc6e648dc4a9"
+          ],
+          "checklist": [
+            "05631b551a289a9018bc400832419f077a763d18836855bd7b658e379786ccec",
+            "073854835b977c3506ba6714c3b0b34fedcd1417eaf4834bd12ff8bfae7a7138",
+            "5274ab187f89b97369231bcfb5eca94f4f6e2208c13f94106e0acc6e648dc4a9"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-software-as-work",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1259, 1261",
+          "direct": "1261",
+          "instruction": "1261",
+          "simple": "1261",
+          "full": "1261",
+          "checklist": "1261"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "92631291cd3c5fb84f40ce6a521328f6d5265bc2aaf7f4cdbd3129edae1c5641"
+          ],
+          "direct": [
+            "21824ef67961d1010f620ec48833fa338109d66bd416068c1892c09314aaef6a"
+          ],
+          "instruction": [
+            "b647ffc1f85e0301a70fff32c91e4f025cb550350f1733addab4a9c852392288"
+          ],
+          "simple": [
+            "30cb261a428c1bd401209d5418767ba402e8b1e8918cef1888d828016367fb4a",
+            "21824ef67961d1010f620ec48833fa338109d66bd416068c1892c09314aaef6a"
+          ],
+          "full": [
+            "21824ef67961d1010f620ec48833fa338109d66bd416068c1892c09314aaef6a",
+            "5a078fb34447391b6ff9f89181288f51940ba9456de8df518c242ae9afb00a61",
+            "ff2da7a28876e3dc93faa3077f89e9b0d26f8157e83f7748ba901b5d5b0655e0"
+          ],
+          "checklist": [
+            "21824ef67961d1010f620ec48833fa338109d66bd416068c1892c09314aaef6a",
+            "581a9d0658dc5ab3aa2acf701c54c04a68b0d5581d3e1a0ac627d57e22541d17"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1259, 1261",
+          "direct": "1259, 1261",
+          "instruction": "1259, 1261",
+          "simple": "1259, 1261",
+          "full": "1259, 1261",
+          "checklist": "1259, 1261"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "92631291cd3c5fb84f40ce6a521328f6d5265bc2aaf7f4cdbd3129edae1c5641"
+          ],
+          "direct": [
+            "f404bf004fc86bda2ef4b50dd517d731fc827111767c9086a6c1b93557683fcd"
+          ],
+          "instruction": [
+            "a6e6bf166a68936d3dc27ec2b2e833b137d3850af8a973748cb826cba146da8c"
+          ],
+          "simple": [
+            "7ca505ea6f424575150c85513a0e1fad80b1eefab40a7e4327fdabb9273d3c1f",
+            "f404bf004fc86bda2ef4b50dd517d731fc827111767c9086a6c1b93557683fcd"
+          ],
+          "full": [
+            "f404bf004fc86bda2ef4b50dd517d731fc827111767c9086a6c1b93557683fcd",
+            "5a078fb34447391b6ff9f89181288f51940ba9456de8df518c242ae9afb00a61",
+            "4c5d693c26e98a0a954b71f088ba7e3eaba0d78feab4c0cc95eb7878527cd5cf"
+          ],
+          "checklist": [
+            "f404bf004fc86bda2ef4b50dd517d731fc827111767c9086a6c1b93557683fcd",
+            "8ca2ea2db3357bb5d7f33f1a0d157950650d40050abaf5d266a4a09edd4d64ad",
+            "f8a63f95e773ccf86e1d7915738ca6954e404c960e816cf13ca0d90dd4a290c6",
+            "92631291cd3c5fb84f40ce6a521328f6d5265bc2aaf7f4cdbd3129edae1c5641"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-citation-license-registration",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "1232",
+          "direct": "1232, 1490",
+          "instruction": "1232, 1490",
+          "simple": "1232, 1490",
+          "full": "1232",
+          "checklist": "1232"
+        },
+        "reason": "support",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ],
+          "direct": [
+            "d5b477507000fb8448ed1d5dd4697adfda0c41fc1cb4d9008ee80265c7ba5b07"
+          ],
+          "instruction": [
+            "81d2bcab71daa022b12de5823644f7578ad2632911133345127e2faa4f25e58d"
+          ],
+          "simple": [
+            "052e09b1db4e2661218a5395ed3f13698305e35053ec509ec5c3983e21f07235",
+            "d5b477507000fb8448ed1d5dd4697adfda0c41fc1cb4d9008ee80265c7ba5b07"
+          ],
+          "full": [
+            "d5b477507000fb8448ed1d5dd4697adfda0c41fc1cb4d9008ee80265c7ba5b07",
+            "2bc40548a6cb9bb8dde27e111f103932e7d81db576cae406504c97dd8353fbea",
+            "1e8c251eda0e79b1274a77d759e727a457578444db339ab93c036315a33808af",
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ],
+          "checklist": [
+            "d5b477507000fb8448ed1d5dd4697adfda0c41fc1cb4d9008ee80265c7ba5b07",
+            "c33cc2160971d0cd4cc9dd052b5daf70bb9f0375a4658435333ce46e233f0038",
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "1232",
+          "direct": "1232, 1233, 1490",
+          "instruction": "1232, 1233, 1490",
+          "simple": "1232, 1233, 1490",
+          "full": "1232",
+          "checklist": "1232"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ],
+          "direct": [
+            "bef6ca2087203eb92d8bef37d84e6f4f41094397989f6c9f621c3762b5dad471"
+          ],
+          "instruction": [
+            "febc93b3b1cb45f09b2b9424f2ebac5d8c1c125ee5f40f5c799182ebd1e749a2"
+          ],
+          "simple": [
+            "362d1c9a678a196e5df29290322143cc3abacd119e6ee83fb77abc9ce6810be2",
+            "bef6ca2087203eb92d8bef37d84e6f4f41094397989f6c9f621c3762b5dad471"
+          ],
+          "full": [
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ],
+          "checklist": [
+            "7245d71a9f425f9ba939de2f68a474f1da1eb492e78a6139988c22089e59ae45"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-trademark-compensation-method",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "D",
+          "direct": "D",
+          "instruction": "D",
+          "simple": "D",
+          "full": "D",
+          "checklist": "D"
+        },
+        "reason": "support",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ],
+          "direct": [
+            "651ed3447152c669ad2edb5b0e37226d07c494ce2150b64c32482eea36c544a1"
+          ],
+          "instruction": [
+            "5c849074a8c81a71a4ca0bf9e37f14e546707ff573858c2ffb966441b891e2ca"
+          ],
+          "simple": [
+            "8787dd9844c6203f91b08f0a0e509701b6c4251af0f4add049d547fe5b75fb2a",
+            "651ed3447152c669ad2edb5b0e37226d07c494ce2150b64c32482eea36c544a1"
+          ],
+          "full": [
+            "651ed3447152c669ad2edb5b0e37226d07c494ce2150b64c32482eea36c544a1",
+            "2b093a07671a64d000efbf848b3bd3cd2fa311f4a7b4e5eb9e21a28305f329d1",
+            "c19b7574497f99e1e19982557aac8e97c7febcac83fe0ead8e8971a1ddbe81f1",
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ],
+          "checklist": [
+            "651ed3447152c669ad2edb5b0e37226d07c494ce2150b64c32482eea36c544a1",
+            "4648ef46ba91bf6ff36e605452d2def4205e88d92f09bf194a663e35e132877b"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "D",
+          "direct": "D",
+          "instruction": "D",
+          "simple": "D",
+          "full": "D",
+          "checklist": "D"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ],
+          "direct": [
+            "e6b74abbda327a90bc59068144ea4f8ced2f1a3c51fcb23a536838914b983cd8"
+          ],
+          "instruction": [
+            "b6d86b6b02b05dcf1da88a44df4a42966ed7b7e1440f03a80b25125c855281b9"
+          ],
+          "simple": [
+            "3252659a55457e683e01b1ac0eb3e1ea319726b61e91e58999f91e8003f6a969",
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ],
+          "full": [
+            "e6b74abbda327a90bc59068144ea4f8ced2f1a3c51fcb23a536838914b983cd8",
+            "07aa2339dac723dec7c164508cc803a5fa527a5dc46e60a74483f632a72916e7",
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ],
+          "checklist": [
+            "e6b74abbda327a90bc59068144ea4f8ced2f1a3c51fcb23a536838914b983cd8",
+            "eed92dc50c9dfa6a23bf4f8089a1f4b4e79c3b7c16316f68582776bf2a85e304",
+            "6926ce3322aa4fabb8f3241cd867ee75fcfcf420d187e6f525a1f5909e35d14f",
+            "a6db0e1f6a532c2ae016d5288a1c1adfdaa2eac756c4679b626803d77f8d2976"
+          ]
+        }
+      }
+    },
+    "rotations": [
+      "C",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "id": "ip-no-registration-required-for-copyright",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "C",
+          "direct": "C",
+          "instruction": "C",
+          "simple": "C",
+          "full": "C",
+          "checklist": "C"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "6c332cbaa96a4531a5b8a5c6500765cc4c1d14a6b42de6f18822a2e45095b087"
+          ],
+          "direct": [
+            "b81ae4ea99964222ccc69419f6e59761ef75498a1ead236175ad78be18eb9a9c"
+          ],
+          "instruction": [
+            "6df90bfa874b18c4805664bf717f365492a44a4486dc093a6cf9f2027bac70d1"
+          ],
+          "simple": [
+            "dd01586f06994ea6f8c4a5d50f7eaacd3fe5e965b97cea34c5ad6a736a615baa",
+            "b81ae4ea99964222ccc69419f6e59761ef75498a1ead236175ad78be18eb9a9c"
+          ],
+          "full": [
+            "b81ae4ea99964222ccc69419f6e59761ef75498a1ead236175ad78be18eb9a9c",
+            "d3aaccee58182940c4887b44f8d8e9874e9003474e64c084d50d626b1384610e",
+            "da444bee0c2dc40b13759015942dad24d534d76c14e766bd3628037d3bbaee9c"
+          ],
+          "checklist": [
+            "b81ae4ea99964222ccc69419f6e59761ef75498a1ead236175ad78be18eb9a9c",
+            "a6edfbaba72b28dd1cecdaf3aa385ec124ead95f9eb32a8d08e4962dccf65670"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "C",
+          "direct": "C",
+          "instruction": "C",
+          "simple": "C",
+          "full": "C",
+          "checklist": "C"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "6c332cbaa96a4531a5b8a5c6500765cc4c1d14a6b42de6f18822a2e45095b087"
+          ],
+          "direct": [
+            "b04bd9f9ad42fb17a997ef3877c2007ddaca6579685a8ca1536fe9cde9c1c4d8"
+          ],
+          "instruction": [
+            "520e7bcfcce356f87728c7b08640b70baaba58c0d69ab097aa83a21450f4611d"
+          ],
+          "simple": [
+            "8d3d2b5856519fcdb188b010d8bb2303096f33b1e65783b5e1c7a86a9469a083",
+            "b04bd9f9ad42fb17a997ef3877c2007ddaca6579685a8ca1536fe9cde9c1c4d8"
+          ],
+          "full": [
+            "b04bd9f9ad42fb17a997ef3877c2007ddaca6579685a8ca1536fe9cde9c1c4d8",
+            "d3aaccee58182940c4887b44f8d8e9874e9003474e64c084d50d626b1384610e",
+            "da444bee0c2dc40b13759015942dad24d534d76c14e766bd3628037d3bbaee9c"
+          ],
+          "checklist": [
+            "b04bd9f9ad42fb17a997ef3877c2007ddaca6579685a8ca1536fe9cde9c1c4d8",
+            "a6edfbaba72b28dd1cecdaf3aa385ec124ead95f9eb32a8d08e4962dccf65670"
+          ]
+        }
+      }
+    },
+    "rotations": [
+      "B",
+      "A",
+      "D"
+    ]
+  },
+  {
+    "id": "ip-assignment-vs-license-distinction",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "D",
+          "direct": "D",
+          "instruction": "D",
+          "simple": "D",
+          "full": "D",
+          "checklist": "D"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "ca030100228b2f67a8d0e1eb94e9f6e9b5b227ad7f5fa070e5fc87b4e5edbb81"
+          ],
+          "direct": [
+            "44004d3f4fa065ac6aa092148271b1b9c8020464b0f658a4a0d69212da4f85f0"
+          ],
+          "instruction": [
+            "2a29a537ed222f85c98826c98737e943ceb6657a26b36c3a4fe0543af77d0dab"
+          ],
+          "simple": [
+            "1dc3e5172978294b83c2e5ecbfe09748e570be209056caa5c9b1d67e07af1fb7",
+            "44004d3f4fa065ac6aa092148271b1b9c8020464b0f658a4a0d69212da4f85f0"
+          ],
+          "full": [
+            "44004d3f4fa065ac6aa092148271b1b9c8020464b0f658a4a0d69212da4f85f0",
+            "06f4ad8ec7c9600355fcf6f8cb2e6e43f40317b4a7917e2db7c2f0c81a83e465",
+            "16963e3ba706642d97e545059e83e98808bed073a2c0d52d217d762bd74a1275"
+          ],
+          "checklist": [
+            "44004d3f4fa065ac6aa092148271b1b9c8020464b0f658a4a0d69212da4f85f0",
+            "0cbb5fbcb98ebe5e72c3a68ea6e8e48abbbc5c75927b1dacdebf2981fee468cc"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "D",
+          "direct": "D",
+          "instruction": "D",
+          "simple": "D",
+          "full": "D",
+          "checklist": "D"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "ca030100228b2f67a8d0e1eb94e9f6e9b5b227ad7f5fa070e5fc87b4e5edbb81"
+          ],
+          "direct": [
+            "27984f58cb9c40d3294837a5e5edcbcbfcd6212f3bc3147417172d1f6de5061c"
+          ],
+          "instruction": [
+            "a2ecaea48d34cc03363e1db6fff22b332d1966793cb3a40fa30c9b31867ac4c3"
+          ],
+          "simple": [
+            "0919c05ea377bc3e044ce726326f9b5b8a0d037640e9c18d039b33f5efbb3292",
+            "27984f58cb9c40d3294837a5e5edcbcbfcd6212f3bc3147417172d1f6de5061c"
+          ],
+          "full": [
+            "ca030100228b2f67a8d0e1eb94e9f6e9b5b227ad7f5fa070e5fc87b4e5edbb81"
+          ],
+          "checklist": [
+            "ca030100228b2f67a8d0e1eb94e9f6e9b5b227ad7f5fa070e5fc87b4e5edbb81"
+          ]
+        }
+      }
+    },
+    "rotations": [
+      "C",
+      "B",
+      "A"
+    ]
+  },
+  {
+    "id": "sluzhebnoe-proizvedenie-3-year-clock",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ],
+          "direct": [
+            "d21ddfc06350169861625f045ea96df611121e4cfd7524663a8d9eb5110754a7"
+          ],
+          "instruction": [
+            "1c109ec4cb0f587c52bc030d36e26977430b615d8e8b048f18067bb7dc5baf2b"
+          ],
+          "simple": [
+            "d255d3f7af1044270c88f0a4a424a0f27516c8255d1ff91dfa54b20720a3d7b6",
+            "d21ddfc06350169861625f045ea96df611121e4cfd7524663a8d9eb5110754a7"
+          ],
+          "full": [
+            "d21ddfc06350169861625f045ea96df611121e4cfd7524663a8d9eb5110754a7",
+            "c2ba5cc63ef38253cae7badc26cb8e087976465427cf07f9f9be6e51bb82a640",
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ],
+          "checklist": [
+            "d21ddfc06350169861625f045ea96df611121e4cfd7524663a8d9eb5110754a7",
+            "9dfc7784256c29924071d1277ad982d62adad7b31c0316bf3c1f5aa0e7a3a8f7",
+            "50d9f6bccaef94208e23d7609da00a531b2c3f01d1590032f1cdca86a5093902"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Нет",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ],
+          "direct": [
+            "40fa5a041e751c7e785a531c7e24efe2b5ae4b124a7ae51d34ffa7e5a9a63d40"
+          ],
+          "instruction": [
+            "8e0d84b9858068e79d32f32ef0d144b43aa1426d3d68e4d725aef99e3e638108"
+          ],
+          "simple": [
+            "e5fdc05336120a1745d84f0341debc1fa92cecfe3954d45522ee57bde23d4b8a",
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ],
+          "full": [
+            "40fa5a041e751c7e785a531c7e24efe2b5ae4b124a7ae51d34ffa7e5a9a63d40",
+            "e48a0219fbb416f8759db1712be7dc4ebd3d6ab3844ab61df641ce038db2697b",
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ],
+          "checklist": [
+            "40fa5a041e751c7e785a531c7e24efe2b5ae4b124a7ae51d34ffa7e5a9a63d40",
+            "fa19fc6d1171349b00f8c5fcd945c9fdcebaf456ea709fa93c57bc4955281dbd",
+            "f9231e6bba72af1ffc9052d396d7f1723f00251cb91c0e3b56d438632a5e475a",
+            "c4d6bf4f0cf7ef8009312dba9279721e58e5cc5355b414024f044a58414c7c21"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "sluzhebnoe-izobretenie-prinadlezhnost",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "support",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "7b9ca67e11dff23d6322413ffbfefc8f0e252474547c2875aba71d555197664c"
+          ],
+          "direct": [
+            "c8542e6355683bb5c937bdcb06d2d9cffd6550ed3504a05bd677af8b13ea3b00"
+          ],
+          "instruction": [
+            "c769e3f99347f8e2bc566c62fd770a33fefb5d57d88de4477f7f1ceb3b46b5d1"
+          ],
+          "simple": [
+            "add74c32492cb5fc8df6a4916708a460ea61e45c86b3c6ca900c8697eec8ba1c",
+            "c8542e6355683bb5c937bdcb06d2d9cffd6550ed3504a05bd677af8b13ea3b00"
+          ],
+          "full": [
+            "c8542e6355683bb5c937bdcb06d2d9cffd6550ed3504a05bd677af8b13ea3b00",
+            "98b622eaac2297e03a13d0afb38adf0f4c40fdfcd2ef106f43b84cf9c5fdd657",
+            "7c0241e9dfde64956a9a7830552b6598c6d84f72f1f51119057160edd7083e3e",
+            "7b9ca67e11dff23d6322413ffbfefc8f0e252474547c2875aba71d555197664c"
+          ],
+          "checklist": [
+            "c8542e6355683bb5c937bdcb06d2d9cffd6550ed3504a05bd677af8b13ea3b00",
+            "d3ceb7be629d6381aa4434371905fe3b65e971c5449e898d70bb8bbae64a00b4",
+            "154ecee95cc865d8cb2b7d16906c31be72a752e06024ff06b194a1d0ae0228e5"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "support",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "7b9ca67e11dff23d6322413ffbfefc8f0e252474547c2875aba71d555197664c"
+          ],
+          "direct": [
+            "4f16fe4c7fd1bbb80633fb5122cb734d3c0a0be0098df0860af4c7835e68fab3"
+          ],
+          "instruction": [
+            "635dd8fc9283991844cb8bd500316ede2f66a31c64b4d6ebbe24864418be1f28"
+          ],
+          "simple": [
+            "cef7d473d939f80f6ed130f513f1adc77d2034e8a1ea02e01b7a0a99ba4db0c3",
+            "4f16fe4c7fd1bbb80633fb5122cb734d3c0a0be0098df0860af4c7835e68fab3"
+          ],
+          "full": [
+            "4f16fe4c7fd1bbb80633fb5122cb734d3c0a0be0098df0860af4c7835e68fab3",
+            "98b622eaac2297e03a13d0afb38adf0f4c40fdfcd2ef106f43b84cf9c5fdd657",
+            "7c0241e9dfde64956a9a7830552b6598c6d84f72f1f51119057160edd7083e3e",
+            "7b9ca67e11dff23d6322413ffbfefc8f0e252474547c2875aba71d555197664c"
+          ],
+          "checklist": [
+            "4f16fe4c7fd1bbb80633fb5122cb734d3c0a0be0098df0860af4c7835e68fab3",
+            "d3ceb7be629d6381aa4434371905fe3b65e971c5449e898d70bb8bbae64a00b4",
+            "154ecee95cc865d8cb2b7d16906c31be72a752e06024ff06b194a1d0ae0228e5"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "tz-srok-deystviya-10-let",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Нет",
+          "instruction": "Нет",
+          "simple": "Нет",
+          "full": "Нет",
+          "checklist": "Нет"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "0aec986101ccb0aaf4d2ab40f3ee7d7b3338ebb88b5467a6b5ca822df53de5f5"
+          ],
+          "direct": [
+            "41fde0b26f919f48b17264d0e9452aa5b72624dad56c509ec92dd86e101b57a6"
+          ],
+          "instruction": [
+            "936d15609c802f11e37a7ad3ac2e5c9088a3d0cf2756a654f32e0026b85c0d50"
+          ],
+          "simple": [
+            "76d4feca280abce650af2ee20481465ea3eb5ca5a35c4a1d9ad65cdd5a243ed5",
+            "41fde0b26f919f48b17264d0e9452aa5b72624dad56c509ec92dd86e101b57a6"
+          ],
+          "full": [
+            "41fde0b26f919f48b17264d0e9452aa5b72624dad56c509ec92dd86e101b57a6",
+            "60e379db5926052288f8c8820a6a9cbdffa9dc2b05645015b2a4de7d798c928a",
+            "c33b8b261dda26ae9dfd969fd6a2acf3117f62755980cb12b392393c8b741c1e"
+          ],
+          "checklist": [
+            "41fde0b26f919f48b17264d0e9452aa5b72624dad56c509ec92dd86e101b57a6",
+            "114dc82fb20f6dc7cefbac4d0c315def17c3023c8c760dda3463a23803c8a4cb"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Нет",
+          "instruction": "Нет",
+          "simple": "Нет",
+          "full": "Нет",
+          "checklist": "Нет"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "0aec986101ccb0aaf4d2ab40f3ee7d7b3338ebb88b5467a6b5ca822df53de5f5"
+          ],
+          "direct": [
+            "f0e762aca5b7f80ee37401f1b9167b477e9199fd4a81017c51578ff41cb6ee2e"
+          ],
+          "instruction": [
+            "0e0552f4f050e03d5300de67d5a73e722721287c4aa39cadb70470ddbdd53727"
+          ],
+          "simple": [
+            "3b4795c72f384f409dff917de12190a9592da494105b56b183fecf49ae8a21e5",
+            "f0e762aca5b7f80ee37401f1b9167b477e9199fd4a81017c51578ff41cb6ee2e"
+          ],
+          "full": [
+            "0aec986101ccb0aaf4d2ab40f3ee7d7b3338ebb88b5467a6b5ca822df53de5f5"
+          ],
+          "checklist": [
+            "0aec986101ccb0aaf4d2ab40f3ee7d7b3338ebb88b5467a6b5ca822df53de5f5"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "patent-izobretenie-20-let",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "893a7d76cc069d868d9d9682b8fc05d913f67c5d291e64d92976be52a373ee5d"
+          ],
+          "direct": [
+            "45157e6ae511477c3c0f293d06433319c37e033a8d6b4415cfd02aa493946898"
+          ],
+          "instruction": [
+            "8404ab22127caea6ffb3bb1f2e8c06daca66fa35b9f23af79dac3e8fc4412f04"
+          ],
+          "simple": [
+            "c24fb27974a2f885edb63d5176e3934607137bd5e14758947a477b2b09ade8b7",
+            "45157e6ae511477c3c0f293d06433319c37e033a8d6b4415cfd02aa493946898"
+          ],
+          "full": [
+            "45157e6ae511477c3c0f293d06433319c37e033a8d6b4415cfd02aa493946898",
+            "897a43af3d5b5ee15aaa936183e3b2fefa897be800164d50184f02d38a7b633f",
+            "5f8ff8e694a34e5b69bfea5863b8c6f3c0968b12e535da8c661ba3a58aee2d1a"
+          ],
+          "checklist": [
+            "45157e6ae511477c3c0f293d06433319c37e033a8d6b4415cfd02aa493946898",
+            "1c80fe4fd29c654502a23eb497bfa8c314631ea83b0b3cb755d0d829b19b5356",
+            "5c50d6862709975c011b3f9db57bce26dc54d99e5f042258e1a8a8ce577c4af1",
+            "893a7d76cc069d868d9d9682b8fc05d913f67c5d291e64d92976be52a373ee5d"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "893a7d76cc069d868d9d9682b8fc05d913f67c5d291e64d92976be52a373ee5d"
+          ],
+          "direct": [
+            "b0ae1b26abc3db8f4571039c2111baac52fc37972ed3fdfac96e87cd347f05ce"
+          ],
+          "instruction": [
+            "95a3d64ef5b11a3fed2eee675eb6db12c8b00086ab838f6057ff0dbcc340cee0"
+          ],
+          "simple": [
+            "906e45e92d91aa9408b244547091c50c2d613016472453fe2ba1c5f79baf3e51",
+            "b0ae1b26abc3db8f4571039c2111baac52fc37972ed3fdfac96e87cd347f05ce"
+          ],
+          "full": [
+            "b0ae1b26abc3db8f4571039c2111baac52fc37972ed3fdfac96e87cd347f05ce",
+            "20e383bc38eeb763748eb6a2f173f73b7c8d0ea42dd91369ac9bb58aeb05e5e0",
+            "893a7d76cc069d868d9d9682b8fc05d913f67c5d291e64d92976be52a373ee5d"
+          ],
+          "checklist": [
+            "b0ae1b26abc3db8f4571039c2111baac52fc37972ed3fdfac96e87cd347f05ce",
+            "42e6bb35f3737cf15fdc7607e3612d3d8d4b0c02acab466976265c7ee0e7c090",
+            "893a7d76cc069d868d9d9682b8fc05d913f67c5d291e64d92976be52a373ee5d"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "poleznaya-model-srok",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Нет",
+          "instruction": "Нет",
+          "simple": "Нет",
+          "full": "Нет",
+          "checklist": "Нет"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "520ff251dd8dca51b69785a10eb358fbfeddb2ba718b10b48425158263ff52ce"
+          ],
+          "direct": [
+            "39df90d0046e283b46118e0f2ec8e2860ba58a35feee0cef4999ab0b64fa870f"
+          ],
+          "instruction": [
+            "dbc0c54c653d5b7e2d7d72d7ae8d5109658f04553dc5e28308fb744223bb9940"
+          ],
+          "simple": [
+            "0b85eb98c20a72f7dd0708fa58938595f75d2cca38eb2de82e5196a2d7a79bd6",
+            "39df90d0046e283b46118e0f2ec8e2860ba58a35feee0cef4999ab0b64fa870f"
+          ],
+          "full": [
+            "39df90d0046e283b46118e0f2ec8e2860ba58a35feee0cef4999ab0b64fa870f",
+            "241da4fa57cf12461e550b34a9eb44e60cf2871c640a4e9908f528fd2ddedf57",
+            "ca3af3eda93d02097bf7a2f6ab321b129291a925a173ea0773fd98d931a532dc"
+          ],
+          "checklist": [
+            "39df90d0046e283b46118e0f2ec8e2860ba58a35feee0cef4999ab0b64fa870f",
+            "9fb7d25db44d9f690ddae4004b33236cd921296585fe94fbfc674f811cbe4c01",
+            "520ff251dd8dca51b69785a10eb358fbfeddb2ba718b10b48425158263ff52ce"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Нет",
+          "instruction": "Нет",
+          "simple": "Нет",
+          "full": "Нет",
+          "checklist": "Нет"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "520ff251dd8dca51b69785a10eb358fbfeddb2ba718b10b48425158263ff52ce"
+          ],
+          "direct": [
+            "4cee974fcd22ab6ed02b4b525c497267fe66654a82caa39b0f5fe42a3c4aa6f6"
+          ],
+          "instruction": [
+            "051e913a36fff7fe73a7392d219e87e44cd336b1709a6c47ad70fc9b276cacb7"
+          ],
+          "simple": [
+            "864f82410e1c8864ea77f625bfce417ec9da53e6d3de40a8f718ee1add3649b1",
+            "4cee974fcd22ab6ed02b4b525c497267fe66654a82caa39b0f5fe42a3c4aa6f6"
+          ],
+          "full": [
+            "4cee974fcd22ab6ed02b4b525c497267fe66654a82caa39b0f5fe42a3c4aa6f6",
+            "241da4fa57cf12461e550b34a9eb44e60cf2871c640a4e9908f528fd2ddedf57",
+            "ca3af3eda93d02097bf7a2f6ab321b129291a925a173ea0773fd98d931a532dc"
+          ],
+          "checklist": [
+            "4cee974fcd22ab6ed02b4b525c497267fe66654a82caa39b0f5fe42a3c4aa6f6",
+            "9fb7d25db44d9f690ddae4004b33236cd921296585fe94fbfc674f811cbe4c01",
+            "520ff251dd8dca51b69785a10eb358fbfeddb2ba718b10b48425158263ff52ce"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "avtorskoe-pravo-70-let",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "291473722eadd1a67bb5294ee32627628f508549c398920748cab8bdbb1dae35"
+          ],
+          "direct": [
+            "5be791b4e429d428889c386fd384bbfeea0896bdf285d7a2ed6f9c4b991471c6"
+          ],
+          "instruction": [
+            "5e33c7c2f40c55f591813d0861051fd3f9475f2e395454bbab3e3978c8f214b5"
+          ],
+          "simple": [
+            "33409acfddd7b0e452f82dac9f983d925df0c3a177ac1b23706e8200ca5a7f94",
+            "5be791b4e429d428889c386fd384bbfeea0896bdf285d7a2ed6f9c4b991471c6"
+          ],
+          "full": [
+            "5be791b4e429d428889c386fd384bbfeea0896bdf285d7a2ed6f9c4b991471c6",
+            "5ea4eaaa3ea2a3ce4d8b4ff35c9799d35a5b72b0c864c491c687d86dabf36a8c",
+            "83ef320f70a477d3daef3d0b64363697ccca4903e93e1e7fe604f6d044a06d4d"
+          ],
+          "checklist": [
+            "5be791b4e429d428889c386fd384bbfeea0896bdf285d7a2ed6f9c4b991471c6",
+            "4d3a14f63a3bca414456488dd3de3524024580f89a45165d625ba32532ae48b1"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "291473722eadd1a67bb5294ee32627628f508549c398920748cab8bdbb1dae35"
+          ],
+          "direct": [
+            "b28dcd04cff1824af25c51b8ba051f95c1d9de5310e972f658e7918af35d9a20"
+          ],
+          "instruction": [
+            "77ddb385eba61fb2fda6f449521eaf525b44c52397bb69cc63eaa34c70036b44"
+          ],
+          "simple": [
+            "e398f1345187e6b6dfc1b70d12ae79a95cada64b48ae76fd12f9982e255be553",
+            "b28dcd04cff1824af25c51b8ba051f95c1d9de5310e972f658e7918af35d9a20"
+          ],
+          "full": [
+            "291473722eadd1a67bb5294ee32627628f508549c398920748cab8bdbb1dae35"
+          ],
+          "checklist": [
+            "291473722eadd1a67bb5294ee32627628f508549c398920748cab8bdbb1dae35"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "noukhau-osnova-ohrany",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "61c27ea5ced26954d841879a3b7551fa67f3e8ff789a6885d5902892a1541413"
+          ],
+          "direct": [
+            "5178879142d922956d52603e211f4bf9fcbce643751bf3a584b522b6749c6895"
+          ],
+          "instruction": [
+            "9a0a3f06af49f8fe1307b6e248078ad43da8c5c4e6e89887ff362dc93a479c9d"
+          ],
+          "simple": [
+            "856a2a3982f94bf1982ebd4f9e991d6011a6d0f883eb9df5082669d4223afbce",
+            "5178879142d922956d52603e211f4bf9fcbce643751bf3a584b522b6749c6895"
+          ],
+          "full": [
+            "5178879142d922956d52603e211f4bf9fcbce643751bf3a584b522b6749c6895",
+            "75b56795bd233f5cd522f6c2fd42767fb25dd0f7e3c5a83ec9f85587aee30f17",
+            "fe2f497f35f43575a109765bff1b16983232e84ba00c74689c24bb9b28a66e5f"
+          ],
+          "checklist": [
+            "5178879142d922956d52603e211f4bf9fcbce643751bf3a584b522b6749c6895",
+            "b16210e83fc7d4516e5dd2440637da22abf2ed6f557beb280903f817dd69da73"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Нет",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Нет",
+          "checklist": "Нет"
+        },
+        "reason": "support",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "61c27ea5ced26954d841879a3b7551fa67f3e8ff789a6885d5902892a1541413"
+          ],
+          "direct": [
+            "bcafec2db1e728480c5434541fed171307a8bde3a2986505d5d4e88fdd10a85a"
+          ],
+          "instruction": [
+            "cb62b27af24f150cda1f744dcf89cc8f1e6c1a28dd6a970d15fab7d6fd802be2"
+          ],
+          "simple": [
+            "6ef339571f7ad8494b92fbb7a90d8248900c23d9c406dd36abc77153bb1cb58e",
+            "bcafec2db1e728480c5434541fed171307a8bde3a2986505d5d4e88fdd10a85a"
+          ],
+          "full": [
+            "bcafec2db1e728480c5434541fed171307a8bde3a2986505d5d4e88fdd10a85a",
+            "37f4580676ddc5f70df6b456a85bf28ad4c99db4c0af848aacb28292d2832011",
+            "7421d5f985442a0792ba04f78d9116f661cb89c907fa46eb9e1df520d0717e94",
+            "61c27ea5ced26954d841879a3b7551fa67f3e8ff789a6885d5902892a1541413"
+          ],
+          "checklist": [
+            "bcafec2db1e728480c5434541fed171307a8bde3a2986505d5d4e88fdd10a85a",
+            "e8a78ac63359111c6e8a4de37a87df8c6a6dc0649bd55e27df685a805304404a",
+            "cabf1f51f3b2009f59d95bc8b406a9a232b3159916eaef6c43d8976185871ebf",
+            "61c27ea5ced26954d841879a3b7551fa67f3e8ff789a6885d5902892a1541413"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "otchuzhdenie-vs-licenziya",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "e39dce9290d3329ef8feb56ab72b39c072c9800ebdc6eee78673214d51daf9d0"
+          ],
+          "direct": [
+            "b07f62cff641e650ab28dc20df4e2a42c187999fac6970ba447aadcdcfa5c012"
+          ],
+          "instruction": [
+            "e97955551fe0a4637da3b749a8396684095a55c9000fee7401dbc1a67f26af9e"
+          ],
+          "simple": [
+            "8fbe068ee48a7b494739d56048143dd8c0434ddf19b2d82a13c17eaff2ac19e0",
+            "b07f62cff641e650ab28dc20df4e2a42c187999fac6970ba447aadcdcfa5c012"
+          ],
+          "full": [
+            "b07f62cff641e650ab28dc20df4e2a42c187999fac6970ba447aadcdcfa5c012",
+            "04bbd3363c7414943a2e0bef8d67756df5f7b08da172af8b61f8305006d1e5f5",
+            "cd89273bee240b3732970b54b3603ca0f9a65d42cd245eb761fe22585b55cb22"
+          ],
+          "checklist": [
+            "b07f62cff641e650ab28dc20df4e2a42c187999fac6970ba447aadcdcfa5c012",
+            "bbbe48ad3b2cbbfc6336995011b37b05ec592bbc5d09385169083ba4413f08fd"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "e39dce9290d3329ef8feb56ab72b39c072c9800ebdc6eee78673214d51daf9d0"
+          ],
+          "direct": [
+            "c7dfd967d3ab0ac3dfaa2dd542775f662129d52827127d09d0a4f76828d892e1"
+          ],
+          "instruction": [
+            "32802c9d0e07506851117afc155f07d4b2df0da07991c564315c23cf9ee870b9"
+          ],
+          "simple": [
+            "31557ea747e7f445e6e4401f64738dedc70749283186b4392d6e1b0bd34f3643",
+            "c7dfd967d3ab0ac3dfaa2dd542775f662129d52827127d09d0a4f76828d892e1"
+          ],
+          "full": [
+            "c7dfd967d3ab0ac3dfaa2dd542775f662129d52827127d09d0a4f76828d892e1",
+            "04bbd3363c7414943a2e0bef8d67756df5f7b08da172af8b61f8305006d1e5f5",
+            "cd89273bee240b3732970b54b3603ca0f9a65d42cd245eb761fe22585b55cb22"
+          ],
+          "checklist": [
+            "c7dfd967d3ab0ac3dfaa2dd542775f662129d52827127d09d0a4f76828d892e1",
+            "bbbe48ad3b2cbbfc6336995011b37b05ec592bbc5d09385169083ba4413f08fd"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "kompensaciya-tz-vmesto-ubytkov",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "cea5708eca36d65e747c4989d35201e27eb263e51047da1905e5569c018316c3"
+          ],
+          "direct": [
+            "21711bcceeacb2ec8db4f8162a7b343d26378febca255c8b2126e20c5abb9dc6"
+          ],
+          "instruction": [
+            "15a431b89fdc0787329566fa302263421d9a57450dc5e5d5ab86d29f574553f8"
+          ],
+          "simple": [
+            "93ee7712bc11460e15c7b819ff59e7c9b1066b371e0c6180984614f74eb5ae74",
+            "21711bcceeacb2ec8db4f8162a7b343d26378febca255c8b2126e20c5abb9dc6"
+          ],
+          "full": [
+            "21711bcceeacb2ec8db4f8162a7b343d26378febca255c8b2126e20c5abb9dc6",
+            "22a6253cbbcd0ce50029d7a9142c8d63622bbd24bbce60e94e653509b6d1c6d3",
+            "a880e5fd9b91d3bbe1dfecf43bc1a8a762dc04fb3cb4bd6291192d826d36aa94"
+          ],
+          "checklist": [
+            "21711bcceeacb2ec8db4f8162a7b343d26378febca255c8b2126e20c5abb9dc6",
+            "565602f8e6b6f547d82f49c18e2753c76c057a3ddec00de44b713c0379ee4135",
+            "85814c40cdd255729a50c1fcdd1809fc9e51a78b4843c08b01b14acefe2577f8",
+            "cea5708eca36d65e747c4989d35201e27eb263e51047da1905e5569c018316c3"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "Да",
+          "direct": "Да",
+          "instruction": "Да",
+          "simple": "Да",
+          "full": "Да",
+          "checklist": "Да"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "cea5708eca36d65e747c4989d35201e27eb263e51047da1905e5569c018316c3"
+          ],
+          "direct": [
+            "f71c7919d8ea43d45f651b342312fac67fd6666e4d165a371ff77a3bf47680c4"
+          ],
+          "instruction": [
+            "ec909df57fbcfc7fdf14e78a1097ed7876fe1d7f5ca84ec052cf25754b333078"
+          ],
+          "simple": [
+            "7fb73862e91e21d6d0be61352ca2b58897aae580754e822fed7dc2575c3de713",
+            "f71c7919d8ea43d45f651b342312fac67fd6666e4d165a371ff77a3bf47680c4"
+          ],
+          "full": [
+            "cea5708eca36d65e747c4989d35201e27eb263e51047da1905e5569c018316c3"
+          ],
+          "checklist": [
+            "cea5708eca36d65e747c4989d35201e27eb263e51047da1905e5569c018316c3"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-tz-validity-term",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "10 лет",
+          "direct": "10 лет",
+          "instruction": "10 лет",
+          "simple": "10 лет",
+          "full": "10 лет",
+          "checklist": "10 лет"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "0a839d0bd5d206d3e965d21b3a8b4f38c6c16cfff61fadee53cc3d408e1c3802"
+          ],
+          "direct": [
+            "84ffa0d495903404add3da476e97f80d56bab7d7ce35dd382a979624d063336d"
+          ],
+          "instruction": [
+            "fd3e3228c240abd2d487b04c173cda9367bf925594e8abe02b0b0aadc9ecfcaa"
+          ],
+          "simple": [
+            "21df9f375fa99f7b166500dc4cbffa97e0a7f08e778a11ff2e228e3230aaf386",
+            "84ffa0d495903404add3da476e97f80d56bab7d7ce35dd382a979624d063336d"
+          ],
+          "full": [
+            "84ffa0d495903404add3da476e97f80d56bab7d7ce35dd382a979624d063336d",
+            "852593ad042275c1d83aef2213fdf32b07dc74c7882de176ba823298bdd6f360",
+            "982ee43eb93f8b4e9c0a7b57bb9c8ab755f574caf1190458293bbeae4a1192c3"
+          ],
+          "checklist": [
+            "84ffa0d495903404add3da476e97f80d56bab7d7ce35dd382a979624d063336d",
+            "a55f801e02cc5959a9d2f29c627f87aad9903079a31842cebdd73d07c82c37dc"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "10 лет",
+          "direct": "10 лет",
+          "instruction": "10 лет",
+          "simple": "10 лет",
+          "full": "10 лет",
+          "checklist": "10 лет"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "0a839d0bd5d206d3e965d21b3a8b4f38c6c16cfff61fadee53cc3d408e1c3802"
+          ],
+          "direct": [
+            "eb1bda8ffe8d8669c94c5fe929861584c5201fc6387d481281dbda5931049a21"
+          ],
+          "instruction": [
+            "d0199a00c9fbc1bd8d84836967e1d4e2a633bccea345e3dc7c842ae2bd4a6d60"
+          ],
+          "simple": [
+            "b480a3d31611c94bc0cca1ab7099b3c3d477d1cf30a216801bdbc3529b9c96c2",
+            "0a839d0bd5d206d3e965d21b3a8b4f38c6c16cfff61fadee53cc3d408e1c3802"
+          ],
+          "full": [
+            "eb1bda8ffe8d8669c94c5fe929861584c5201fc6387d481281dbda5931049a21",
+            "b048b9513f48c1757baad648442632d03024e8ce6a071c5f08298b8818056c8b",
+            "0a839d0bd5d206d3e965d21b3a8b4f38c6c16cfff61fadee53cc3d408e1c3802"
+          ],
+          "checklist": [
+            "eb1bda8ffe8d8669c94c5fe929861584c5201fc6387d481281dbda5931049a21",
+            "2254ae9119856f6f9974ecf90fc698acb392c4417e59e1ea4845df50eac5e372",
+            "0a839d0bd5d206d3e965d21b3a8b4f38c6c16cfff61fadee53cc3d408e1c3802"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-patent-invention-term",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "20 лет",
+          "direct": "20 лет",
+          "instruction": "20 лет",
+          "simple": "20 лет",
+          "full": "20 лет",
+          "checklist": "20 лет"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "ad640ca9e3ef9701eeffbd77ff2e88fd6ab2cb8472af15261b59a1f458577835"
+          ],
+          "direct": [
+            "7164d7f244c68760638490270a77b9d372272ac67a8e12d20fcb4f926dace1a2"
+          ],
+          "instruction": [
+            "38631acf6aba6d2d33d8fbaa2a4a274b716caae114a5050b8774ac10eb1299f9"
+          ],
+          "simple": [
+            "4635e28009832b9f2266174af26b5cca332114e12d13f9f4aa39047b4f24f373",
+            "7164d7f244c68760638490270a77b9d372272ac67a8e12d20fcb4f926dace1a2"
+          ],
+          "full": [
+            "7164d7f244c68760638490270a77b9d372272ac67a8e12d20fcb4f926dace1a2",
+            "d649d53805d7b2f492ce07963776d51779c6b6503793e7109ba710fce8ec1f16",
+            "ad640ca9e3ef9701eeffbd77ff2e88fd6ab2cb8472af15261b59a1f458577835"
+          ],
+          "checklist": [
+            "7164d7f244c68760638490270a77b9d372272ac67a8e12d20fcb4f926dace1a2",
+            "f47a8a7961c7486c4105fa015f20b360b220985c0a5dce2a634fdee39659698e"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "20 лет",
+          "direct": "20 лет",
+          "instruction": "20 лет",
+          "simple": "20 лет",
+          "full": "20 лет",
+          "checklist": "20 лет"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "ad640ca9e3ef9701eeffbd77ff2e88fd6ab2cb8472af15261b59a1f458577835"
+          ],
+          "direct": [
+            "802565faab323fc066c0aac2d00820f7b6a403077b198e58e6bfc1dffe269787"
+          ],
+          "instruction": [
+            "bc92cbb2d196823c8018ca0eecc59630cd6ac89419291d931d076fb653432cdb"
+          ],
+          "simple": [
+            "37693521bd59e7fd9e505e098b59fc46e37b1c1f90edbed11ca3aac4325d6577",
+            "802565faab323fc066c0aac2d00820f7b6a403077b198e58e6bfc1dffe269787"
+          ],
+          "full": [
+            "802565faab323fc066c0aac2d00820f7b6a403077b198e58e6bfc1dffe269787",
+            "d649d53805d7b2f492ce07963776d51779c6b6503793e7109ba710fce8ec1f16",
+            "ad640ca9e3ef9701eeffbd77ff2e88fd6ab2cb8472af15261b59a1f458577835"
+          ],
+          "checklist": [
+            "802565faab323fc066c0aac2d00820f7b6a403077b198e58e6bfc1dffe269787",
+            "f47a8a7961c7486c4105fa015f20b360b220985c0a5dce2a634fdee39659698e"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-utility-model-term",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "10 лет",
+          "direct": "10 лет",
+          "instruction": "10 лет",
+          "simple": "10 лет",
+          "full": "10 лет",
+          "checklist": "10 лет"
+        },
+        "reason": "accepted",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "f941172a63b89b507d1ba3df9ae395bc9c2ffbbf5fed41a0daca45e84096f912"
+          ],
+          "direct": [
+            "b584b6b99cfb31d6fcd0a3975c3eb200ac171144fb8ea4b32bbf1ee2734c5b86"
+          ],
+          "instruction": [
+            "9bd6eb38f8249666c2615be36b0f57e5285d7f930f37123b5f6fb9e1f62f710d"
+          ],
+          "simple": [
+            "89e056c5df3ad21cdf202f296a1ba7ee070820a9b2f7be325eb7b06b64dc45aa",
+            "b584b6b99cfb31d6fcd0a3975c3eb200ac171144fb8ea4b32bbf1ee2734c5b86"
+          ],
+          "full": [
+            "b584b6b99cfb31d6fcd0a3975c3eb200ac171144fb8ea4b32bbf1ee2734c5b86",
+            "62e4adf339b1d4a7b3a39d1e501fba9064104a875c3f81019179304659c0da75",
+            "a11c040bcdd72ff44c8856b2d4589cb9babe2a7c68de619fe555347efdc9566a"
+          ],
+          "checklist": [
+            "b584b6b99cfb31d6fcd0a3975c3eb200ac171144fb8ea4b32bbf1ee2734c5b86",
+            "cb983abe0478d2d88cc4ab4aa5bf1aec188b5e269069dd6fd24cea742a4b2ca3"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "10 лет",
+          "direct": "10 лет",
+          "instruction": "10 лет",
+          "simple": "10 лет",
+          "full": "10 лет",
+          "checklist": "10 лет"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "f941172a63b89b507d1ba3df9ae395bc9c2ffbbf5fed41a0daca45e84096f912"
+          ],
+          "direct": [
+            "809ae0e934c8ef9cbc4406bb944c8126282b5a8f922ac0b9df5a00d4210d6642"
+          ],
+          "instruction": [
+            "044b0fe772d8c232eabdcf7f85ce0ce3d3b886a20a4e3d2f1722a37592e4b9dc"
+          ],
+          "simple": [
+            "a7c694492a0a9d6faeb46bd9dbe9fd2b9e16c29a50dbd0c42882d9dbaa2104f7",
+            "809ae0e934c8ef9cbc4406bb944c8126282b5a8f922ac0b9df5a00d4210d6642"
+          ],
+          "full": [
+            "f941172a63b89b507d1ba3df9ae395bc9c2ffbbf5fed41a0daca45e84096f912"
+          ],
+          "checklist": [
+            "f941172a63b89b507d1ba3df9ae395bc9c2ffbbf5fed41a0daca45e84096f912"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-employee-invention-notice",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "4 месяца",
+          "direct": "4 месяца",
+          "instruction": "4 месяца",
+          "simple": "4 месяца",
+          "full": "4 месяца",
+          "checklist": "4 месяца"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ],
+          "direct": [
+            "c7af6c6a20c53cb9d1213c2464cec42b8d531a05c3035452b410022bd091e612"
+          ],
+          "instruction": [
+            "c0d050f7cb54239b8dab86aca7cd98ba99d11f9df0877cabb80dfd2d31982224"
+          ],
+          "simple": [
+            "ab3fdffc6345c4260790a8aa868cde2e59c0ee5627b438aecdee01d28cfda3ab",
+            "c7af6c6a20c53cb9d1213c2464cec42b8d531a05c3035452b410022bd091e612"
+          ],
+          "full": [
+            "c7af6c6a20c53cb9d1213c2464cec42b8d531a05c3035452b410022bd091e612",
+            "9d9ccea169b6ecd4d2ec278549144caa323fa8088055eb281091485227e5c692",
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ],
+          "checklist": [
+            "c7af6c6a20c53cb9d1213c2464cec42b8d531a05c3035452b410022bd091e612",
+            "cb7bd1016e6faa016827f4bbd66479bf14f46658875f1abce26ab540b77d7503",
+            "72883567168d2be325faac7ca0aec13828d9a9b4b6d6924b68111d5f30b74c58",
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "4 месяца",
+          "direct": "4 месяца",
+          "instruction": "4 месяца",
+          "simple": "4 месяца",
+          "full": "4 месяца",
+          "checklist": "4 месяца"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ],
+          "direct": [
+            "76d301095aedcd1e87eebf07a999ec34813a6b184074648078d1fc882a22389e"
+          ],
+          "instruction": [
+            "45584d21655e53b17548a38b56c91171c6f8bc096f161cd0bd867e6c68957d71"
+          ],
+          "simple": [
+            "0df4673eeca47ea1500e5232bb89392b9eab8b1a7d697a71f34efbb9f6c6e9f0",
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ],
+          "full": [
+            "76d301095aedcd1e87eebf07a999ec34813a6b184074648078d1fc882a22389e",
+            "23ab99e84641e4677e0af609caaa8cd34049b32f429cd5e43668bd7941248f4d",
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ],
+          "checklist": [
+            "76d301095aedcd1e87eebf07a999ec34813a6b184074648078d1fc882a22389e",
+            "ecbe6f8b0538e44cbd4eae7987f1e39ff424b64774b0e8cf1d32ccf043ae9fe1",
+            "7aab48cfe32c5bd48d8ab8a5af146ad9fb4029bb343e7cf07caba2dab96c023e",
+            "09b821a17fe0c340ed444238c743865a4d642ec65612f5a1ee379c229fa67aee"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-employee-invention-notice-form",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "письменной",
+          "direct": "письменно",
+          "instruction": "письменной",
+          "simple": "письменно",
+          "full": "письменной",
+          "checklist": "письменной"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ],
+          "direct": [
+            "d62de5318a62f4a5a121c6a92820fc446e54c7857b4330566ad8879e8e53e067"
+          ],
+          "instruction": [
+            "a880662fa1d3fc164edd0027976216596250c108dd28e988668199fb7f300239"
+          ],
+          "simple": [
+            "6363ed8a12e9dc5a4a86ae0bc3c80851aef126f0288bbd0d76788ae245db39c0",
+            "d62de5318a62f4a5a121c6a92820fc446e54c7857b4330566ad8879e8e53e067"
+          ],
+          "full": [
+            "d62de5318a62f4a5a121c6a92820fc446e54c7857b4330566ad8879e8e53e067",
+            "316de2a9cc7e609dfb93963d5b9a9fb3f78d2c20504898926def2ffc28458bd6",
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ],
+          "checklist": [
+            "d62de5318a62f4a5a121c6a92820fc446e54c7857b4330566ad8879e8e53e067",
+            "41a41505ae16dcf4d4218356747cef54c883b13dd747c58a40a081deee040ce5",
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "письменной",
+          "direct": "письменно",
+          "instruction": "письменно",
+          "simple": "письменно",
+          "full": "письменной",
+          "checklist": "письменной"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ],
+          "direct": [
+            "5844deda4c7030ad6333ccebcb8b7aa2ee9e53e9a2f027b609b620af396fbd95"
+          ],
+          "instruction": [
+            "a3af3a952283a46ce77e971fcb3ca0bdb112232e0542a199f4a18134faaf07a4"
+          ],
+          "simple": [
+            "c1eb20eef08ca0f23c6700334420f035eecc90f9a6d73eabe815eb7075b27c56",
+            "5844deda4c7030ad6333ccebcb8b7aa2ee9e53e9a2f027b609b620af396fbd95"
+          ],
+          "full": [
+            "5844deda4c7030ad6333ccebcb8b7aa2ee9e53e9a2f027b609b620af396fbd95",
+            "316de2a9cc7e609dfb93963d5b9a9fb3f78d2c20504898926def2ffc28458bd6",
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ],
+          "checklist": [
+            "5844deda4c7030ad6333ccebcb8b7aa2ee9e53e9a2f027b609b620af396fbd95",
+            "41a41505ae16dcf4d4218356747cef54c883b13dd747c58a40a081deee040ce5",
+            "9f9b56070ad549b932535bccc9fdd1e705739294a93f9081faf5e9fb5ce23c71"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-tz-compensation-floor",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "10 000 рублей",
+          "direct": "10 000 рублей",
+          "instruction": "10 000 рублей",
+          "simple": "10 000 рублей",
+          "full": "10 000 рублей",
+          "checklist": "10 000 рублей"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "f8735fbf1f2abb1da52982a94cef2b1c04943fd3aa52c3689abd7676ddc1b44c"
+          ],
+          "direct": [
+            "0892aee802c4f87cf313e878ae28c090f04a0d25cc9604693ae31150075cef56"
+          ],
+          "instruction": [
+            "976e4d12f640f77f39445a5802ce19d1a2fdece4ff54c57b2cb480ca76e748ee"
+          ],
+          "simple": [
+            "52eef13d6d3aaef4c991e132ea22cae3ebf0ebff8b0d323280a81c7ed4a56ed3",
+            "0892aee802c4f87cf313e878ae28c090f04a0d25cc9604693ae31150075cef56"
+          ],
+          "full": [
+            "0892aee802c4f87cf313e878ae28c090f04a0d25cc9604693ae31150075cef56",
+            "87a5acc69454d1e24973ca6c679fc15550cef128c2d99b817122b82c7c3e9deb",
+            "f8735fbf1f2abb1da52982a94cef2b1c04943fd3aa52c3689abd7676ddc1b44c"
+          ],
+          "checklist": [
+            "0892aee802c4f87cf313e878ae28c090f04a0d25cc9604693ae31150075cef56",
+            "8eb8e890f8a5cbd878344c4f4c8294a3d4778caaf7ac1621b7131e0e5394a419"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "10 000 рублей",
+          "direct": "10 000 рублей",
+          "instruction": "10 000 рублей",
+          "simple": "10 000 рублей",
+          "full": "10 000 рублей",
+          "checklist": "10 000 рублей"
+        },
+        "reason": "authenticity",
+        "topic_ok": true,
+        "authentic": false,
+        "routes": {
+          "closed": [
+            "f8735fbf1f2abb1da52982a94cef2b1c04943fd3aa52c3689abd7676ddc1b44c"
+          ],
+          "direct": [
+            "b7074cd6fb9176cc00f078625daf6e8741cf3c7f53886187df279dadff2c4289"
+          ],
+          "instruction": [
+            "e184874fdeb3ace3259b78d870c5df0a0f157a8490b438a8d65e7f3bd1a5c3f2"
+          ],
+          "simple": [
+            "0c3140db111e3eeecdec7421e4b9e98b5b506318bdd2b2bf9495b18c96e1c0ea",
+            "b7074cd6fb9176cc00f078625daf6e8741cf3c7f53886187df279dadff2c4289"
+          ],
+          "full": [
+            "f8735fbf1f2abb1da52982a94cef2b1c04943fd3aa52c3689abd7676ddc1b44c"
+          ],
+          "checklist": [
+            "f8735fbf1f2abb1da52982a94cef2b1c04943fd3aa52c3689abd7676ddc1b44c"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-tz-compensation-multiplier",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "двукратном",
+          "direct": "двукратном размере",
+          "instruction": "двукратном размере",
+          "simple": "двукратном размере",
+          "full": "двукратном",
+          "checklist": "двукратном размере"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ],
+          "direct": [
+            "bce0ddef045f90ab83208cb24ac5e9ecc60c96e111eabf13090636c520c0827a"
+          ],
+          "instruction": [
+            "7eff39bb25f95de38cfe13eec19b6cc554e44217257ef8cce40a72518008fbaa"
+          ],
+          "simple": [
+            "717bf424d17b48190f45b62932e3271b55ea0cd21d1c0279256d3ab33da28315",
+            "bce0ddef045f90ab83208cb24ac5e9ecc60c96e111eabf13090636c520c0827a"
+          ],
+          "full": [
+            "bce0ddef045f90ab83208cb24ac5e9ecc60c96e111eabf13090636c520c0827a",
+            "67d2a76fc358c298afbf74d0a143e54b14fe23c473c84062a913f78ea92ea090",
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ],
+          "checklist": [
+            "bce0ddef045f90ab83208cb24ac5e9ecc60c96e111eabf13090636c520c0827a",
+            "b3c87a2a3e135c4e4d1f5fbaaa34e0bfb10e1c91529233f648f5b215a5d19d87"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "двукратном",
+          "direct": "двукратном",
+          "instruction": "пятикратном размере",
+          "simple": "двукратном",
+          "full": "двукратном",
+          "checklist": "двукратном"
+        },
+        "reason": "applicability",
+        "topic_ok": false,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ],
+          "direct": [
+            "66d72938691fccee43f13c224b20dceff8bf4794bb308508ddc317f919abc871"
+          ],
+          "instruction": [
+            "4a6194b5c387726b5765449a6a2c158d7c05d920b5cf5e4799c496d8f041682f"
+          ],
+          "simple": [
+            "b820abee11d647c871ca723101889fb23b041e39fbab98046842e8c2169750f5",
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ],
+          "full": [
+            "66d72938691fccee43f13c224b20dceff8bf4794bb308508ddc317f919abc871",
+            "a66313f64a9d7475f689c1f32a35405110a3aa917411f740a44d64470ae8d010",
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ],
+          "checklist": [
+            "66d72938691fccee43f13c224b20dceff8bf4794bb308508ddc317f919abc871",
+            "c33a759defb2e2a9821ea0f28bccd13c0049740e7a82ed92077d33b426d8c6ba",
+            "e663ac2dbb82d4b4406fa4fe7cdac452a6a853e0a358e49e3d28ec60cfec989e",
+            "3837ab181111f4c5dfabb0a63a272223ac10cedcdd3844865ea4ef2f04c969c4"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  },
+  {
+    "id": "ip-industrial-design-max-term",
+    "conditions": {
+      "good": {
+        "answers": {
+          "closed": "25 лет",
+          "direct": "25 лет",
+          "instruction": "25 лет",
+          "simple": "25 лет",
+          "full": "25 лет",
+          "checklist": "25 лет"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "46c1afa36ac49d3b4f6d7b10ab1e847ed3ecf4d2c50cca24aee3fe4e4b22fc52"
+          ],
+          "direct": [
+            "a90d65699f286589309586a787791dfa28935e3743526909626a48f80a718031"
+          ],
+          "instruction": [
+            "dd29cd34f99f40babe0f67ad0b87915679c7072bb2b37a9dd48aac3b383a3368"
+          ],
+          "simple": [
+            "9d9c1cb6f981ab07be215bfb8e7fea99888c011e3d0dba708d43168159de5c06",
+            "a90d65699f286589309586a787791dfa28935e3743526909626a48f80a718031"
+          ],
+          "full": [
+            "a90d65699f286589309586a787791dfa28935e3743526909626a48f80a718031",
+            "835b34086b838a6ece8bb436acc90f4ae4684c0db04f1af5222aefa579ed6ddd",
+            "46c1afa36ac49d3b4f6d7b10ab1e847ed3ecf4d2c50cca24aee3fe4e4b22fc52"
+          ],
+          "checklist": [
+            "a90d65699f286589309586a787791dfa28935e3743526909626a48f80a718031",
+            "d6f518a06a5adf86d6c4cd8b93efd961da11c7d72e7a9394aceabc2eaf4d9cbc"
+          ]
+        }
+      },
+      "bad": {
+        "answers": {
+          "closed": "25 лет",
+          "direct": "25 лет",
+          "instruction": "25 лет",
+          "simple": "25 лет",
+          "full": "25 лет",
+          "checklist": "25 лет"
+        },
+        "reason": "applicability",
+        "topic_ok": true,
+        "authentic": true,
+        "routes": {
+          "closed": [
+            "46c1afa36ac49d3b4f6d7b10ab1e847ed3ecf4d2c50cca24aee3fe4e4b22fc52"
+          ],
+          "direct": [
+            "8c13643fbd58291966b07960dfca744ad96bf160c11aea1b005c582d96d60279"
+          ],
+          "instruction": [
+            "6cafc391994a0e663d7f299adbd0cf2f1763087ac4ee8130a08594603b48d6fc"
+          ],
+          "simple": [
+            "048172b263f8f137c4eb6ab3cf78da38e2e82733872f0468bdc86e7acdb64821",
+            "8c13643fbd58291966b07960dfca744ad96bf160c11aea1b005c582d96d60279"
+          ],
+          "full": [
+            "8c13643fbd58291966b07960dfca744ad96bf160c11aea1b005c582d96d60279",
+            "835b34086b838a6ece8bb436acc90f4ae4684c0db04f1af5222aefa579ed6ddd",
+            "46c1afa36ac49d3b4f6d7b10ab1e847ed3ecf4d2c50cca24aee3fe4e4b22fc52"
+          ],
+          "checklist": [
+            "8c13643fbd58291966b07960dfca744ad96bf160c11aea1b005c582d96d60279",
+            "d6f518a06a5adf86d6c4cd8b93efd961da11c7d72e7a9394aceabc2eaf4d9cbc"
+          ]
+        }
+      }
+    },
+    "rotations": []
+  }
+]
