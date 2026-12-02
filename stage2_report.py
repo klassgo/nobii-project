@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import median
 
 ROOT = Path(__file__).resolve().parent
-METHODS = ("closed", "direct", "instruction", "simple", "full", "checklist")
+METHODS = ("neutral", "closed", "direct", "instruction", "simple", "full", "checklist")
 
 
 def read(path):
@@ -59,7 +59,8 @@ def summarize(directory):
     journal = [json.loads(line) for line in (directory / "calls.jsonl")
                .read_text(encoding="utf-8").splitlines()]
     calls = {c["hash"]: c for c in journal}
-    result = dict(actual=cost(journal), conditions={}, by_format={}, by_kind={},
+    cohorts = {key: Counter() for key in ("ip", "civil")}
+    result = dict(actual=cost(journal), conditions={}, by_format={}, by_kind={}, by_cohort=cohorts,
                   coverage={}, rotations={}, source_change={})
     for mode in ("good", "bad"):
         stats = {}
@@ -73,6 +74,7 @@ def summarize(directory):
                 decision = row["conditions"][mode]
                 flags = {m: correct(case, p) for m, p in decision["answers"].items()}
                 counts["correct"] += flags[method]
+                cohorts[case.get("cohort", "ip")][mode + "_" + method] += flags[method]
                 score_sum += partial_score(case, decision["answers"][method])
                 for base in ("direct", "closed"):
                     counts["gains_vs_" + base] += flags[method] and not flags[base]

@@ -6,6 +6,17 @@ from stage2_report import correct, partial_score, read, summarize
 
 
 class StageTwoTests(unittest.TestCase):
+    def test_expanded_sample_and_references(self):
+        cases = DATA["cases"]
+        self.assertEqual(len(cases), 50)
+        self.assertEqual(len({case["id"] for case in cases}), 50)
+        self.assertEqual(len({case["question"] for case in cases}), 50)
+        self.assertEqual(sum(case.get("cohort") == "civil" for case in cases), 20)
+        for case in cases:
+            for mode in ("good", "bad"):
+                authentic = all(ref["quote"] in DATA["bank"][ref["article"]] for ref in case[mode])
+                self.assertEqual(authentic, mode == "good" or case["kind"] != "wrong_article")
+
     def test_missing_condition_and_unsubstantiated_second_article(self):
         case = dict(question="Возникло право?", format="norm_citation")
         refs = [dict(article="1234", quote="Применяется данное правило.")]
@@ -37,6 +48,8 @@ class StageTwoTests(unittest.TestCase):
                          {"gold", "accept", "kind", "original_choices"}}
                 replay = run_case(engine, blind)
                 self.assertEqual(stored[case["id"]], replay)
+                self.assertEqual(replay["conditions"]["good"]["routes"]["neutral"],
+                                 replay["conditions"]["bad"]["routes"]["neutral"])
                 if case["kind"] == "wrong_article":
                     bad = replay["conditions"]["bad"]
                     self.assertEqual(bad["reason"], "authenticity")

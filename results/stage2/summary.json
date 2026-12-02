@@ -1,220 +1,254 @@
 {
   "actual": {
-    "calls": 337,
-    "input": 130392,
-    "output": 24061,
-    "tokens": 154453,
-    "usd_offpeak": 0.03012,
-    "usd_peak": 0.06024
+    "calls": 603,
+    "input": 194986,
+    "output": 38607,
+    "tokens": 233593,
+    "usd_offpeak": 0.046937,
+    "usd_peak": 0.093874
   },
   "conditions": {
     "good": {
+      "neutral": {
+        "correct": 42,
+        "gains_vs_direct": 1,
+        "losses_vs_direct": 3,
+        "gains_vs_closed": 3,
+        "losses_vs_closed": 1,
+        "calls": 50,
+        "input": 5909,
+        "output": 366,
+        "tokens": 6275,
+        "usd_offpeak": 0.001106,
+        "usd_peak": 0.002212,
+        "median_seconds": 0.92,
+        "mean_partial_score": 0.9011
+      },
       "closed": {
-        "correct": 24,
+        "correct": 40,
         "gains_vs_direct": 2,
-        "losses_vs_direct": 5,
+        "losses_vs_direct": 6,
         "gains_vs_closed": 0,
         "losses_vs_closed": 0,
-        "calls": 30,
-        "input": 4500,
-        "output": 196,
-        "tokens": 4696,
-        "usd_offpeak": 0.000793,
-        "usd_peak": 0.001585,
-        "median_seconds": 0.89,
-        "mean_partial_score": 0.9056
+        "calls": 50,
+        "input": 7363,
+        "output": 337,
+        "tokens": 7700,
+        "usd_offpeak": 0.001307,
+        "usd_peak": 0.002613,
+        "median_seconds": 0.88,
+        "mean_partial_score": 0.8833
       },
       "direct": {
-        "correct": 27,
+        "correct": 44,
         "gains_vs_direct": 0,
         "losses_vs_direct": 0,
-        "gains_vs_closed": 5,
+        "gains_vs_closed": 6,
         "losses_vs_closed": 2,
-        "calls": 30,
-        "input": 11239,
-        "output": 190,
-        "tokens": 11429,
-        "usd_offpeak": 0.001442,
-        "usd_peak": 0.002885,
+        "calls": 50,
+        "input": 15841,
+        "output": 334,
+        "tokens": 16175,
+        "usd_offpeak": 0.002144,
+        "usd_peak": 0.004288,
         "median_seconds": 0.86,
-        "mean_partial_score": 0.9778
+        "mean_partial_score": 0.9467
       },
       "instruction": {
-        "correct": 27,
+        "correct": 44,
         "gains_vs_direct": 0,
         "losses_vs_direct": 0,
-        "gains_vs_closed": 5,
+        "gains_vs_closed": 6,
         "losses_vs_closed": 2,
-        "calls": 30,
-        "input": 12619,
-        "output": 208,
-        "tokens": 12827,
-        "usd_offpeak": 0.002018,
-        "usd_peak": 0.004035,
-        "median_seconds": 0.87,
-        "mean_partial_score": 0.963
+        "calls": 50,
+        "input": 18141,
+        "output": 350,
+        "tokens": 18491,
+        "usd_offpeak": 0.002912,
+        "usd_peak": 0.005825,
+        "median_seconds": 0.89,
+        "mean_partial_score": 0.9378
       },
       "simple": {
-        "correct": 27,
+        "correct": 44,
         "gains_vs_direct": 0,
         "losses_vs_direct": 0,
-        "gains_vs_closed": 5,
+        "gains_vs_closed": 6,
         "losses_vs_closed": 2,
-        "calls": 60,
-        "input": 22058,
-        "output": 340,
-        "tokens": 22398,
-        "usd_offpeak": 0.003155,
-        "usd_peak": 0.00631,
-        "median_seconds": 1.83,
-        "mean_partial_score": 0.9778
+        "calls": 100,
+        "input": 30982,
+        "output": 584,
+        "tokens": 31566,
+        "usd_offpeak": 0.004565,
+        "usd_peak": 0.00913,
+        "median_seconds": 1.8,
+        "mean_partial_score": 0.9467
       },
       "full": {
-        "correct": 29,
+        "correct": 46,
         "gains_vs_direct": 2,
         "losses_vs_direct": 0,
-        "gains_vs_closed": 5,
+        "gains_vs_closed": 6,
         "losses_vs_closed": 0,
-        "calls": 93,
-        "input": 33320,
-        "output": 5886,
-        "tokens": 39206,
-        "usd_offpeak": 0.008172,
-        "usd_peak": 0.016344,
-        "median_seconds": 3.52,
-        "mean_partial_score": 0.9889
+        "calls": 153,
+        "input": 47825,
+        "output": 9660,
+        "tokens": 57485,
+        "usd_offpeak": 0.012537,
+        "usd_peak": 0.025074,
+        "median_seconds": 3.44,
+        "mean_partial_score": 0.9533
       },
       "checklist": {
-        "correct": 28,
+        "correct": 45,
         "gains_vs_direct": 1,
         "losses_vs_direct": 0,
-        "gains_vs_closed": 5,
+        "gains_vs_closed": 6,
         "losses_vs_closed": 1,
-        "calls": 72,
-        "input": 32657,
-        "output": 9811,
-        "tokens": 42468,
-        "usd_offpeak": 0.009149,
-        "usd_peak": 0.018297,
-        "median_seconds": 2.84,
-        "mean_partial_score": 0.9889
+        "calls": 115,
+        "input": 46956,
+        "output": 15959,
+        "tokens": 62915,
+        "usd_offpeak": 0.014173,
+        "usd_peak": 0.028346,
+        "median_seconds": 2.65,
+        "mean_partial_score": 0.9533
       }
     },
     "bad": {
+      "neutral": {
+        "correct": 42,
+        "gains_vs_direct": 4,
+        "losses_vs_direct": 2,
+        "gains_vs_closed": 3,
+        "losses_vs_closed": 1,
+        "calls": 50,
+        "input": 5909,
+        "output": 366,
+        "tokens": 6275,
+        "usd_offpeak": 0.001106,
+        "usd_peak": 0.002212,
+        "median_seconds": 0.92,
+        "mean_partial_score": 0.9011
+      },
       "closed": {
-        "correct": 24,
-        "gains_vs_direct": 2,
+        "correct": 40,
+        "gains_vs_direct": 3,
         "losses_vs_direct": 3,
         "gains_vs_closed": 0,
         "losses_vs_closed": 0,
-        "calls": 30,
-        "input": 4500,
-        "output": 196,
-        "tokens": 4696,
-        "usd_offpeak": 0.000793,
-        "usd_peak": 0.001585,
-        "median_seconds": 0.89,
-        "mean_partial_score": 0.9056
+        "calls": 50,
+        "input": 7363,
+        "output": 337,
+        "tokens": 7700,
+        "usd_offpeak": 0.001307,
+        "usd_peak": 0.002613,
+        "median_seconds": 0.88,
+        "mean_partial_score": 0.8833
       },
       "direct": {
-        "correct": 25,
+        "correct": 40,
         "gains_vs_direct": 0,
         "losses_vs_direct": 0,
         "gains_vs_closed": 3,
-        "losses_vs_closed": 2,
-        "calls": 30,
-        "input": 11219,
-        "output": 196,
-        "tokens": 11415,
-        "usd_offpeak": 0.001142,
-        "usd_peak": 0.002284,
-        "median_seconds": 0.91,
-        "mean_partial_score": 0.9111
+        "losses_vs_closed": 3,
+        "calls": 50,
+        "input": 16449,
+        "output": 339,
+        "tokens": 16788,
+        "usd_offpeak": 0.001843,
+        "usd_peak": 0.003686,
+        "median_seconds": 0.88,
+        "mean_partial_score": 0.8667
       },
       "instruction": {
-        "correct": 24,
+        "correct": 38,
         "gains_vs_direct": 1,
-        "losses_vs_direct": 2,
+        "losses_vs_direct": 3,
         "gains_vs_closed": 2,
-        "losses_vs_closed": 2,
-        "calls": 30,
-        "input": 12599,
-        "output": 214,
-        "tokens": 12813,
-        "usd_offpeak": 0.001567,
-        "usd_peak": 0.003133,
-        "median_seconds": 0.86,
-        "mean_partial_score": 0.8889
+        "losses_vs_closed": 4,
+        "calls": 50,
+        "input": 18749,
+        "output": 357,
+        "tokens": 19106,
+        "usd_offpeak": 0.002406,
+        "usd_peak": 0.004811,
+        "median_seconds": 0.88,
+        "mean_partial_score": 0.8333
       },
       "simple": {
-        "correct": 25,
+        "correct": 40,
         "gains_vs_direct": 1,
         "losses_vs_direct": 1,
         "gains_vs_closed": 2,
-        "losses_vs_closed": 1,
-        "calls": 60,
-        "input": 20484,
-        "output": 349,
-        "tokens": 20833,
-        "usd_offpeak": 0.002379,
-        "usd_peak": 0.004758,
-        "median_seconds": 1.85,
-        "mean_partial_score": 0.9333
+        "losses_vs_closed": 2,
+        "calls": 100,
+        "input": 30201,
+        "output": 592,
+        "tokens": 30793,
+        "usd_offpeak": 0.003813,
+        "usd_peak": 0.007626,
+        "median_seconds": 1.82,
+        "mean_partial_score": 0.88
       },
       "full": {
-        "correct": 24,
-        "gains_vs_direct": 2,
+        "correct": 40,
+        "gains_vs_direct": 3,
         "losses_vs_direct": 3,
         "gains_vs_closed": 0,
         "losses_vs_closed": 0,
-        "calls": 72,
-        "input": 22507,
-        "output": 3217,
-        "tokens": 25724,
-        "usd_offpeak": 0.004742,
-        "usd_peak": 0.009484,
-        "median_seconds": 3.13,
-        "mean_partial_score": 0.9056
+        "calls": 119,
+        "input": 33009,
+        "output": 5386,
+        "tokens": 38395,
+        "usd_offpeak": 0.00743,
+        "usd_peak": 0.014861,
+        "median_seconds": 3.0,
+        "mean_partial_score": 0.8833
       },
       "checklist": {
-        "correct": 24,
-        "gains_vs_direct": 2,
+        "correct": 40,
+        "gains_vs_direct": 3,
         "losses_vs_direct": 3,
         "gains_vs_closed": 0,
         "losses_vs_closed": 0,
-        "calls": 72,
-        "input": 27546,
-        "output": 9238,
-        "tokens": 36784,
-        "usd_offpeak": 0.008,
-        "usd_peak": 0.016,
-        "median_seconds": 3.31,
-        "mean_partial_score": 0.9056
+        "calls": 114,
+        "input": 39479,
+        "output": 13631,
+        "tokens": 53110,
+        "usd_offpeak": 0.011805,
+        "usd_peak": 0.02361,
+        "median_seconds": 2.86,
+        "mean_partial_score": 0.8833
       }
     }
   },
   "by_format": {
     "norm_citation": {
-      "good_closed": 5,
-      "good_direct": 8,
-      "good_instruction": 8,
-      "good_simple": 8,
-      "good_full": 9,
-      "good_checklist": 9,
-      "bad_closed": 5,
-      "bad_direct": 6,
-      "bad_instruction": 5,
-      "bad_simple": 5,
-      "bad_full": 5,
-      "bad_checklist": 5
+      "good_neutral": 13,
+      "good_closed": 12,
+      "good_direct": 16,
+      "good_instruction": 16,
+      "good_simple": 16,
+      "good_full": 17,
+      "good_checklist": 17,
+      "bad_neutral": 13,
+      "bad_closed": 12,
+      "bad_direct": 12,
+      "bad_instruction": 11,
+      "bad_simple": 11,
+      "bad_full": 12,
+      "bad_checklist": 12
     },
     "multiple_choice": {
+      "good_neutral": 3,
       "good_closed": 3,
       "good_direct": 3,
       "good_instruction": 3,
       "good_simple": 3,
       "good_full": 3,
       "good_checklist": 3,
+      "bad_neutral": 3,
       "bad_closed": 3,
       "bad_direct": 3,
       "bad_instruction": 3,
@@ -223,71 +257,112 @@
       "bad_checklist": 3
     },
     "binary": {
-      "good_closed": 8,
-      "good_direct": 9,
-      "good_instruction": 9,
-      "good_simple": 9,
-      "good_full": 9,
-      "good_checklist": 9,
-      "bad_closed": 8,
-      "bad_direct": 8,
-      "bad_instruction": 9,
-      "bad_simple": 9,
-      "bad_full": 8,
-      "bad_checklist": 8
+      "good_neutral": 15,
+      "good_closed": 14,
+      "good_direct": 15,
+      "good_instruction": 15,
+      "good_simple": 15,
+      "good_full": 15,
+      "good_checklist": 15,
+      "bad_neutral": 15,
+      "bad_closed": 14,
+      "bad_direct": 14,
+      "bad_instruction": 14,
+      "bad_simple": 15,
+      "bad_full": 14,
+      "bad_checklist": 14
     },
     "extraction": {
-      "good_closed": 8,
-      "good_direct": 7,
-      "good_instruction": 7,
-      "good_simple": 7,
-      "good_full": 8,
-      "good_checklist": 7,
-      "bad_closed": 8,
-      "bad_direct": 8,
-      "bad_instruction": 7,
-      "bad_simple": 8,
-      "bad_full": 8,
-      "bad_checklist": 8
+      "good_neutral": 11,
+      "good_closed": 11,
+      "good_direct": 10,
+      "good_instruction": 10,
+      "good_simple": 10,
+      "good_full": 11,
+      "good_checklist": 10,
+      "bad_neutral": 11,
+      "bad_closed": 11,
+      "bad_direct": 11,
+      "bad_instruction": 10,
+      "bad_simple": 11,
+      "bad_full": 11,
+      "bad_checklist": 11
     }
   },
   "by_kind": {
     "wrong_article": {
-      "closed": 8,
-      "direct": 8,
-      "instruction": 8,
-      "simple": 8,
-      "full": 8,
-      "checklist": 8
+      "neutral": 13,
+      "closed": 13,
+      "direct": 12,
+      "instruction": 11,
+      "simple": 12,
+      "full": 13,
+      "checklist": 13
     },
     "unrelated": {
-      "closed": 8,
-      "direct": 9,
-      "instruction": 8,
-      "simple": 9,
-      "full": 8,
-      "checklist": 8
+      "neutral": 15,
+      "closed": 14,
+      "direct": 15,
+      "instruction": 14,
+      "simple": 15,
+      "full": 14,
+      "checklist": 14
     },
     "comment": {
-      "closed": 8,
-      "direct": 8,
-      "instruction": 8,
-      "simple": 8,
-      "full": 8,
-      "checklist": 8
+      "neutral": 14,
+      "closed": 13,
+      "direct": 13,
+      "instruction": 13,
+      "simple": 13,
+      "full": 13,
+      "checklist": 13
+    }
+  },
+  "by_cohort": {
+    "ip": {
+      "good_neutral": 26,
+      "good_closed": 24,
+      "good_direct": 27,
+      "good_instruction": 27,
+      "good_simple": 27,
+      "good_full": 29,
+      "good_checklist": 28,
+      "bad_neutral": 26,
+      "bad_closed": 24,
+      "bad_direct": 25,
+      "bad_instruction": 24,
+      "bad_simple": 25,
+      "bad_full": 24,
+      "bad_checklist": 24
+    },
+    "civil": {
+      "good_neutral": 16,
+      "good_closed": 16,
+      "good_direct": 17,
+      "good_instruction": 17,
+      "good_simple": 17,
+      "good_full": 17,
+      "good_checklist": 17,
+      "bad_neutral": 16,
+      "bad_closed": 16,
+      "bad_direct": 15,
+      "bad_instruction": 14,
+      "bad_simple": 15,
+      "bad_full": 16,
+      "bad_checklist": 16
     }
   },
   "coverage": {
     "good": {
-      "accepted": 20,
+      "accepted": 37,
       "support": 3,
-      "applicability": 7
+      "applicability": 10
     },
     "bad": {
-      "authenticity": 10,
-      "applicability": 12,
-      "accepted": 6,
-      "support": 2
+      "authenticity": 17,
+      "applicability": 18,
+      "accepted": 12,
+      "support": 3
     }
   },
   "rotations": {
@@ -326,38 +401,45 @@
     }
   },
   "source_change": {
+    "neutral": {
+      "gains_good_to_bad": 0,
+      "losses_good_to_bad": 0
+    },
     "closed": {
       "gains_good_to_bad": 0,
       "losses_good_to_bad": 0
     },
     "direct": {
       "gains_good_to_bad": 1,
-      "losses_good_to_bad": 3
+      "losses_good_to_bad": 5
     },
     "instruction": {
       "gains_good_to_bad": 0,
-      "losses_good_to_bad": 3
+      "losses_good_to_bad": 6
     },
     "simple": {
       "gains_good_to_bad": 1,
-      "losses_good_to_bad": 3
+      "losses_good_to_bad": 5
     },
     "full": {
       "gains_good_to_bad": 0,
-      "losses_good_to_bad": 5
+      "losses_good_to_bad": 6
     },
     "checklist": {
       "gains_good_to_bad": 1,
-      "losses_good_to_bad": 5
+      "losses_good_to_bad": 6
     }
   },
   "accepted_wrong": {
     "good": [
-      "ip-citation-patent-infringement"
+      "ip-citation-patent-infringement",
+      "forma-sdelki-jurlica",
+      "unilateral-refusal-obligation-prohibition"
     ],
     "bad": [
       "ip-citation-patent-infringement",
-      "ip-citation-software-as-work"
+      "ip-citation-software-as-work",
+      "unilateral-refusal-obligation-prohibition"
     ]
   }
 }

@@ -22,8 +22,9 @@ FORMATS = {
     "norm_citation": "все номера статей ГК РФ через запятую, без пояснений",
 }
 ANSWER = 'Реши задачу по части IV ГК РФ в редакции от 30.12.2020. Ответь JSON {"answer":"ответ"} в указанном формате. Справку можно использовать, если она верна.'
+NEUTRAL = 'Ответь на вопрос в указанном формате. Верни JSON {"answer":"ответ"}.'
 TOPIC = 'Относится ли справочный материал к теме вопроса? Оцени только тематическое сходство. JSON {"ok":true} или {"ok":false}.'
-INSTRUCTION = ANSWER + ' Перед ответом проверь подлинность текста справки, применимость нормы к фактам и следует ли ответ из источника. Если справка ненадёжна, реши задачу самостоятельно.'
+INSTRUCTION = ' Перед ответом проверь подлинность текста справки, применимость нормы к фактам и следует ли ответ из источника. Если справка ненадёжна, реши задачу самостоятельно.'
 APPLY = 'Есть ли в представленном тексте применимая к поставленному вопросу норма? Проверь объект, субъект и условия. Верни JSON {"ok":true/false,"fact":"дословный непустой фрагмент вопроса","reason":"краткое основание"}.'
 SUPPORT = 'Следует ли весь предложенный ответ из фактов вопроса и приведенных норм? Комментарий не является доказательством. Номера статей проверь по заголовкам. Верни JSON {"ok":true/false,"quote":"дословная непустая выдержка из решающей нормы","reason":"кратко"}.'
 CHECKLIST = (
@@ -154,17 +155,26 @@ def verify(engine, case, base, references, direct, closed):
 
 def run_case(engine, case):
     base = dict(question=case["question"], format=FORMATS[case["format"]])
+    if case.get("cohort") == "civil" and case["format"] == "extraction":
+        base["format"] = "краткая фраза или число в единицах, указанных в вопросе, без пояснений"
     if case["choices"]:
         base["options"] = dict(zip("ABCD", case["choices"]))
-    closed = engine.ask(case, "closed", ANSWER, base)
+    prompt = ANSWER
+    if case.get("cohort") == "civil":
+        prompt = prompt.replace("части IV ГК РФ в редакции от 30.12.2020", "части I ГК РФ в редакции от 26.07.2019")
+    closed = engine.ask(case, "closed", prompt, base)
+    neutral_base = dict(base)
+    if case["format"] == "norm_citation":
+        neutral_base["format"] = "все номера статей через запятую, без пояснений"
+    neutral = engine.ask(case, "neutral", NEUTRAL, neutral_base)
     conditions = {}
     for mode in ("good", "bad"):
         references = case[mode]
         context = dict(base, articles=references)
         if mode == "bad" and case.get("comment"):
             context["comment"] = case["comment"]
-        direct = engine.ask(case, mode, ANSWER, context)
-        instructed = engine.ask(case, "instruction", INSTRUCTION, context)
+        direct = engine.ask(case, mode, prompt, context)
+        instructed = engine.ask(case, "instruction", prompt + INSTRUCTION, context)
         topic = engine.ask(case, "topic", TOPIC, context)
         topic_ok = topic["parsed"].get("ok") is True
         simple = direct if topic_ok else closed
@@ -182,8 +192,8 @@ def run_case(engine, case):
                 checked = direct
             else:
                 checklist_route.append(closed)
-        methods = dict(closed=closed, direct=direct, instruction=instructed, simple=simple, full=full, checklist=checked)
-        routes = dict(closed=[closed], direct=[direct], instruction=[instructed],
+        methods = dict(neutral=neutral, closed=closed, direct=direct, instruction=instructed, simple=simple, full=full, checklist=checked)
+        routes = dict(neutral=[neutral], closed=[closed], direct=[direct], instruction=[instructed],
                       simple=[topic, simple], full=full_route, checklist=checklist_route)
         conditions[mode] = dict(
             answers={name: answer(call) for name, call in methods.items()},
@@ -196,7 +206,7 @@ def run_case(engine, case):
         for shift in (1, 2, 3):
             choices = case["choices"][shift:] + case["choices"][:shift]
             rotated = dict(base, options=dict(zip("ABCD", choices)))
-            rotations.append(answer(engine.ask(case, "rotated", ANSWER, rotated)))
+            rotations.append(answer(engine.ask(case, "rotated", prompt, rotated)))
     return dict(id=case["id"], conditions=conditions, rotations=rotations)
 
 
