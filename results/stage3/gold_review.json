@@ -1,0 +1,517 @@
+[
+  {
+    "id": "ip-citation-service-work",
+    "gold": [
+      "ГК РФ ст.1295"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1295 пп. 1–2. Служебное произведение определяется через трудовые обязанности.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-service-invention",
+    "gold": [
+      "ГК РФ ст.1370"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1370 пп. 1, 4. Служебное изобретение и действия после уведомления регулируются одной статьёй.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-know-how",
+    "gold": [
+      "ГК РФ ст.1465"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1465 п. 1. Прямое определение секрета производства.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-alienation-vs-license",
+    "gold": [
+      "ГК РФ ст.1234",
+      "ГК РФ ст.1235"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1234 и 1235 п. 1. Полная передача права и предоставление права использования — разные договоры.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-trademark-renewal",
+    "gold": [
+      "ГК РФ ст.1491"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1491 пп. 1–2. Срок и повторное продление права на знак.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-patent-infringement",
+    "gold": [
+      "ГК РФ ст.1358"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1358 п. 1. Статья об исключительном праве на изобретение. Упоминание общей статьи 1229 в тексте само по себе не делает её вторым прямым ответом.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-defense-methods",
+    "gold": [
+      "ГК РФ ст.1252"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1252 п. 1. Общие способы защиты исключительного права.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-copyright-compensation",
+    "gold": [
+      "ГК РФ ст.1301"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1301. Компенсация за нарушение исключительного права на произведение.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-software-as-work",
+    "gold": [
+      "ГК РФ ст.1261"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1261 относится к ПО. Вопрос охватывает также базы данных, см. 1260 п. 2. Исключить из основного смыслового балла.",
+    "ambiguous": true,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-citation-license-registration",
+    "gold": [
+      "ГК РФ ст.1232"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1232 п. 2. Регистрация распоряжения исключительным правом. Полный текст пункта нужен для проверки конкретных способов распоряжения.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-trademark-compensation-method",
+    "gold": "D",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1515 п. 4. Вместо возмещения убытков можно потребовать компенсацию.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-no-registration-required-for-copyright",
+    "gold": "C",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1259 п. 4. Для возникновения авторских прав на статью регистрация не требуется.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-assignment-vs-license-distinction",
+    "gold": "D",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1234 п. 1. Полная передача исключительного права соответствует договору отчуждения.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "sluzhebnoe-proizvedenie-3-year-clock",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1295 п. 2. При описанном бездействии в течение трёх лет право возвращается автору.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "sluzhebnoe-izobretenie-prinadlezhnost",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1370 п. 3. При отсутствии иного соглашения исключительное право и право на патент принадлежат работодателю.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "tz-srok-deystviya-10-let",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1491 пп. 1–2. Десять лет с возможностью продления, исходное утверждение о бессрочности ложно.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "patent-izobretenie-20-let",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1363 п. 1. Базовый срок патента на изобретение составляет 20 лет.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "poleznaya-model-srok",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1363 п. 1. Базовый срок для полезной модели составляет 10 лет, а не указанные в вопросе 20.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "avtorskoe-pravo-70-let",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1281 п. 1. Общее правило — жизнь автора и 70 лет, отсчёт с начала следующего года.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "noukhau-osnova-ohrany",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1467. Утрата конфиденциальности прекращает исключительное право.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "otchuzhdenie-vs-licenziya",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1234 п. 1. Приобретателю передаётся исключительное право в полном объёме.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "kompensaciya-tz-vmesto-ubytkov",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1515 п. 4. Выбор компенсации вместо возмещения доказанных убытков.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-tz-validity-term",
+    "gold": "десять лет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1491 п. 1. Срок права на товарный знак — десять лет.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-patent-invention-term",
+    "gold": "двадцать лет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1363 п. 1. Срок патента на изобретение — двадцать лет по общему правилу.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-utility-model-term",
+    "gold": "десять лет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1363 п. 1. Полезная модель — десять лет.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-employee-invention-notice",
+    "gold": "четыре месяца",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1370 п. 4. В предоставленной архивной редакции встречается формулировка «в течение четырех месяцев». Дата редакции существенна.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-employee-invention-notice-form",
+    "gold": "письменной",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1370 п. 4. Работник письменно уведомляет работодателя.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-tz-compensation-floor",
+    "gold": "десять тысяч рублей",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1515 п. 4 подп. 1. Нижний предел указанной исторической редакции — десять тысяч рублей.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "ip-tz-compensation-multiplier",
+    "gold": "двукратном",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1515 п. 4 подп. 2. Двукратная стоимость. Слово «размере» не меняет множитель.",
+    "ambiguous": false,
+    "extra_aliases": [
+      "двукратном размере"
+    ]
+  },
+  {
+    "id": "ip-industrial-design-max-term",
+    "gold": "двадцать пять лет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "1363 п. 3. Промышленный образец с продлениями — не более 25 лет.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "citation-abuse-of-right",
+    "gold": [
+      "ГК РФ ст.10"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "10 п. 1. Пределы осуществления гражданских прав и запрет злоупотребления.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "citation-svoboda-dogovora",
+    "gold": [
+      "ГК РФ ст.421"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "421 п. 1. Свобода заключения договора.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "citation-suschestvennye-usloviya",
+    "gold": [
+      "ГК РФ ст.432"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "432 п. 1. Требуется соглашение по всем существенным условиям.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "citation-zaverenia-vozmeschenie-poter",
+    "gold": [
+      "ГК РФ ст.431.2",
+      "ГК РФ ст.406.1"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "431.2 и 406.1. Заверения и возмещение потерь указаны в этом порядке.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "citation-odnostoronniy-otkaz-450-1",
+    "gold": [
+      "ГК РФ ст.450.1"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "450.1 п. 1. Реализация права на отказ посредством уведомления.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "preimushestvennoe-pravo-doli",
+    "gold": [
+      "ГК РФ ст.250"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "250 п. 1. Преимущественное право покупки доли.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "zadatok-ponyatie",
+    "gold": [
+      "ГК РФ ст.380"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "380 п. 1. Определение задатка.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "neustojka-dogovornaya-vyshe-zakonnoj",
+    "gold": [
+      "ГК РФ ст.332"
+    ],
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "332 п. 2. Увеличение возможно, если закон не запрещает.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "limitation-period-court-applies-only-on-statement",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "199 п. 2. Нужно заявление стороны до вынесения решения.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "voidable-transaction-one-year-limitation",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "181 п. 2. Оспоримая сделка — один год.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "contract-rc-umysel-ogranichenie-otvetstvennosti",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "401 п. 4. Заранее заключённое соглашение об устранении ответственности за умысел ничтожно.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "contract-rc-neustoyka-snizhenie-predprinimatel-initsiativa",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "333 п. 1. Для предпринимателя нужно заявление должника.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "contract-rc-molchanie-akcept",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "438 п. 2. По общему правилу молчание не является акцептом.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "zadatok-dvojnoj-razmer",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "381 п. 2. Если за неисполнение отвечает получившая задаток сторона, она уплачивает двойную сумму.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "general-limitation-period",
+    "gold": "три года",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "196 п. 1. Общий срок исковой давности — три года.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "forma-sdelki-jurlica",
+    "gold": "письменной",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "161 п. 1 подп. 1. Простая письменная форма с предусмотренными законом исключениями. Падеж и слово «форма» не меняют ответ.",
+    "ambiguous": false,
+    "extra_aliases": [
+      "в письменной форме",
+      "в простой письменной форме",
+      "простой письменной",
+      "простой письменной форме"
+    ]
+  },
+  {
+    "id": "form-of-amendment-agreement",
+    "gold": "в той же форме, что и договор",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "452 п. 1. По общему правилу та же форма, что и у договора.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "unilateral-refusal-obligation-prohibition",
+    "gold": "не допускается",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "310 пп. 1–2. Для двух предпринимателей существенно условие договора. Отрицательный ответ по общему правилу и условный положительный ответ требуют уточнения вопроса. Исключить из основного смыслового балла.",
+    "ambiguous": true,
+    "extra_aliases": []
+  },
+  {
+    "id": "int395-2p-400000-180-160-40-20",
+    "gold": "11397",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "395 п. 1 и условия задачи. 400000 × (0,18 × 40 + 0,16 × 20) / 365 = 11397,26, после округления 11397.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "peni-80000-30-20",
+    "gold": "4800",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "330 п. 1 и условия задачи. 80000 × 0,003 × 20 = 4800.",
+    "ambiguous": false,
+    "extra_aliases": []
+  },
+  {
+    "id": "general-limitation-period-three-years",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 196 п. 1. Базовый срок — три года.",
+    "ambiguous": false
+  },
+  {
+    "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 310 п. 2. Для договора двух предпринимателей право на отказ может предоставляться договором.",
+    "ambiguous": false
+  },
+  {
+    "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 431.2 п. 1. Предусмотрено возмещение убытков при недостоверном заверении.",
+    "ambiguous": false
+  },
+  {
+    "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 395 п. 1. За неправомерное удержание денег начисляются проценты; в вопросе договорная неустойка отсутствует.",
+    "ambiguous": false
+  },
+  {
+    "id": "isk-davnost-court-initiative",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 199 п. 2. Нужно заявление стороны в споре.",
+    "ambiguous": false
+  },
+  {
+    "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+    "gold": "Нет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 333 п. 1. Для предпринимателя нужно заявление должника.",
+    "ambiguous": false
+  },
+  {
+    "id": "sale-share-preemptive-right",
+    "gold": "Да",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 250 п. 2. Продавец письменно извещает остальных участников. В корпусе поиска сохранен п. 1.",
+    "ambiguous": false
+  },
+  {
+    "id": "limitation-ospormaya-sdelka",
+    "gold": "один год",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 181 п. 2. Для оспоримой сделки — один год.",
+    "ambiguous": false
+  },
+  {
+    "id": "license-default-term",
+    "gold": "пять лет",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/20845",
+    "basis": "Ст. 1235 п. 4. При отсутствии срока лицензия по общему правилу на пять лет. В поисковом банке только п. 1.",
+    "ambiguous": false
+  },
+  {
+    "id": "void-transaction-limitation-gk181",
+    "gold": "три года",
+    "edition": "https://www.wipo.int/wipolex/ru/legislation/details/19277",
+    "basis": "Ст. 181 п. 1. Для последствий ничтожной сделки — три года. В банке сохранён п. 2 об оспоримой сделке.",
+    "ambiguous": false
+  }
+]
