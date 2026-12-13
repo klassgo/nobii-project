@@ -7,6 +7,23 @@ from stage3_score import archive_score, semantic
 
 
 class StageThreeTests(unittest.TestCase):
+    def test_expanded_sample(self):
+        from expand import EXTRA, questions
+        archive, legal = questions()
+        self.assertEqual(len({q["gold"] for q in archive}), 127)
+        self.assertEqual(len({q["question"] for q in legal}), 45)
+        previous = {c["id"] for c in DATA["cases"]}
+        previous.update(json.loads(line)["id"] for line in
+                        (ROOT/"data/pilot.jsonl").read_text("utf8").splitlines())
+        self.assertEqual(len({q["id"] for q in legal} - previous), 45)
+        rows = read(EXTRA/"final.json")["rows"]
+        self.assertEqual(len(rows), 4 * (127 + 45))
+        index = {(r["id"], r["method"]):r for r in rows}
+        self.assertEqual(len(index), len(rows))
+        for row in read(ROOT/"results/final.json")["rows"]:
+            current = index[row["id"], row["method"]]
+            self.assertTrue(all(current[k] == v for k,v in row.items()))
+
     def test_extract_from_text_only(self):
         data = read(ARCHIVE)
         texts = [n["quote"] for n in reversed(data["notes"])]

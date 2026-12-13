@@ -1,6 +1,8 @@
 """Итоговое сравнение без сети. В поиске доступны только тексты помет."""
 import json
 import re
+import argparse
+from expand import EXTRA, questions as extended_questions
 
 from stage3 import ARCHIVE, BASE, DATA, MONTHS, OUT, ROOT, answer, read
 from stage3_score import archive_score, correct
@@ -40,14 +42,44 @@ REVIEW = {
 }
 
 
+# Дополнительная разметка фрагментов после просмотра выдачи и принятых цитат.
+SUFFICIENT = {
+    "neustojka-jurlica-iniciativa": "333",
+    "iskovaya-davnost-sud-iniciativa": "199",
+    "neustojka-reduction-article": "333",
+    "iskovaya-davnost-obshchij": "196",
+    "liability-for-intent-clause-void": "401",
+    "representations-of-circumstances-remedy": "431.2",
+    "penalty-reduction-by-court": "333",
+    "limitation-general-term-gk196": "196",
+}
+
+
+def extra_review(case, article):
+    if case["id"] in SUFFICIENT:
+        assert SUFFICIENT[case["id"]] == article
+        return article, True, "Текст содержит запрошенное правило, номер статьи указан в источнике."
+    notes = {
+        "unilateral-terms-change-void": "Нет специального правила о договоре с потребителем.",
+        "neustojka-grazhdanin-iniciativa": "Прямо не указана инициатива суда для гражданина. В ключе есть также разъяснение Пленума.",
+    }
+    return article, False, notes.get(case["id"], f"Фрагмент не содержит правила из ключа {case['gold_norm']}.")
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--extended", action="store_true")
+    extended = parser.parse_args().extended
     calls = {}
-    for folder in (BASE, OUT):
+    for folder in ([BASE, OUT, EXTRA] if extended else [BASE, OUT]):
         for line in (folder / "calls.jsonl").read_text("utf8").splitlines():
             record = json.loads(line)
             calls[record["hash"]] = record
-    decisions = read(OUT / "decisions.json")
+    decisions = read((EXTRA if extended else OUT) / "decisions.json")
     archive = read(ARCHIVE)
+    questions = read(ROOT / "data/stage3-transfer.json")
+    if extended:
+        archive["questions"], questions = extended_questions()
     texts = [n["quote"] for n in archive["notes"]]
     rows = []
 
@@ -72,11 +104,10 @@ def main():
             save("archive", case, method, output, archive_score(archive["notes"][gold], output),
                  index == gold, texts[index] if index is not None else None, route)
 
-    questions = read(ROOT / "data/stage3-transfer.json")
     for case, row in zip(questions, decisions["transfer"], strict=True):
         assert case["id"] == row["id"]
         key = dict(format=case["answer_type"], gold=case["answer"], accept=case["accept"] or [])
-        first, full, note = REVIEW[case["id"]]
+        first, full, note = REVIEW.get(case["id"]) or extra_review(case, row["ranked"][0])
         assert first == row["ranked"][0]
         for method, path in row["methods"].items():
             output = answer(calls[path["chosen"]])
@@ -85,8 +116,11 @@ def main():
                 article, enough, reason = first, full, note
             elif path["chosen"] != row["methods"]["neutral"]["chosen"]:
                 article = row["audits"][-1]["article"]
-                assert (case["id"], article) == ("void-transaction-limitation-gk181", "196")
-                reason = "Общий срок не устанавливает специальный срок для ничтожной сделки."
+                if (case["id"], article) == ("servitude-no-registration", "438"):
+                    reason = "Фрагмент об акцепте не устанавливает условия возникновения сервитута."
+                else:
+                    assert (case["id"], article) == ("void-transaction-limitation-gk181", "196")
+                    reason = "Общий срок не устанавливает специальный срок для ничтожной сделки."
             evidence = {article: DATA["bank"][article]} if article else None
             if article and method in ("fallback", "retry"):
                 quote = calls[path["route"][-1]]["parsed"]["quote"]
@@ -94,16 +128,30 @@ def main():
                 evidence = {article: [quote]}
             save("transfer", case, method, output, correct(key, output), enough,
                  evidence, path["route"], reason)
+            if extended:
+                # Отдельная чувствительность к записи номера и единицы срока.
+                equivalents = {
+                    "ai-gov-citation-free-use": ["1274"],
+                    "public-offer-article-gk": ["437"],
+                    "public-contract-article-gk": ["426"],
+                    "prinyatie-nasledstva-srok": ["6 месяцев"],
+                    "meeting-protocol-mandatory-form-181-2": ["ст. 181.2"],
+                    "ooo-osu-notarial-confirmation-art67": ["пункт 3 статьи 67.1"],
+                }
+                rows[-1]["adjusted"] = rows[-1]["correct"] or output in equivalents.get(case["id"], [])
 
     summary = {}
     for row in rows:
         label = row["group"] + "/" + row["method"]
         totals = summary.setdefault(label, {})
-        for field in ("correct", "sufficient", "supported", "calls", "tokens"):
+        for field in ("correct", "sufficient", "supported", "calls", "tokens", "adjusted"):
+            if field not in row:
+                continue
             totals[field] = totals.get(field, 0) + row[field]
     print(json.dumps(summary, indent=2))
     result = dict(summary=summary, rows=rows)
-    (ROOT / "results/final.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), "utf8")
+    path = EXTRA/"final.json" if extended else ROOT/"results/final.json"
+    path.write_text(json.dumps(result, ensure_ascii=False, indent=2), "utf8")
 
 
 if __name__ == "__main__":
