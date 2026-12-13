@@ -1,11 +1,26 @@
 import json
 import unittest
+from final import extract
 
 from stage3 import ARCHIVE, BASE, DATA, OUT, ROOT, answer, read, retrieve
 from stage3_score import archive_score, semantic
 
 
 class StageThreeTests(unittest.TestCase):
+    def test_extract_from_text_only(self):
+        data = read(ARCHIVE)
+        texts = [n["quote"] for n in reversed(data["notes"])]
+        for case in data["questions"]:
+            value, i = extract(case["question"], texts)
+            gold = data["notes"][case["gold"]]
+            self.assertTrue(archive_score(gold, value))
+            self.assertEqual(texts[i], gold["quote"])
+        q = "пункт 1 статьи 5"
+        line = "от 2 мая 2021 г. N 77-ФЗ " + q
+        self.assertEqual(extract(q, [line]), ("02.05.2021 № 77-ФЗ", 0))
+        for invalid in ([], [line, line], [line+"0"], [q]):
+            self.assertEqual(extract(q, invalid), ("", None))
+
     def test_selection_and_retrieval(self):
         archive = read(ARCHIVE)
         public = read(ROOT / "data/stage3-transfer.json")

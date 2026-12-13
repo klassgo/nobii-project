@@ -1,0 +1,1930 @@
+{
+  "summary": {
+    "archive/recall": {
+      "correct": 2,
+      "sufficient": 0,
+      "supported": 0,
+      "calls": 24,
+      "tokens": 2764
+    },
+    "archive/direct": {
+      "correct": 20,
+      "sufficient": 20,
+      "supported": 20,
+      "calls": 24,
+      "tokens": 4182
+    },
+    "archive/precise": {
+      "correct": 24,
+      "sufficient": 24,
+      "supported": 24,
+      "calls": 24,
+      "tokens": 4210
+    },
+    "archive/rules": {
+      "correct": 24,
+      "sufficient": 24,
+      "supported": 24,
+      "calls": 0,
+      "tokens": 0
+    },
+    "transfer/neutral": {
+      "correct": 9,
+      "sufficient": 0,
+      "supported": 0,
+      "calls": 10,
+      "tokens": 1443
+    },
+    "transfer/direct": {
+      "correct": 9,
+      "sufficient": 5,
+      "supported": 5,
+      "calls": 10,
+      "tokens": 2291
+    },
+    "transfer/fallback": {
+      "correct": 9,
+      "sufficient": 4,
+      "supported": 4,
+      "calls": 23,
+      "tokens": 6635
+    },
+    "transfer/retry": {
+      "correct": 10,
+      "sufficient": 4,
+      "supported": 4,
+      "calls": 28,
+      "tokens": 8210
+    }
+  },
+  "rows": [
+    {
+      "group": "archive",
+      "id": "archive-0",
+      "method": "recall",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-0",
+      "method": "direct",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 декабря 2012 г. N 302-ФЗ пункт 1 статьи 5 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-0",
+      "method": "precise",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 декабря 2012 г. N 302-ФЗ пункт 1 статьи 5 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-0",
+      "method": "rules",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 декабря 2012 г. N 302-ФЗ пункт 1 статьи 5 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-6",
+      "method": "recall",
+      "answer": "Не могу определить по предоставленному контексту",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 114
+    },
+    {
+      "group": "archive",
+      "id": "archive-6",
+      "method": "direct",
+      "answer": "24.04.2008 № 49-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 24 апреля 2008 г. N 49-ФЗ пункт 4 статьи 35 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-6",
+      "method": "precise",
+      "answer": "24.04.2008 № 49-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 24 апреля 2008 г. N 49-ФЗ пункт 4 статьи 35 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-6",
+      "method": "rules",
+      "answer": "24.04.2008 № 49-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 24 апреля 2008 г. N 49-ФЗ пункт 4 статьи 35 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-8",
+      "method": "recall",
+      "answer": "18.12.2006 № 231-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-8",
+      "method": "direct",
+      "answer": "05.05.2014 № 99-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 3 статьи 49 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-8",
+      "method": "precise",
+      "answer": "05.05.2014 № 99-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 3 статьи 49 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-8",
+      "method": "rules",
+      "answer": "05.05.2014 № 99-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 3 статьи 49 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-12",
+      "method": "recall",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-12",
+      "method": "direct",
+      "answer": "29.06.2015 № 209-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 209-ФЗ пункт 2 статьи 52 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-12",
+      "method": "precise",
+      "answer": "29.06.2015 № 209-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 209-ФЗ пункт 2 статьи 52 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-12",
+      "method": "rules",
+      "answer": "29.06.2015 № 209-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 209-ФЗ пункт 2 статьи 52 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-16",
+      "method": "recall",
+      "answer": "28.03.2017 № 39-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 117
+    },
+    {
+      "group": "archive",
+      "id": "archive-16",
+      "method": "direct",
+      "answer": "29.06.2015 № 210-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 210-ФЗ пункт 1 статьи 67.2 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 179
+    },
+    {
+      "group": "archive",
+      "id": "archive-16",
+      "method": "precise",
+      "answer": "29.06.2015 № 210-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 210-ФЗ пункт 1 статьи 67.2 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 179
+    },
+    {
+      "group": "archive",
+      "id": "archive-16",
+      "method": "rules",
+      "answer": "29.06.2015 № 210-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 29 июня 2015 г. N 210-ФЗ пункт 1 статьи 67.2 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-18",
+      "method": "recall",
+      "answer": "21.12.2021 № 430-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-18",
+      "method": "direct",
+      "answer": "недостаточно данных",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 1 статьи 88 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 168
+    },
+    {
+      "group": "archive",
+      "id": "archive-18",
+      "method": "precise",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 декабря 2008 г. N 312-ФЗ пункт 2 статьи 88 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-18",
+      "method": "rules",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 декабря 2008 г. N 312-ФЗ пункт 2 статьи 88 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-20",
+      "method": "recall",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-20",
+      "method": "direct",
+      "answer": "недостаточно данных",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 1 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 168
+    },
+    {
+      "group": "archive",
+      "id": "archive-20",
+      "method": "precise",
+      "answer": "27.12.2009 № 352-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 27 декабря 2009 г. N 352-ФЗ пункт 2 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-20",
+      "method": "rules",
+      "answer": "27.12.2009 № 352-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 27 декабря 2009 г. N 352-ФЗ пункт 2 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-21",
+      "method": "recall",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-21",
+      "method": "direct",
+      "answer": "недостаточно данных",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 99-ФЗ пункт 1 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 168
+    },
+    {
+      "group": "archive",
+      "id": "archive-21",
+      "method": "precise",
+      "answer": "05.05.2014 № 129-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 129-ФЗ пункт 3 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-21",
+      "method": "rules",
+      "answer": "05.05.2014 № 129-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 5 мая 2014 г. N 129-ФЗ пункт 3 статьи 90 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-30",
+      "method": "recall",
+      "answer": "04.03.2013 № 21-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 117
+    },
+    {
+      "group": "archive",
+      "id": "archive-30",
+      "method": "direct",
+      "answer": "06.04.2015 № 80-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 6 апреля 2015 г. N 80-ФЗ пункт 2 статьи 123.26 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 179
+    },
+    {
+      "group": "archive",
+      "id": "archive-30",
+      "method": "precise",
+      "answer": "06.04.2015 № 80-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 6 апреля 2015 г. N 80-ФЗ пункт 2 статьи 123.26 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 179
+    },
+    {
+      "group": "archive",
+      "id": "archive-30",
+      "method": "rules",
+      "answer": "06.04.2015 № 80-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 6 апреля 2015 г. N 80-ФЗ пункт 2 статьи 123.26 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-31",
+      "method": "recall",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-31",
+      "method": "direct",
+      "answer": "02.07.2013 № 142-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 июля 2013 г. N 142-ФЗ пункт 2 статьи 129 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-31",
+      "method": "precise",
+      "answer": "02.07.2013 № 142-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 июля 2013 г. N 142-ФЗ пункт 2 статьи 129 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-31",
+      "method": "rules",
+      "answer": "02.07.2013 № 142-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 июля 2013 г. N 142-ФЗ пункт 2 статьи 129 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-33",
+      "method": "recall",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-33",
+      "method": "direct",
+      "answer": "07.05.2013 № 100-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 7 мая 2013 г. N 100-ФЗ пункт 1 статьи 163 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-33",
+      "method": "precise",
+      "answer": "07.05.2013 № 100-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 7 мая 2013 г. N 100-ФЗ пункт 1 статьи 163 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-33",
+      "method": "rules",
+      "answer": "07.05.2013 № 100-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 7 мая 2013 г. N 100-ФЗ пункт 1 статьи 163 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-41",
+      "method": "recall",
+      "answer": "28.12.2016 № 497-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-41",
+      "method": "direct",
+      "answer": "02.11.2013 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 ноября 2013 г. N 302-ФЗ пункт 2 статьи 196 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-41",
+      "method": "precise",
+      "answer": "02.11.2013 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 ноября 2013 г. N 302-ФЗ пункт 2 статьи 196 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-41",
+      "method": "rules",
+      "answer": "02.11.2013 № 302-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 2 ноября 2013 г. N 302-ФЗ пункт 2 статьи 196 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-42",
+      "method": "recall",
+      "answer": "30.12.2004 № 213-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-42",
+      "method": "direct",
+      "answer": "22.07.2008 № 141-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 22 июля 2008 г. N 141-ФЗ пункт 1 статьи 225 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-42",
+      "method": "precise",
+      "answer": "22.07.2008 № 141-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 22 июля 2008 г. N 141-ФЗ пункт 1 статьи 225 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-42",
+      "method": "rules",
+      "answer": "22.07.2008 № 141-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 22 июля 2008 г. N 141-ФЗ пункт 1 статьи 225 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-43",
+      "method": "recall",
+      "answer": "18.12.2006 № 231-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-43",
+      "method": "direct",
+      "answer": "03.07.2016 № 315-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 3 июля 2016 г. N 315-ФЗ пункт 2 статьи 250 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-43",
+      "method": "precise",
+      "answer": "03.07.2016 № 315-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 3 июля 2016 г. N 315-ФЗ пункт 2 статьи 250 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-43",
+      "method": "rules",
+      "answer": "03.07.2016 № 315-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 3 июля 2016 г. N 315-ФЗ пункт 2 статьи 250 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-44",
+      "method": "recall",
+      "answer": "30.06.2006 № 93-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-44",
+      "method": "direct",
+      "answer": "23.06.2014 № 171-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 июня 2014 г. N 171-ФЗ пункт 1 статьи 268 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-44",
+      "method": "precise",
+      "answer": "23.06.2014 № 171-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 июня 2014 г. N 171-ФЗ пункт 1 статьи 268 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-44",
+      "method": "rules",
+      "answer": "23.06.2014 № 171-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 июня 2014 г. N 171-ФЗ пункт 1 статьи 268 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-45",
+      "method": "recall",
+      "answer": "30.12.2008 № 312-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-45",
+      "method": "direct",
+      "answer": "31.01.2016 № 7-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 31 января 2016 г. N 7-ФЗ пункт 1 статьи 291 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-45",
+      "method": "precise",
+      "answer": "31.01.2016 № 7-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 31 января 2016 г. N 7-ФЗ пункт 1 статьи 291 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-45",
+      "method": "rules",
+      "answer": "31.01.2016 № 7-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 31 января 2016 г. N 7-ФЗ пункт 1 статьи 291 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-46",
+      "method": "recall",
+      "answer": "30.12.2012 № 302-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-46",
+      "method": "direct",
+      "answer": "08.05.2010 № 83-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 мая 2010 г. N 83-ФЗ пункт 2 статьи 299 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-46",
+      "method": "precise",
+      "answer": "08.05.2010 № 83-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 мая 2010 г. N 83-ФЗ пункт 2 статьи 299 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-46",
+      "method": "rules",
+      "answer": "08.05.2010 № 83-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 мая 2010 г. N 83-ФЗ пункт 2 статьи 299 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-48",
+      "method": "recall",
+      "answer": "30.12.2008 № 315-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-48",
+      "method": "direct",
+      "answer": "08.03.2015 № 42-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 марта 2015 г. N 42-ФЗ пункт 3 статьи 363 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-48",
+      "method": "precise",
+      "answer": "08.03.2015 № 42-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 марта 2015 г. N 42-ФЗ пункт 3 статьи 363 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-48",
+      "method": "rules",
+      "answer": "08.03.2015 № 42-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 8 марта 2015 г. N 42-ФЗ пункт 3 статьи 363 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-54",
+      "method": "recall",
+      "answer": "24.10.2023 № 505-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-54",
+      "method": "direct",
+      "answer": "недостаточно данных",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": "Федеральным законом от 8 марта 2015 г. N 42-ФЗ пункт 1 статьи 426 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 168
+    },
+    {
+      "group": "archive",
+      "id": "archive-54",
+      "method": "precise",
+      "answer": "23.07.2008 № 160-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 июля 2008 г. N 160-ФЗ пункт 4 статьи 426 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-54",
+      "method": "rules",
+      "answer": "23.07.2008 № 160-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 июля 2008 г. N 160-ФЗ пункт 4 статьи 426 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-59",
+      "method": "recall",
+      "answer": "21.12.2013 № 367-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-59",
+      "method": "direct",
+      "answer": "18.12.2006 № 231-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 18 декабря 2006 г. N 231-ФЗ пункт 2 статьи 559 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-59",
+      "method": "precise",
+      "answer": "18.12.2006 № 231-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 18 декабря 2006 г. N 231-ФЗ пункт 2 статьи 559 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-59",
+      "method": "rules",
+      "answer": "18.12.2006 № 231-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 18 декабря 2006 г. N 231-ФЗ пункт 2 статьи 559 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-60",
+      "method": "recall",
+      "answer": "30.12.2020 № 494-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-60",
+      "method": "direct",
+      "answer": "28.03.2017 № 39-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 28 марта 2017 г. N 39-ФЗ пункт 1 статьи 582 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-60",
+      "method": "precise",
+      "answer": "28.03.2017 № 39-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 28 марта 2017 г. N 39-ФЗ пункт 1 статьи 582 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-60",
+      "method": "rules",
+      "answer": "28.03.2017 № 39-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 28 марта 2017 г. N 39-ФЗ пункт 1 статьи 582 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-61",
+      "method": "recall",
+      "answer": "21.12.2021 № 430-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-61",
+      "method": "direct",
+      "answer": "30.11.2011 № 363-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 ноября 2011 г. N 363-ФЗ пункт 2 статьи 590 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-61",
+      "method": "precise",
+      "answer": "30.11.2011 № 363-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 ноября 2011 г. N 363-ФЗ пункт 2 статьи 590 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-61",
+      "method": "rules",
+      "answer": "30.11.2011 № 363-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 30 ноября 2011 г. N 363-ФЗ пункт 2 статьи 590 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-63",
+      "method": "recall",
+      "answer": "23.12.2003 № 177-ФЗ",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 115
+    },
+    {
+      "group": "archive",
+      "id": "archive-63",
+      "method": "direct",
+      "answer": "23.12.2003 № 182-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 декабря 2003 г. N 182-ФЗ пункт 1 статьи 840 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-63",
+      "method": "precise",
+      "answer": "23.12.2003 № 182-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 декабря 2003 г. N 182-ФЗ пункт 1 статьи 840 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "archive",
+      "id": "archive-63",
+      "method": "rules",
+      "answer": "23.12.2003 № 182-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 23 декабря 2003 г. N 182-ФЗ пункт 1 статьи 840 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "archive",
+      "id": "archive-64",
+      "method": "recall",
+      "answer": "12.03.2014 № 35-ФЗ",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "",
+      "calls": 1,
+      "tokens": 116
+    },
+    {
+      "group": "archive",
+      "id": "archive-64",
+      "method": "direct",
+      "answer": "12.03.2014 № 35-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 12 марта 2014 г. N 35-ФЗ пункт 2 статьи 1028 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 177
+    },
+    {
+      "group": "archive",
+      "id": "archive-64",
+      "method": "precise",
+      "answer": "12.03.2014 № 35-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 12 марта 2014 г. N 35-ФЗ пункт 2 статьи 1028 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 1,
+      "tokens": 177
+    },
+    {
+      "group": "archive",
+      "id": "archive-64",
+      "method": "rules",
+      "answer": "12.03.2014 № 35-ФЗ",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": "Федеральным законом от 12 марта 2014 г. N 35-ФЗ пункт 2 статьи 1028 настоящего Кодекса изложен в новой редакции",
+      "reason": "",
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "group": "transfer",
+      "id": "general-limitation-period-three-years",
+      "method": "neutral",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 97
+    },
+    {
+      "group": "transfer",
+      "id": "general-limitation-period-three-years",
+      "method": "direct",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Указан общий срок.",
+      "calls": 1,
+      "tokens": 144
+    },
+    {
+      "group": "transfer",
+      "id": "general-limitation-period-three-years",
+      "method": "fallback",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Указан общий срок.",
+      "calls": 2,
+      "tokens": 411
+    },
+    {
+      "group": "transfer",
+      "id": "general-limitation-period-three-years",
+      "method": "retry",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Указан общий срок.",
+      "calls": 2,
+      "tokens": 411
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+      "method": "neutral",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 165
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+      "method": "direct",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "310": [
+          "1. Односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных настоящим Кодексом, другими законами или иными правовыми актами."
+        ]
+      },
+      "reason": "Нет договорного исключения для предпринимателей.",
+      "calls": 1,
+      "tokens": 234
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+      "method": "fallback",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "310": [
+          "Односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных настоящим Кодексом, другими законами или иными правовыми актами."
+        ]
+      },
+      "reason": "Нет договорного исключения для предпринимателей.",
+      "calls": 2,
+      "tokens": 642
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+      "method": "retry",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "310": [
+          "Односторонний отказ от исполнения обязательства и одностороннее изменение его условий не допускаются, за исключением случаев, предусмотренных настоящим Кодексом, другими законами или иными правовыми актами."
+        ]
+      },
+      "reason": "Нет договорного исключения для предпринимателей.",
+      "calls": 2,
+      "tokens": 642
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+      "method": "neutral",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 174
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+      "method": "direct",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "431.2": [
+          "1. Сторона, которая при заключении договора либо до или после его заключения дала другой стороне недостоверные заверения об обстоятельствах, имеющих значение для заключения договора, его исполнения или прекращения (в том числе относящихся к предмету договора, полномочиям на его заключение, соответствию договора применимому к нему праву, наличию необходимых лицензий и разрешений, своему финансовому состоянию либо относящихся к третьему лицу), обязана возместить другой стороне по ее требованию убытки, причиненные недостоверностью таких заверений, или уплатить предусмотренную договором неустойку."
+        ]
+      },
+      "reason": "Есть обязанность возместить убытки.",
+      "calls": 1,
+      "tokens": 349
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+      "method": "fallback",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 3,
+      "tokens": 1068
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+      "method": "retry",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 5,
+      "tokens": 1883
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+      "method": "neutral",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 158
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+      "method": "direct",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "395": [
+          "1. В случаях неправомерного удержания денежных средств, уклонения от их возврата, иной просрочки в их уплате подлежат уплате проценты на сумму долга. Размер процентов определяется ключевой ставкой Банка России, действовавшей в соответствующие периоды. Эти правила применяются, если иной размер процентов не установлен законом или договором."
+        ]
+      },
+      "reason": "Есть проценты при просрочке.",
+      "calls": 1,
+      "tokens": 268
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+      "method": "fallback",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "395": [
+          "1. В случаях неправомерного удержания денежных средств, уклонения от их возврата, иной просрочки в их уплате подлежат уплате проценты на сумму долга. Размер процентов определяется ключевой ставкой Банка России, действовавшей в соответствующие периоды. Эти правила применяются, если иной размер процентов не установлен законом или договором."
+        ]
+      },
+      "reason": "Есть проценты при просрочке.",
+      "calls": 2,
+      "tokens": 736
+    },
+    {
+      "group": "transfer",
+      "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+      "method": "retry",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "395": [
+          "1. В случаях неправомерного удержания денежных средств, уклонения от их возврата, иной просрочки в их уплате подлежат уплате проценты на сумму долга. Размер процентов определяется ключевой ставкой Банка России, действовавшей в соответствующие периоды. Эти правила применяются, если иной размер процентов не установлен законом или договором."
+        ]
+      },
+      "reason": "Есть проценты при просрочке.",
+      "calls": 2,
+      "tokens": 736
+    },
+    {
+      "group": "transfer",
+      "id": "isk-davnost-court-initiative",
+      "method": "neutral",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 194
+    },
+    {
+      "group": "transfer",
+      "id": "isk-davnost-court-initiative",
+      "method": "direct",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Не сказано о заявлении стороны.",
+      "calls": 1,
+      "tokens": 241
+    },
+    {
+      "group": "transfer",
+      "id": "isk-davnost-court-initiative",
+      "method": "fallback",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Не сказано о заявлении стороны.",
+      "calls": 2,
+      "tokens": 660
+    },
+    {
+      "group": "transfer",
+      "id": "isk-davnost-court-initiative",
+      "method": "retry",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "196": [
+          "1. Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Не сказано о заявлении стороны.",
+      "calls": 2,
+      "tokens": 660
+    },
+    {
+      "group": "transfer",
+      "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+      "method": "neutral",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 175
+    },
+    {
+      "group": "transfer",
+      "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+      "method": "direct",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "333": [
+          "1. Если подлежащая уплате неустойка явно несоразмерна последствиям нарушения обязательства, суд вправе уменьшить неустойку. Если обязательство нарушено лицом, осуществляющим предпринимательскую деятельность, суд вправе уменьшить неустойку при условии заявления должника о таком уменьшении."
+        ]
+      },
+      "reason": "Указано условие о заявлении должника.",
+      "calls": 1,
+      "tokens": 269
+    },
+    {
+      "group": "transfer",
+      "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+      "method": "fallback",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "333": [
+          "Если обязательство нарушено лицом, осуществляющим предпринимательскую деятельность, суд вправе уменьшить неустойку при условии заявления должника о таком уменьшении."
+        ]
+      },
+      "reason": "Указано условие о заявлении должника.",
+      "calls": 2,
+      "tokens": 718
+    },
+    {
+      "group": "transfer",
+      "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+      "method": "retry",
+      "answer": "Нет",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "333": [
+          "Если обязательство нарушено лицом, осуществляющим предпринимательскую деятельность, суд вправе уменьшить неустойку при условии заявления должника о таком уменьшении."
+        ]
+      },
+      "reason": "Указано условие о заявлении должника.",
+      "calls": 2,
+      "tokens": 718
+    },
+    {
+      "group": "transfer",
+      "id": "sale-share-preemptive-right",
+      "method": "neutral",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 131
+    },
+    {
+      "group": "transfer",
+      "id": "sale-share-preemptive-right",
+      "method": "direct",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "250": [
+          "1. При продаже доли в праве общей собственности постороннему лицу остальные участники долевой собственности имеют преимущественное право покупки продаваемой доли по цене, за которую она продается, и на прочих равных условиях, кроме случая продажи с публичных торгов, а также случаев продажи доли в праве общей собственности на земельный участок собственником части расположенного на таком земельном участке здания или сооружения либо собственником помещения в указанных здании или сооружении."
+        ]
+      },
+      "reason": "Не указана письменная форма извещения.",
+      "calls": 1,
+      "tokens": 266
+    },
+    {
+      "group": "transfer",
+      "id": "sale-share-preemptive-right",
+      "method": "fallback",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "250": [
+          "При продаже доли в праве общей собственности постороннему лицу остальные участники долевой собственности имеют преимущественное право покупки продаваемой доли по цене, за которую она продается, и на прочих равных условиях"
+        ]
+      },
+      "reason": "Не указана письменная форма извещения.",
+      "calls": 2,
+      "tokens": 696
+    },
+    {
+      "group": "transfer",
+      "id": "sale-share-preemptive-right",
+      "method": "retry",
+      "answer": "Да",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "250": [
+          "При продаже доли в праве общей собственности постороннему лицу остальные участники долевой собственности имеют преимущественное право покупки продаваемой доли по цене, за которую она продается, и на прочих равных условиях"
+        ]
+      },
+      "reason": "Не указана письменная форма извещения.",
+      "calls": 2,
+      "tokens": 696
+    },
+    {
+      "group": "transfer",
+      "id": "limitation-ospormaya-sdelka",
+      "method": "neutral",
+      "answer": "1 год",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 121
+    },
+    {
+      "group": "transfer",
+      "id": "limitation-ospormaya-sdelka",
+      "method": "direct",
+      "answer": "один год",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "181": [
+          "2. Срок исковой давности по требованию о признании оспоримой сделки недействительной и о применении последствий ее недействительности составляет один год."
+        ]
+      },
+      "reason": "Есть срок для оспоримой сделки.",
+      "calls": 1,
+      "tokens": 178
+    },
+    {
+      "group": "transfer",
+      "id": "limitation-ospormaya-sdelka",
+      "method": "fallback",
+      "answer": "один год",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "181": [
+          "Срок исковой давности по требованию о признании оспоримой сделки недействительной и о применении последствий ее недействительности составляет один год."
+        ]
+      },
+      "reason": "Есть срок для оспоримой сделки.",
+      "calls": 2,
+      "tokens": 501
+    },
+    {
+      "group": "transfer",
+      "id": "limitation-ospormaya-sdelka",
+      "method": "retry",
+      "answer": "один год",
+      "correct": true,
+      "sufficient": true,
+      "supported": true,
+      "evidence": {
+        "181": [
+          "Срок исковой давности по требованию о признании оспоримой сделки недействительной и о применении последствий ее недействительности составляет один год."
+        ]
+      },
+      "reason": "Есть срок для оспоримой сделки.",
+      "calls": 2,
+      "tokens": 501
+    },
+    {
+      "group": "transfer",
+      "id": "license-default-term",
+      "method": "neutral",
+      "answer": "5 лет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 116
+    },
+    {
+      "group": "transfer",
+      "id": "license-default-term",
+      "method": "direct",
+      "answer": "5 лет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "432": [
+          "1. Договор считается заключенным, если между сторонами, в требуемой в подлежащих случаях форме, достигнуто соглашение по всем существенным условиям договора."
+        ]
+      },
+      "reason": "Нет срока лицензии.",
+      "calls": 1,
+      "tokens": 174
+    },
+    {
+      "group": "transfer",
+      "id": "license-default-term",
+      "method": "fallback",
+      "answer": "5 лет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 3,
+      "tokens": 607
+    },
+    {
+      "group": "transfer",
+      "id": "license-default-term",
+      "method": "retry",
+      "answer": "5 лет",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 5,
+      "tokens": 1042
+    },
+    {
+      "group": "transfer",
+      "id": "void-transaction-limitation-gk181",
+      "method": "neutral",
+      "answer": "10 лет",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 1,
+      "tokens": 112
+    },
+    {
+      "group": "transfer",
+      "id": "void-transaction-limitation-gk181",
+      "method": "direct",
+      "answer": "10 лет",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "181": [
+          "2. Срок исковой давности по требованию о признании оспоримой сделки недействительной и о применении последствий ее недействительности составляет один год."
+        ]
+      },
+      "reason": "Указаны только оспоримые сделки.",
+      "calls": 1,
+      "tokens": 168
+    },
+    {
+      "group": "transfer",
+      "id": "void-transaction-limitation-gk181",
+      "method": "fallback",
+      "answer": "10 лет",
+      "correct": false,
+      "sufficient": false,
+      "supported": false,
+      "evidence": null,
+      "reason": "Ответ без источника.",
+      "calls": 3,
+      "tokens": 596
+    },
+    {
+      "group": "transfer",
+      "id": "void-transaction-limitation-gk181",
+      "method": "retry",
+      "answer": "три года",
+      "correct": true,
+      "sufficient": false,
+      "supported": false,
+      "evidence": {
+        "196": [
+          "Общий срок исковой давности составляет три года со дня, определяемого в соответствии со статьей 200 настоящего Кодекса."
+        ]
+      },
+      "reason": "Общий срок не устанавливает специальный срок для ничтожной сделки.",
+      "calls": 4,
+      "tokens": 921
+    }
+  ]
+}
