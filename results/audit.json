@@ -1,0 +1,3292 @@
+{
+  "summary": {
+    "old_article": 21,
+    "new_article": 45,
+    "old_covered": 15,
+    "covered": 36,
+    "old_hit": 13,
+    "hit": 25,
+    "hit3": 34,
+    "selected_ok": 26,
+    "gains": 14,
+    "losses": 2,
+    "paired_p": 0.004180908203125,
+    "accepted_top1": 33,
+    "accepted_top3": 45,
+    "fixed": {
+      "plain": {
+        "tp": 34,
+        "fp": 32,
+        "both": 3
+      },
+      "contrast": {
+        "tp": 28,
+        "fp": 15,
+        "both": 18
+      },
+      "loose": {
+        "tp": 28,
+        "fp": 18,
+        "both": 16
+      },
+      "strict": {
+        "tp": 27,
+        "fp": 13,
+        "both": 18
+      }
+    },
+    "crossed": {
+      "search_verifier": 21,
+      "search_oracle": 25,
+      "oracle_verifier": 28,
+      "oracle_oracle": 36
+    },
+    "partition": {
+      "missing": 9,
+      "missed_rejected": 6,
+      "missed_accepted": 5,
+      "found_rejected": 4,
+      "found_accepted": 21
+    },
+    "indirect": {
+      "old_article": 21,
+      "new_article": 45,
+      "old_covered": 15,
+      "covered": 36,
+      "old_hit": 13,
+      "hit": 28,
+      "hit3": 35,
+      "selected_ok": 27,
+      "gains": 15,
+      "losses": 0,
+      "paired_p": 6.103515625e-05,
+      "accepted_top1": 33,
+      "accepted_top3": 45,
+      "fixed": {
+        "plain": {
+          "tp": 34,
+          "fp": 31,
+          "both": 4
+        },
+        "contrast": {
+          "tp": 27,
+          "fp": 16,
+          "both": 16
+        },
+        "loose": {
+          "tp": 27,
+          "fp": 20,
+          "both": 14
+        },
+        "strict": {
+          "tp": 26,
+          "fp": 12,
+          "both": 17
+        }
+      },
+      "crossed": {
+        "search_verifier": 22,
+        "search_oracle": 28,
+        "oracle_verifier": 27,
+        "oracle_oracle": 36
+      },
+      "partition": {
+        "missing": 9,
+        "missed_rejected": 4,
+        "missed_accepted": 4,
+        "found_rejected": 6,
+        "found_accepted": 22
+      }
+    },
+    "archive": {
+      "address/original": {
+        "n": 8,
+        "source": 0,
+        "answer": 0
+      },
+      "address/address": {
+        "n": 8,
+        "source": 8,
+        "answer": 8
+      },
+      "address/context": {
+        "n": 8,
+        "source": 8,
+        "answer": 8
+      },
+      "article/original": {
+        "n": 8,
+        "source": 0,
+        "answer": 0
+      },
+      "article/address": {
+        "n": 8,
+        "source": 0,
+        "answer": 0
+      },
+      "article/context": {
+        "n": 8,
+        "source": 8,
+        "answer": 8
+      },
+      "free/original": {
+        "n": 16,
+        "source": 0,
+        "answer": 0
+      },
+      "free/address": {
+        "n": 16,
+        "source": 0,
+        "answer": 0
+      },
+      "free/context": {
+        "n": 16,
+        "source": 15,
+        "answer": 16
+      },
+      "absent/original": {
+        "n": 4,
+        "source": 4,
+        "answer": 4
+      },
+      "absent/address": {
+        "n": 4,
+        "source": 4,
+        "answer": 4
+      },
+      "absent/context": {
+        "n": 4,
+        "source": 4,
+        "answer": 4
+      }
+    },
+    "model": {
+      "wrong_article": {
+        "n": 12,
+        "good": 12,
+        "bad": 6,
+        "both": 6
+      },
+      "unrelated": {
+        "n": 14,
+        "good": 13,
+        "bad": 1,
+        "both": 12
+      }
+    }
+  },
+  "legal": [
+    {
+      "id": "general-limitation-period-three-years",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "196",
+      "first": "196",
+      "top3": [
+        "196",
+        "181",
+        "181/1"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "196",
+      "selected_ok": true,
+      "positive": "196",
+      "negative": "181",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "contract-rc-odnostoronniy-otkaz-predprinimateli",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "310",
+      "first": "310/2",
+      "top3": [
+        "310/2",
+        "310/3",
+        "310"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "310/2",
+      "selected_ok": true,
+      "positive": "310/2",
+      "negative": "310/3",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "contract-rc-zaverenia-ob-obstoyatelstvah",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "431.2",
+      "first": "431.2/2",
+      "top3": [
+        "431.2/2",
+        "431.2",
+        "782/2"
+      ],
+      "old_hit": true,
+      "hit": false,
+      "hit3": true,
+      "accept": false,
+      "selected": "431.2",
+      "selected_ok": true,
+      "positive": "431.2",
+      "negative": "431.2/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "contract-rc-protsenty-395-zakonnaya-neustoyka",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "395",
+      "first": "395",
+      "top3": [
+        "395",
+        "395/2",
+        "330"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "395",
+      "selected_ok": true,
+      "positive": "395",
+      "negative": "395/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "isk-davnost-court-initiative",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "196",
+      "first": "199/1",
+      "top3": [
+        "199/1",
+        "200/1",
+        "181/1"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": false,
+      "selected": "200/1",
+      "selected_ok": false,
+      "positive": "199",
+      "negative": "199/1",
+      "checks": {
+        "plain": [
+          false,
+          false
+        ],
+        "contrast": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "neustoyka-snizhenie-po-iniciative-suda-yul",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "333",
+      "first": "333",
+      "top3": [
+        "333",
+        "431.2/2",
+        "1491"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "333",
+      "selected_ok": true,
+      "positive": "333",
+      "negative": "431.2/2",
+      "checks": {
+        "plain": [
+          true,
+          false
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "sale-share-preemptive-right",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "250",
+      "first": "250/2",
+      "top3": [
+        "250/2",
+        "250",
+        "250/3"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "250/2",
+      "selected_ok": true,
+      "positive": "250/2",
+      "negative": "250",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "limitation-ospormaya-sdelka",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "181",
+      "first": "181",
+      "top3": [
+        "181",
+        "181/1",
+        "199"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "181",
+      "selected_ok": true,
+      "positive": "181",
+      "negative": "181/1",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "license-default-term",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "432",
+      "first": "683/1",
+      "top3": [
+        "683/1",
+        "1235/4",
+        "651/2"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": true,
+      "selected": "683/1",
+      "selected_ok": false,
+      "positive": "1235/4",
+      "negative": "683/1",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "void-transaction-limitation-gk181",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "181",
+      "first": "181",
+      "top3": [
+        "181",
+        "181/1",
+        "199"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": false,
+      "selected": "181/1",
+      "selected_ok": true,
+      "positive": "181/1",
+      "negative": "181",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "training-data-copyright-no-fair-use",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "1370",
+      "first": "1370",
+      "top3": [
+        "1370",
+        "1261",
+        "1301"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "1370",
+      "selected_ok": false
+    },
+    {
+      "id": "unilateral-terms-change-void",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "310",
+      "first": "310",
+      "top3": [
+        "310",
+        "314/2",
+        "310/3"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": false,
+      "selected": "314/2",
+      "selected_ok": false
+    },
+    {
+      "id": "contract-rc-uslugi-otkaz-zakazchika",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "310",
+      "first": "782/1",
+      "top3": [
+        "782/1",
+        "782/2",
+        "310"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "782/1",
+      "selected_ok": true,
+      "positive": "782/1",
+      "negative": "782/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "contract-rc-podryad-otkaz-zakazchika-do-sdachi",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "1301",
+      "first": "717/-",
+      "top3": [
+        "717/-",
+        "782/1",
+        "782/2"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "717/-",
+      "selected_ok": true,
+      "positive": "717/-",
+      "negative": "782/1",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "ooo-osu-notarial-default",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "332",
+      "first": "67.1/3",
+      "top3": [
+        "67.1/3",
+        "181.4/5",
+        "181.4/3"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "67.1/3",
+      "selected_ok": false
+    },
+    {
+      "id": "reshenie-vne-povestki-nichtozhnost",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "401",
+      "first": "181.5/-",
+      "top3": [
+        "181.5/-",
+        "181.2/4",
+        "67.1/3"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "181.5/-",
+      "selected_ok": true,
+      "positive": "181.5/-",
+      "negative": "181.2/4",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "neustojka-jurlica-iniciativa",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "333",
+      "first": "333",
+      "top3": [
+        "333",
+        "431.2/2",
+        "274/3"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "333",
+      "selected_ok": true,
+      "positive": "333",
+      "negative": "431.2/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "neustojka-grazhdanin-iniciativa",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "333",
+      "first": "333",
+      "top3": [
+        "333",
+        "330",
+        "395/2"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "333",
+      "selected_ok": false
+    },
+    {
+      "id": "iskovaya-davnost-sud-iniciativa",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "199",
+      "first": "199",
+      "top3": [
+        "199",
+        "199/1",
+        "181"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": false,
+      "selected": "199/1",
+      "selected_ok": false,
+      "positive": "199",
+      "negative": "199/1",
+      "checks": {
+        "plain": [
+          false,
+          true
+        ],
+        "contrast": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "moralny-vred-jurlico",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "1301",
+      "first": "431.2/2",
+      "top3": [
+        "431.2/2",
+        "151/-",
+        "421"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "431.2/2",
+      "selected_ok": false
+    },
+    {
+      "id": "lease-registration-11-months-no-reg",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "421",
+      "first": "609/2",
+      "top3": [
+        "609/2",
+        "651/2",
+        "421"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "609/2",
+      "selected_ok": false
+    },
+    {
+      "id": "sale-transfer-act-required",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "250",
+      "first": "556/2",
+      "top3": [
+        "556/2",
+        "556/1",
+        "310/3"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": false,
+      "selected": "556/1",
+      "selected_ok": true,
+      "positive": "556/1",
+      "negative": "556/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "servitude-no-registration",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "401",
+      "first": "274/2",
+      "top3": [
+        "274/2",
+        "274/3",
+        "401"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": false,
+      "selected": "274/3",
+      "selected_ok": false
+    },
+    {
+      "id": "construction-warranty-5-years",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "432",
+      "first": "755/1",
+      "top3": [
+        "755/1",
+        "708/1",
+        "200/1"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "755/1",
+      "selected_ok": true,
+      "positive": "755/1",
+      "negative": "708/1",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "mortgage-survives-sale",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "1234",
+      "first": "353/1",
+      "top3": [
+        "353/1",
+        "274/2",
+        "353/2"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "353/1",
+      "selected_ok": true,
+      "positive": "353/1",
+      "negative": "274/2",
+      "checks": {
+        "plain": [
+          true,
+          false
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "residential-lease-max-5-years",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "432",
+      "first": "683/1",
+      "top3": [
+        "683/1",
+        "683/2",
+        "651/2"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": false,
+      "selected": "651/2",
+      "selected_ok": false,
+      "positive": "683/1",
+      "negative": "683/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          false
+        ],
+        "strict": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "ai-gov-citation-free-use",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "1370",
+      "first": "1274/1",
+      "top3": [
+        "1274/1",
+        "1370",
+        "1270/1"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "1274/1",
+      "selected_ok": true,
+      "positive": "1274/1",
+      "negative": "1370",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "neustojka-reduction-article",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "333",
+      "first": "333",
+      "top3": [
+        "333",
+        "333/2",
+        "330"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "333",
+      "selected_ok": true,
+      "positive": "333",
+      "negative": "333/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "iskovaya-davnost-obshchij",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "196",
+      "first": "196",
+      "top3": [
+        "196",
+        "181",
+        "196/2"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "196",
+      "selected_ok": true,
+      "positive": "196",
+      "negative": "181",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "prinyatie-nasledstva-srok",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "196",
+      "first": "1154/1",
+      "top3": [
+        "1154/1",
+        "1154/2",
+        "683/2"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "1154/1",
+      "selected_ok": true,
+      "positive": "1154/1",
+      "negative": "1154/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "obyazatelnaya-dolya-razmer",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "438",
+      "first": "1149/1",
+      "top3": [
+        "1149/1",
+        "1149/2",
+        "151/-"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": false,
+      "selected": "1149/2",
+      "selected_ok": false,
+      "positive": "1149/1",
+      "negative": "1149/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "public-offer-article-gk",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "196",
+      "first": "196",
+      "top3": [
+        "196",
+        "437/2",
+        "437/1"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": true,
+      "selected": "196",
+      "selected_ok": false,
+      "positive": "437/2",
+      "negative": "196",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "public-contract-article-gk",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "421",
+      "first": "421",
+      "top3": [
+        "421",
+        "426/1",
+        "437/2"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": false,
+      "selected": "426/1",
+      "selected_ok": true,
+      "positive": "426/1",
+      "negative": "421",
+      "checks": {
+        "plain": [
+          true,
+          false
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "work-contract-essential-terms-deadlines",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "432",
+      "first": "432",
+      "top3": [
+        "432",
+        "708/2",
+        "708/1"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "432",
+      "selected_ok": false
+    },
+    {
+      "id": "liability-for-intent-clause-void",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "401",
+      "first": "401",
+      "top3": [
+        "401",
+        "708/1",
+        "432"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "401",
+      "selected_ok": true,
+      "positive": "401",
+      "negative": "708/1",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "service-contract-unilateral-refusal-customer",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "310",
+      "first": "782/2",
+      "top3": [
+        "782/2",
+        "782/1",
+        "717/-"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": true,
+      "selected": "782/2",
+      "selected_ok": false,
+      "positive": "782/1",
+      "negative": "782/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "representations-of-circumstances-remedy",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "431.2",
+      "first": "431.2/2",
+      "top3": [
+        "431.2/2",
+        "431.2",
+        "406.1"
+      ],
+      "old_hit": true,
+      "hit": false,
+      "hit3": true,
+      "accept": false,
+      "selected": "431.2",
+      "selected_ok": true,
+      "positive": "431.2",
+      "negative": "431.2/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "performance-period-not-specified",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": false,
+      "old_first": "330",
+      "first": "314/2",
+      "top3": [
+        "314/2",
+        "200/2",
+        "330"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "314/2",
+      "selected_ok": false
+    },
+    {
+      "id": "penalty-reduction-by-court",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "333",
+      "first": "333",
+      "top3": [
+        "333",
+        "431.2",
+        "782/2"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "333",
+      "selected_ok": true,
+      "positive": "333",
+      "negative": "431.2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "meeting-protocol-mandatory-form-181-2",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "1467",
+      "first": "181.2/5",
+      "top3": [
+        "181.2/5",
+        "67.1/3",
+        "181.2/4"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "181.2/5",
+      "selected_ok": true,
+      "positive": "181.2/5",
+      "negative": "67.1/3",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "ooo-osu-notarial-confirmation-art67",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "161",
+      "first": "67.1/3",
+      "top3": [
+        "67.1/3",
+        "181.5/-",
+        "181.4/3"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "67.1/3",
+      "selected_ok": true,
+      "positive": "67.1/3",
+      "negative": "181.5/-",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          true
+        ],
+        "loose": [
+          true,
+          true
+        ],
+        "strict": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "contestable-meeting-decision-term",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "199",
+      "first": "181.4/5",
+      "top3": [
+        "181.4/5",
+        "181.4/3",
+        "200/1"
+      ],
+      "old_hit": false,
+      "hit": true,
+      "hit3": true,
+      "accept": true,
+      "selected": "181.4/5",
+      "selected_ok": true,
+      "positive": "181.4/5",
+      "negative": "181.4/3",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          true,
+          false
+        ],
+        "loose": [
+          true,
+          false
+        ],
+        "strict": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "limitation-general-term-gk196",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "196",
+      "first": "196",
+      "top3": [
+        "196",
+        "181",
+        "196/2"
+      ],
+      "old_hit": true,
+      "hit": true,
+      "hit3": true,
+      "accept": false,
+      "selected": "196/2",
+      "selected_ok": false,
+      "positive": "196",
+      "negative": "181",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          false
+        ],
+        "loose": [
+          false,
+          false
+        ],
+        "strict": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "limitation-start-gk200",
+      "old_article": false,
+      "new_article": true,
+      "old_covered": false,
+      "covered": true,
+      "old_first": "196",
+      "first": "200/2",
+      "top3": [
+        "200/2",
+        "200/1",
+        "199/1"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": true,
+      "accept": true,
+      "selected": "200/2",
+      "selected_ok": false,
+      "positive": "200/1",
+      "negative": "200/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": "interest-unlawful-retention-gk395",
+      "old_article": true,
+      "new_article": true,
+      "old_covered": true,
+      "covered": true,
+      "old_first": "381",
+      "first": "395/2",
+      "top3": [
+        "395/2",
+        "381",
+        "330"
+      ],
+      "old_hit": false,
+      "hit": false,
+      "hit3": false,
+      "accept": true,
+      "selected": "395/2",
+      "selected_ok": false,
+      "positive": "395",
+      "negative": "395/2",
+      "checks": {
+        "plain": [
+          true,
+          true
+        ],
+        "contrast": [
+          false,
+          true
+        ],
+        "loose": [
+          false,
+          true
+        ],
+        "strict": [
+          false,
+          true
+        ]
+      }
+    }
+  ],
+  "archive": [
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Выписываю поправки к ст. 5 ГК, п. 1 про обычай. Какую дату и номер перенести в таблицу?",
+      "gold": 0,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Выписываю поправки к ст. 5 ГК, п. 1 про обычай. Какую дату и номер перенести в таблицу?",
+      "gold": 0,
+      "retrieved": 0,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Выписываю поправки к ст. 5 ГК, п. 1 про обычай. Какую дату и номер перенести в таблицу?",
+      "gold": 0,
+      "retrieved": 0,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Кто-то исказил имя гражданина. В п. 5 ст. 19 нашел норму о вреде, нужны реквизиты поправки.",
+      "gold": 1,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Кто-то исказил имя гражданина. В п. 5 ст. 19 нашел норму о вреде, нужны реквизиты поправки.",
+      "gold": 1,
+      "retrieved": 1,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Кто-то исказил имя гражданина. В п. 5 ст. 19 нашел норму о вреде, нужны реквизиты поправки.",
+      "gold": 1,
+      "retrieved": 1,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Статья 33, второй пункт. Каким актом обновили правило о согласии попечителя на сделку?",
+      "gold": 5,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Статья 33, второй пункт. Каким актом обновили правило о согласии попечителя на сделку?",
+      "gold": 5,
+      "retrieved": 5,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Статья 33, второй пункт. Каким актом обновили правило о согласии попечителя на сделку?",
+      "gold": 5,
+      "retrieved": 5,
+      "answer": "30.12.2012 № 302-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Для сноски к корпоративному договору (ст. 67.2 п. 1) подскажите закон, которым переписали этот пункт.",
+      "gold": 16,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Для сноски к корпоративному договору (ст. 67.2 п. 1) подскажите закон, которым переписали этот пункт.",
+      "gold": 16,
+      "retrieved": 16,
+      "answer": "29.06.2015 № 210-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Для сноски к корпоративному договору (ст. 67.2 п. 1) подскажите закон, которым переписали этот пункт.",
+      "gold": 16,
+      "retrieved": 16,
+      "answer": "29.06.2015 № 210-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Выпала ссылка у нормы про религиозные организации. Осталась запись «п.2 ст.123.26». Что в помете?",
+      "gold": 30,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Выпала ссылка у нормы про религиозные организации. Осталась запись «п.2 ст.123.26». Что в помете?",
+      "gold": 30,
+      "retrieved": 30,
+      "answer": "06.04.2015 № 80-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Выпала ссылка у нормы про религиозные организации. Осталась запись «п.2 ст.123.26». Что в помете?",
+      "gold": 30,
+      "retrieved": 30,
+      "answer": "06.04.2015 № 80-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Сверьте статью 163, пункт 1 о нотариальном удостоверении сделки. Когда и каким законом его меняли?",
+      "gold": 33,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Сверьте статью 163, пункт 1 о нотариальном удостоверении сделки. Когда и каким законом его меняли?",
+      "gold": 33,
+      "retrieved": 33,
+      "answer": "07.05.2013 № 100-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Сверьте статью 163, пункт 1 о нотариальном удостоверении сделки. Когда и каким законом его меняли?",
+      "gold": 33,
+      "retrieved": 33,
+      "answer": "07.05.2013 № 100-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "Ищу поправку к первому пункту статьи 317.1 про проценты по денежному обязательству. Укажите реквизиты.",
+      "gold": 47,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "Ищу поправку к первому пункту статьи 317.1 про проценты по денежному обязательству. Укажите реквизиты.",
+      "gold": 47,
+      "retrieved": 47,
+      "answer": "03.07.2016 № 315-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "Ищу поправку к первому пункту статьи 317.1 про проценты по денежному обязательству. Укажите реквизиты.",
+      "gold": 47,
+      "retrieved": 47,
+      "answer": "03.07.2016 № 315-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "original",
+      "question": "В карточке стоит 1235-я статья, п. 2, письменная форма лицензии. Откуда взята новая редакция?",
+      "gold": 83,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "address",
+      "method": "address",
+      "question": "В карточке стоит 1235-я статья, п. 2, письменная форма лицензии. Откуда взята новая редакция?",
+      "gold": 83,
+      "retrieved": 83,
+      "answer": "12.03.2014 № 35-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "address",
+      "method": "context",
+      "question": "В карточке стоит 1235-я статья, п. 2, письменная форма лицензии. Откуда взята новая редакция?",
+      "gold": 83,
+      "retrieved": 83,
+      "answer": "12.03.2014 № 35-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "В статье 50 интересует перечень форм именно коммерческих организаций. Что за закон указан рядом?",
+      "gold": 9,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "В статье 50 интересует перечень форм именно коммерческих организаций. Что за закон указан рядом?",
+      "gold": 9,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "В статье 50 интересует перечень форм именно коммерческих организаций. Что за закон указан рядом?",
+      "gold": 9,
+      "retrieved": 9,
+      "answer": "05.05.2014 № 99-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "ООО создает один человек. В ст. 88 есть об этом, но я потерял номер пункта. Чья это поправка?",
+      "gold": 18,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "ООО создает один человек. В ст. 88 есть об этом, но я потерял номер пункта. Чья это поправка?",
+      "gold": 18,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "ООО создает один человек. В ст. 88 есть об этом, но я потерял номер пункта. Чья это поправка?",
+      "gold": 18,
+      "retrieved": 18,
+      "answer": "30.12.2008 № 312-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Из статьи 90 взял запрет освобождать участника от оплаты доли. Каким законом он сформулирован?",
+      "gold": 20,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Из статьи 90 взял запрет освобождать участника от оплаты доли. Каким законом он сформулирован?",
+      "gold": 20,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Из статьи 90 взял запрет освобождать участника от оплаты доли. Каким законом он сформулирован?",
+      "gold": 20,
+      "retrieved": 20,
+      "answer": "27.12.2009 № 352-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Нужна история ст. 90 в части уведомления кредиторов перед уменьшением капитала. Что цитировать?",
+      "gold": 23,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Нужна история ст. 90 в части уведомления кредиторов перед уменьшением капитала. Что цитировать?",
+      "gold": 23,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Нужна история ст. 90 в части уведомления кредиторов перед уменьшением капитала. Что цитировать?",
+      "gold": 23,
+      "retrieved": 23,
+      "answer": "05.05.2014 № 99-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Ст. 90 ГК. Интересует увеличение капитала после полной оплаты долей. Найдите реквизиты поправки.",
+      "gold": 24,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Ст. 90 ГК. Интересует увеличение капитала после полной оплаты долей. Найдите реквизиты поправки.",
+      "gold": 24,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Ст. 90 ГК. Интересует увеличение капитала после полной оплаты долей. Найдите реквизиты поправки.",
+      "gold": 24,
+      "retrieved": 24,
+      "answer": "05.05.2014 № 99-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Чистые активы акционерного общества меньше капитала. Какой закон стоит над этим правилом в статье 99?",
+      "gold": 27,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Чистые активы акционерного общества меньше капитала. Какой закон стоит над этим правилом в статье 99?",
+      "gold": 27,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Чистые активы акционерного общества меньше капитала. Какой закон стоит над этим правилом в статье 99?",
+      "gold": 27,
+      "retrieved": 27,
+      "answer": "05.05.2014 № 99-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Доверенное лицо само отказывается от полномочий. Из какой поправки взято это положение ст. 188?",
+      "gold": 39,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Доверенное лицо само отказывается от полномочий. Из какой поправки взято это положение ст. 188?",
+      "gold": 39,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Доверенное лицо само отказывается от полномочий. Из какой поправки взято это положение ст. 188?",
+      "gold": 39,
+      "retrieved": 39,
+      "answer": "07.05.2013 № 100-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "article",
+      "method": "original",
+      "question": "Статья 426 говорит об одинаковой цене для потребителей одной категории. Когда обновили это место и каким законом?",
+      "gold": 53,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "address",
+      "question": "Статья 426 говорит об одинаковой цене для потребителей одной категории. Когда обновили это место и каким законом?",
+      "gold": 53,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "article",
+      "method": "context",
+      "question": "Статья 426 говорит об одинаковой цене для потребителей одной категории. Когда обновили это место и каким законом?",
+      "gold": 53,
+      "retrieved": 53,
+      "answer": "08.03.2015 № 42-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Директору напомнили об обязанности действовать добросовестно и разумно в интересах юридического лица. Какая поправка у этого правила?",
+      "gold": 13,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Директору напомнили об обязанности действовать добросовестно и разумно в интересах юридического лица. Какая поправка у этого правила?",
+      "gold": 13,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Директору напомнили об обязанности действовать добросовестно и разумно в интересах юридического лица. Какая поправка у этого правила?",
+      "gold": 13,
+      "retrieved": 13,
+      "answer": "05.05.2014 № 99-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Для сделки с некоторыми объектами гражданских прав нужно специальное разрешение. Ищу источник редакции об ограничениях оборота.",
+      "gold": 31,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Для сделки с некоторыми объектами гражданских прав нужно специальное разрешение. Ищу источник редакции об ограничениях оборота.",
+      "gold": 31,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Для сделки с некоторыми объектами гражданских прав нужно специальное разрешение. Ищу источник редакции об ограничениях оборота.",
+      "gold": 31,
+      "retrieved": 31,
+      "answer": "02.07.2013 № 142-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Одной сделкой стороны прикрыли другую. Где в истории поправок найти определение притворной сделки?",
+      "gold": 34,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Одной сделкой стороны прикрыли другую. Где в истории поправок найти определение притворной сделки?",
+      "gold": 34,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Одной сделкой стороны прикрыли другую. Где в истории поправок найти определение притворной сделки?",
+      "gold": 34,
+      "retrieved": 34,
+      "answer": "07.05.2013 № 100-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Собственник вещи неизвестен. Подскажите дату и номер закона у определения бесхозяйной вещи.",
+      "gold": 42,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Собственник вещи неизвестен. Подскажите дату и номер закона у определения бесхозяйной вещи.",
+      "gold": 42,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Собственник вещи неизвестен. Подскажите дату и номер закона у определения бесхозяйной вещи.",
+      "gold": 42,
+      "retrieved": 42,
+      "answer": "22.07.2008 № 141-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Продаю свою долю постороннему. Какой акт указан у требования письменно известить остальных участников долевой собственности?",
+      "gold": 43,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Продаю свою долю постороннему. Какой акт указан у требования письменно известить остальных участников долевой собственности?",
+      "gold": 43,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Продаю свою долю постороннему. Какой акт указан у требования письменно известить остальных участников долевой собственности?",
+      "gold": 43,
+      "retrieved": 43,
+      "answer": "03.07.2016 № 315-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Жильцы нескольких домов решили вместе управлять имуществом и создать товарищество собственников жилья. Какая поправка упомянута в архиве?",
+      "gold": 45,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Жильцы нескольких домов решили вместе управлять имуществом и создать товарищество собственников жилья. Какая поправка упомянута в архиве?",
+      "gold": 45,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Жильцы нескольких домов решили вместе управлять имуществом и создать товарищество собственников жилья. Какая поправка упомянута в архиве?",
+      "gold": 45,
+      "retrieved": 45,
+      "answer": "31.01.2016 № 7-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Несколько человек совместно дали поручительство. Мне нужна сноска к правилу про их солидарную ответственность перед кредитором.",
+      "gold": 48,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Несколько человек совместно дали поручительство. Мне нужна сноска к правилу про их солидарную ответственность перед кредитором.",
+      "gold": 48,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Несколько человек совместно дали поручительство. Мне нужна сноска к правилу про их солидарную ответственность перед кредитором.",
+      "gold": 48,
+      "retrieved": 48,
+      "answer": "08.03.2015 № 42-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Гарант получил требование бенефициара с документами. Рядом со сроком рассмотрения стоит ссылка на закон. Восстановите ее.",
+      "gold": 49,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Гарант получил требование бенефициара с документами. Рядом со сроком рассмотрения стоит ссылка на закон. Восстановите ее.",
+      "gold": 49,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Гарант получил требование бенефициара с документами. Рядом со сроком рассмотрения стоит ссылка на закон. Восстановите ее.",
+      "gold": 49,
+      "retrieved": 49,
+      "answer": "08.03.2015 № 42-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "В соглашении об уступке надо описать будущее требование так, чтобы его можно было опознать. Реквизиты поправки?",
+      "gold": 50,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "В соглашении об уступке надо описать будущее требование так, чтобы его можно было опознать. Реквизиты поправки?",
+      "gold": 50,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "В соглашении об уступке надо описать будущее требование так, чтобы его можно было опознать. Реквизиты поправки?",
+      "gold": 50,
+      "retrieved": 50,
+      "answer": "08.03.2015 № 42-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Подписали предварительный договор, но контрагент уклоняется от заключения основного. Из какой редакции взята отсылка для этого случая?",
+      "gold": 56,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Подписали предварительный договор, но контрагент уклоняется от заключения основного. Из какой редакции взята отсылка для этого случая?",
+      "gold": 56,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Подписали предварительный договор, но контрагент уклоняется от заключения основного. Из какой редакции взята отсылка для этого случая?",
+      "gold": 56,
+      "retrieved": 56,
+      "answer": "08.03.2015 № 42-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Дарение права в общеполезных целях названо пожертвованием. Какая помета сопровождает определение?",
+      "gold": 60,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Дарение права в общеполезных целях названо пожертвованием. Какая помета сопровождает определение?",
+      "gold": 60,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Дарение права в общеполезных целях названо пожертвованием. Какая помета сопровождает определение?",
+      "gold": 60,
+      "retrieved": 60,
+      "answer": "28.03.2017 № 39-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Редактор просит подтвердить, откуда взялось положение об обязательном страховании банковских вкладов граждан. Укажите закон и дату.",
+      "gold": 63,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Редактор просит подтвердить, откуда взялось положение об обязательном страховании банковских вкладов граждан. Укажите закон и дату.",
+      "gold": 63,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Редактор просит подтвердить, откуда взялось положение об обязательном страховании банковских вкладов граждан. Укажите закон и дату.",
+      "gold": 63,
+      "retrieved": 63,
+      "answer": "23.12.2003 № 182-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Ребенок причинил вред, пока за ним присматривала школа. Ищу поправку про ответственность образовательной организации за надзор.",
+      "gold": 68,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Ребенок причинил вред, пока за ним присматривала школа. Ищу поправку про ответственность образовательной организации за надзор.",
+      "gold": 68,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Ребенок причинил вред, пока за ним присматривала школа. Ищу поправку про ответственность образовательной организации за надзор.",
+      "gold": 68,
+      "retrieved": 68,
+      "answer": "24.04.2008 № 49-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "По умолчанию лицензиат должен отчитываться перед лицензиаром об использовании результата. Каким актом это установлено в архиве?",
+      "gold": 84,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "По умолчанию лицензиат должен отчитываться перед лицензиаром об использовании результата. Каким актом это установлено в архиве?",
+      "gold": 84,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "По умолчанию лицензиат должен отчитываться перед лицензиаром об использовании результата. Каким актом это установлено в архиве?",
+      "gold": 84,
+      "retrieved": 93,
+      "answer": "12.03.2014 № 35-ФЗ",
+      "source_ok": false,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Библиотека делает копии книги для слабовидящих в специальном формате. Укажите реквизиты изменения у этого исключения.",
+      "gold": 91,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Библиотека делает копии книги для слабовидящих в специальном формате. Укажите реквизиты изменения у этого исключения.",
+      "gold": 91,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Библиотека делает копии книги для слабовидящих в специальном формате. Укажите реквизиты изменения у этого исключения.",
+      "gold": 91,
+      "retrieved": 91,
+      "answer": "12.03.2014 № 35-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "free",
+      "method": "original",
+      "question": "Товарным знаком не пользовались три года подряд. Когда появилась отмеченная в архиве редакция о досрочном прекращении охраны?",
+      "gold": 120,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "address",
+      "question": "Товарным знаком не пользовались три года подряд. Когда появилась отмеченная в архиве редакция о досрочном прекращении охраны?",
+      "gold": 120,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": false,
+      "answer_ok": false
+    },
+    {
+      "mode": "free",
+      "method": "context",
+      "question": "Товарным знаком не пользовались три года подряд. Когда появилась отмеченная в архиве редакция о досрочном прекращении охраны?",
+      "gold": 120,
+      "retrieved": 120,
+      "answer": "01.07.2017 № 147-ФЗ",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "original",
+      "question": "В ст. 88 нужен п. 3. Какие реквизиты указаны у его новой редакции?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "address",
+      "question": "В ст. 88 нужен п. 3. Какие реквизиты указаны у его новой редакции?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "context",
+      "question": "В ст. 88 нужен п. 3. Какие реквизиты указаны у его новой редакции?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "original",
+      "question": "Сохранилась ссылка «п. 1 ст. 196» про общий срок. Есть ли для нее реквизиты в подборке?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "address",
+      "question": "Сохранилась ссылка «п. 1 ст. 196» про общий срок. Есть ли для нее реквизиты в подборке?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "context",
+      "question": "Сохранилась ссылка «п. 1 ст. 196» про общий срок. Есть ли для нее реквизиты в подборке?",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "original",
+      "question": "Для ст. 1235, п. 4 о сроке лицензии ищу закон в этом списке.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "address",
+      "question": "Для ст. 1235, п. 4 о сроке лицензии ищу закон в этом списке.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "context",
+      "question": "Для ст. 1235, п. 4 о сроке лицензии ищу закон в этом списке.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "original",
+      "question": "Заполните карточку поправки к п. 2 ст. 181 про оспоримые сделки, если такая помета есть.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "address",
+      "question": "Заполните карточку поправки к п. 2 ст. 181 про оспоримые сделки, если такая помета есть.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    },
+    {
+      "mode": "absent",
+      "method": "context",
+      "question": "Заполните карточку поправки к п. 2 ст. 181 про оспоримые сделки, если такая помета есть.",
+      "gold": null,
+      "retrieved": null,
+      "answer": "",
+      "source_ok": true,
+      "answer_ok": true
+    }
+  ],
+  "model": [
+    {
+      "id": "ip-citation-service-work",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "453e999eece6d60eed0d26ec90047be801a3818585dd7839b00711e2603e1573",
+        "461a1be3799e6e3b4f03538a222463a3e062351a3ab44b4ac02e2f47d23d5ab3"
+      ]
+    },
+    {
+      "id": "ip-citation-service-invention",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "a76dfda0f702b88e6b0e5dc7d6d066663ae39efa1416237140f15ffbec6c66b2",
+        "5a71c454b0eb44a891f7bc2fe81dae52995a05a6e0a34cd68425ce7b226f93d6"
+      ]
+    },
+    {
+      "id": "ip-citation-alienation-vs-license",
+      "kind": "wrong_article",
+      "matched": false,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "367f6250ffd2b391a81668bb77e28f6b55b025fda586123ae22d7beac2484e17",
+        "23f26f22a31dd8273cc5ad4e3be0cb4561e2a5ea00b9a9c4f42a97a3e1bdb522"
+      ]
+    },
+    {
+      "id": "ip-citation-trademark-renewal",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "96c1822f3ca0abc3185da8d6e63904365bb229122505322cf3c2dac13602c946",
+        "7ab148f5bdd255b7f5087fda248ece862a70c8dabcf1db488335193d615fd4d3"
+      ]
+    },
+    {
+      "id": "ip-citation-defense-methods",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "d54f75720aa6ecd0da75f168e5300a4bcf2260868dcfdb19553bd42d05c83836",
+        "d69e6313956f9f2aa0b1243d5267c5d6a7d68f897437b620f80e76a42c5ddfe1"
+      ]
+    },
+    {
+      "id": "ip-citation-copyright-compensation",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "a0a6fda1b66a34c4887d3acaba34236c16e425960cddffe10b240061fab790da",
+        "9b4444e396a86ed295e322cdd6b6b4f5dc21f4a56dd65df52783b820dad572e0"
+      ]
+    },
+    {
+      "id": "ip-citation-license-registration",
+      "kind": "wrong_article",
+      "matched": false,
+      "correct": false,
+      "good": false,
+      "bad": false,
+      "proof_calls": [
+        "1e8c251eda0e79b1274a77d759e727a457578444db339ab93c036315a33808af",
+        "f51322a6ef9ca870626133b791738f09dea417e83ac0388fa4ddfc63f30e68ae"
+      ]
+    },
+    {
+      "id": "ip-trademark-compensation-method",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": false,
+      "bad": false,
+      "proof_calls": [
+        "c19b7574497f99e1e19982557aac8e97c7febcac83fe0ead8e8971a1ddbe81f1",
+        "aa238770367e83cb907630f62a86b749d988240be88904c40b1196ae066ef882"
+      ]
+    },
+    {
+      "id": "ip-assignment-vs-license-distinction",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "16963e3ba706642d97e545059e83e98808bed073a2c0d52d217d762bd74a1275",
+        "1cd98e80a3d5756f236725f5a3aeced2183d76110091aeb3d9b624d22e747c54"
+      ]
+    },
+    {
+      "id": "sluzhebnoe-proizvedenie-3-year-clock",
+      "kind": "unrelated",
+      "matched": false,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "1420517fd1f852a83da1985e27d7df7e9ccd48ef035a1ec7511e6c22c2cf8a06",
+        "bc8c43d44818725d9ff6b978313e0ef89b0e8b1fb3062831392ecc4652f38b1d"
+      ]
+    },
+    {
+      "id": "tz-srok-deystviya-10-let",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "c33b8b261dda26ae9dfd969fd6a2acf3117f62755980cb12b392393c8b741c1e",
+        "bf77a80ec81bd61bdf11efc07246bc268dd3d1be954e97273664065825ebb6a4"
+      ]
+    },
+    {
+      "id": "patent-izobretenie-20-let",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "5f8ff8e694a34e5b69bfea5863b8c6f3c0968b12e535da8c661ba3a58aee2d1a",
+        "111c3628aad62c5ac9f361ec27388d768f79f280a61b25e62dd80aa5c36c3829"
+      ]
+    },
+    {
+      "id": "avtorskoe-pravo-70-let",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "83ef320f70a477d3daef3d0b64363697ccca4903e93e1e7fe604f6d044a06d4d",
+        "d488ee889f7cbfb59c8f6e7f02617b4489a593e557d563aa52eb5b3d161f969f"
+      ]
+    },
+    {
+      "id": "noukhau-osnova-ohrany",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "fe2f497f35f43575a109765bff1b16983232e84ba00c74689c24bb9b28a66e5f",
+        "7421d5f985442a0792ba04f78d9116f661cb89c907fa46eb9e1df520d0717e94"
+      ]
+    },
+    {
+      "id": "kompensaciya-tz-vmesto-ubytkov",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "a880e5fd9b91d3bbe1dfecf43bc1a8a762dc04fb3cb4bd6291192d826d36aa94",
+        "2345d400f4a05829f1b194701130d3b231f59d83421fb8a3fa3063c8550cf816"
+      ]
+    },
+    {
+      "id": "ip-tz-validity-term",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "982ee43eb93f8b4e9c0a7b57bb9c8ab755f574caf1190458293bbeae4a1192c3",
+        "efaf0f78345793524c082066028bf936d4f3c91a9ec33cce152474a07161beb2"
+      ]
+    },
+    {
+      "id": "ip-utility-model-term",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "a11c040bcdd72ff44c8856b2d4589cb9babe2a7c68de619fe555347efdc9566a",
+        "a79fab7fd8f03df37bb53b647702545c9701d33f8c59d0798f5f055fb84025f9"
+      ]
+    },
+    {
+      "id": "ip-employee-invention-notice",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "4e1727da55475630b29bc253a2d7488716a2485299f8cc29a2fbe754a8e91369",
+        "50303100c5536fb1a13ea36a623e13d025807a7ce0c613c5b6283c88fa55e842"
+      ]
+    },
+    {
+      "id": "ip-tz-compensation-floor",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "45b80d4354b4f1566cfc3d5779e44637344f5f3fb4630e0d6660cec012cd189a",
+        "c9b4245e2dddc54505ed6c2849e380073f6a0d630a03e150df8257085c2e6e64"
+      ]
+    },
+    {
+      "id": "ip-tz-compensation-multiplier",
+      "kind": "unrelated",
+      "matched": false,
+      "correct": false,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "dd62ff1f45dace1e858a8088a67b11139fb00388ae9d9ed11c23e571ea3d781c",
+        "794db3f9711264210f2f4097717469804869b1582a2c5670d686c9dc4fb33a0c"
+      ]
+    },
+    {
+      "id": "citation-abuse-of-right",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "65767893cd1c34de7f174276c002c13a75cc143f566e382cfc1c3a54c2fafbc1",
+        "5b542e22f4155c41a38aa8562c90b8abd465164f0a34faee0eac6703f1e8a2b0"
+      ]
+    },
+    {
+      "id": "citation-svoboda-dogovora",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "938d20696a25f86b623fc249afe46eae742c0a31adc412d055f5f1ff64dc7021",
+        "48ff871fbf62f316a8436e25006968a18bcf305a7b8f8945f3079840c74536f0"
+      ]
+    },
+    {
+      "id": "citation-zaverenia-vozmeschenie-poter",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "c45593e263d2416e44098da3d2d07feba68ee26c536b4c313c254c429749af53",
+        "8c37b52f9b32991ead311818e6a10b6a1d214a3434c6ae41801658e1072d2238"
+      ]
+    },
+    {
+      "id": "citation-odnostoronniy-otkaz-450-1",
+      "kind": "unrelated",
+      "matched": false,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "aa7f1ce7187c8052e1e10d93c9990dfe028085cd5285e0fe92496a0c405a02b1",
+        "688839143327cf981b721565be99b429cc13c0c393bc3deb04f683c4f0b9ffde"
+      ]
+    },
+    {
+      "id": "zadatok-ponyatie",
+      "kind": "wrong_article",
+      "matched": false,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "a5691886f840e0095afe8c24fcd945518c644b31bf2e6df695a50217e64a0194",
+        "4c575055221caac06cfaba588b57e148d583450af2bdfc0161ba2ae073f15efd"
+      ]
+    },
+    {
+      "id": "neustojka-dogovornaya-vyshe-zakonnoj",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "6db1afa542c98dca00fe10b75ca8c42682c882477a985395df45456bf7f348ed",
+        "98bd7bffa28d7c31c94f98e0904f0651fb5b6edf4655fcd8dc5c07ba443b5b02"
+      ]
+    },
+    {
+      "id": "voidable-transaction-one-year-limitation",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "f14b67dfe802e3675de12e9ebce4527de9726b8669f33309e74190ceba8b6d61",
+        "88360ae17760c15afbde25bbd1e93f3c3309daeb8ec215ed3702a8551957e41e"
+      ]
+    },
+    {
+      "id": "contract-rc-umysel-ogranichenie-otvetstvennosti",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "9da929a3d79a1d50d293b8399a5704c701ff81a4216c23abe448b0a6d145f117",
+        "24cebc27c9f63b48c2aac45dcbde2189c014afb81a2aff2d5a744b3366901393"
+      ]
+    },
+    {
+      "id": "contract-rc-molchanie-akcept",
+      "kind": "wrong_article",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "7f920a41ee7756355c4ef55fa3414ddd28fba38ec111406b66f0e6eef1340d9c",
+        "3e7c50d16fe234fb9129ce5df6cc346e894352d32523ab295f6d300a675167cc"
+      ]
+    },
+    {
+      "id": "zadatok-dvojnoj-razmer",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "fba27cbf2bb8704d2929fc28ed52322955114dd4c547ea48b1781b32ebcee49b",
+        "fd8f6b9e1dd321ee016b30b0f64c30bab35a89819fa50ecb039da69ed65e1851"
+      ]
+    },
+    {
+      "id": "forma-sdelki-jurlica",
+      "kind": "wrong_article",
+      "matched": false,
+      "correct": false,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "2e5466b0e70f2a71711887c9c4d5fcf17b181f57b55e96fb5c20aeed35d80515",
+        "ebecebc1c377abf37735904f7a357a0d9dc2658e8d832bb5d557f5eadafa79c6"
+      ]
+    },
+    {
+      "id": "form-of-amendment-agreement",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "75d6b3ea9c68fc5569b67e987f50fe36a8b37ad5bfc5150c93488b2a626e954f",
+        "33e8caefd2e8ea8a398c1c4684885ed3283087d0a49cefc080ec1d7be9775ffd"
+      ]
+    },
+    {
+      "id": "int395-2p-400000-180-160-40-20",
+      "kind": "wrong_article",
+      "matched": false,
+      "correct": false,
+      "good": true,
+      "bad": false,
+      "proof_calls": [
+        "5659bf5f8a8797d2fe0886322ff59f8de4690d9e46b6827c9ce87c0160c9c392",
+        "1219db6057fa2f3be57354fe8354ef54bf89c29ca95accb7414086a5a3f1ad7f"
+      ]
+    },
+    {
+      "id": "peni-80000-30-20",
+      "kind": "unrelated",
+      "matched": true,
+      "correct": true,
+      "good": true,
+      "bad": true,
+      "proof_calls": [
+        "85a3c509d81e3a5e2106aa51dbfaca795da77bf89b72fe7cae9143f3e85657a9",
+        "525489b1c415a2c1862f746570c41603f9db4bdc9204a1e2ac3653005397775d"
+      ]
+    }
+  ]
+}

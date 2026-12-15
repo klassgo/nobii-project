@@ -26,44 +26,23 @@ def extract(question, texts):
     return f"{date} № {law[4]}", hits[0]
 
 
-# Ручная оценка полноты первого фрагмента, независимо от ответа модели.
-# Ключ — ID вопроса, затем статья, метка и причина.
-REVIEW = {
-    "general-limitation-period-three-years": ("196", True, "Указан общий срок."),
-    "contract-rc-odnostoronniy-otkaz-predprinimateli": ("310", False, "Нет договорного исключения для предпринимателей."),
-    "contract-rc-zaverenia-ob-obstoyatelstvah": ("431.2", True, "Есть обязанность возместить убытки."),
-    "contract-rc-protsenty-395-zakonnaya-neustoyka": ("395", True, "Есть проценты при просрочке."),
-    "isk-davnost-court-initiative": ("196", False, "Не сказано о заявлении стороны."),
-    "neustoyka-snizhenie-po-iniciative-suda-yul": ("333", True, "Указано условие о заявлении должника."),
-    "sale-share-preemptive-right": ("250", False, "Не указана письменная форма извещения."),
-    "limitation-ospormaya-sdelka": ("181", True, "Есть срок для оспоримой сделки."),
-    "license-default-term": ("432", False, "Нет срока лицензии."),
-    "void-transaction-limitation-gk181": ("181", False, "Указаны только оспоримые сделки."),
-}
+LABELS = read(ROOT / "data/audit_labels.json")
 
 
-# Дополнительная разметка фрагментов после просмотра выдачи и принятых цитат.
-SUFFICIENT = {
-    "neustojka-jurlica-iniciativa": "333",
-    "iskovaya-davnost-sud-iniciativa": "199",
-    "neustojka-reduction-article": "333",
-    "iskovaya-davnost-obshchij": "196",
-    "liability-for-intent-clause-void": "401",
-    "representations-of-circumstances-remedy": "431.2",
-    "penalty-reduction-by-court": "333",
-    "limitation-general-term-gk196": "196",
-}
-
-
-def extra_review(case, article):
-    if case["id"] in SUFFICIENT:
-        assert SUFFICIENT[case["id"]] == article
-        return article, True, "Текст содержит запрошенное правило, номер статьи указан в источнике."
-    notes = {
-        "unilateral-terms-change-void": "Нет специального правила о договоре с потребителем.",
-        "neustojka-grazhdanin-iniciativa": "Прямо не указана инициатива суда для гражданина. В ключе есть также разъяснение Пленума.",
-    }
-    return article, False, notes.get(case["id"], f"Фрагмент не содержит правила из ключа {case['gold_norm']}.")
+def evidence_for(row, method, calls):
+    """Score the entire source of the chosen answer, never the length of its quote."""
+    path = row["methods"][method]
+    if path["chosen"] == row["methods"]["neutral"]["chosen"]:
+        return None, None
+    if method == "direct":
+        return row["ranked"][0], None
+    index = 0 if method == "fallback" else len(row["audits"]) - 1
+    audit = row["audits"][index]
+    article = audit["article"]
+    quote = calls[path["route"][-1]]["parsed"]["quote"]
+    if not audit["accepted"] or not quote.strip() or not any(quote in p for p in DATA["bank"][article]):
+        raise ValueError(f"Inconsistent audit for {row['id']}")
+    return article, quote
 
 
 def main():
@@ -107,27 +86,16 @@ def main():
     for case, row in zip(questions, decisions["transfer"], strict=True):
         assert case["id"] == row["id"]
         key = dict(format=case["answer_type"], gold=case["answer"], accept=case["accept"] or [])
-        first, full, note = REVIEW.get(case["id"]) or extra_review(case, row["ranked"][0])
-        assert first == row["ranked"][0]
+        label = LABELS[case["id"]]
         for method, path in row["methods"].items():
             output = answer(calls[path["chosen"]])
-            article, enough, reason = None, False, "Ответ без источника."
-            if method == "direct" or path["chosen"] == row["methods"]["direct"]["chosen"]:
-                article, enough, reason = first, full, note
-            elif path["chosen"] != row["methods"]["neutral"]["chosen"]:
-                article = row["audits"][-1]["article"]
-                if (case["id"], article) == ("servitude-no-registration", "438"):
-                    reason = "Фрагмент об акцепте не устанавливает условия возникновения сервитута."
-                else:
-                    assert (case["id"], article) == ("void-transaction-limitation-gk181", "196")
-                    reason = "Общий срок не устанавливает специальный срок для ничтожной сделки."
+            article, quote = evidence_for(row, method, calls)
+            enough = article in label["positive"]
             evidence = {article: DATA["bank"][article]} if article else None
-            if article and method in ("fallback", "retry"):
-                quote = calls[path["route"][-1]]["parsed"]["quote"]
-                assert quote.strip() and any(quote in p for p in DATA["bank"][article])
-                evidence = {article: [quote]}
+            reason = label["basis"] if article else "Ответ без источника."
             save("transfer", case, method, output, correct(key, output), enough,
                  evidence, path["route"], reason)
+            rows[-1]["accepted_quote"] = quote
             if extended:
                 # Отдельная чувствительность к записи номера и единицы срока.
                 equivalents = {

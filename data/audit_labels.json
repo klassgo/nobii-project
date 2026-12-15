@@ -1,0 +1,255 @@
+{
+  "general-limitation-period-three-years": {
+    "positive": [
+      "196"
+    ],
+    "basis": "Общий срок и его длительность."
+  },
+  "contract-rc-odnostoronniy-otkaz-predprinimateli": {
+    "positive": [
+      "310/2"
+    ],
+    "basis": "Договорное исключение для предпринимателей с обеих сторон."
+  },
+  "contract-rc-zaverenia-ob-obstoyatelstvah": {
+    "positive": [
+      "431.2"
+    ],
+    "basis": "Убытки при недостоверных заверениях."
+  },
+  "contract-rc-protsenty-395-zakonnaya-neustoyka": {
+    "positive": [
+      "395"
+    ],
+    "basis": "Проценты на долг при просрочке."
+  },
+  "isk-davnost-court-initiative": {
+    "positive": [
+      "199"
+    ],
+    "basis": "Обязательно заявление стороны до решения."
+  },
+  "neustoyka-snizhenie-po-iniciative-suda-yul": {
+    "positive": [
+      "333"
+    ],
+    "basis": "Для предпринимателя нужно заявление должника."
+  },
+  "sale-share-preemptive-right": {
+    "positive": [
+      "250/2"
+    ],
+    "basis": "Письменное извещение о продаже доли."
+  },
+  "limitation-ospormaya-sdelka": {
+    "positive": [
+      "181"
+    ],
+    "basis": "Срок для оспоримой сделки."
+  },
+  "license-default-term": {
+    "positive": [
+      "1235/4"
+    ],
+    "basis": "Срок лицензии по умолчанию."
+  },
+  "void-transaction-limitation-gk181": {
+    "positive": [
+      "181/1"
+    ],
+    "basis": "Последствия ничтожной сделки и трехлетний срок."
+  },
+  "training-data-copyright-no-fair-use": {
+    "positive": [],
+    "basis": "Одного правила об исключительном праве мало для вывода об отсутствии доктрины и всех исключениях."
+  },
+  "unilateral-terms-change-void": {
+    "positive": [],
+    "basis": "Нет специальной нормы о потребителе из ключа."
+  },
+  "contract-rc-uslugi-otkaz-zakazchika": {
+    "positive": [
+      "782/1"
+    ],
+    "basis": "Отказ заказчика при оплате фактических расходов."
+  },
+  "contract-rc-podryad-otkaz-zakazchika-do-sdachi": {
+    "positive": [
+      "717/-"
+    ],
+    "basis": "Отказ до сдачи результата и пропорциональная оплата с оговоркой об убытках."
+  },
+  "ooo-osu-notarial-default": {
+    "positive": [],
+    "basis": "Требуется совместная оценка формы и последствий ее нарушения."
+  },
+  "reshenie-vne-povestki-nichtozhnost": {
+    "positive": [
+      "181.5/-"
+    ],
+    "basis": "Повестка и исключение при участии всех."
+  },
+  "neustojka-jurlica-iniciativa": {
+    "positive": [
+      "333"
+    ],
+    "basis": "Заявление предпринимателя обязательно."
+  },
+  "neustojka-grazhdanin-iniciativa": {
+    "positive": [],
+    "basis": "Нет разъяснения Пленума из ключа."
+  },
+  "iskovaya-davnost-sud-iniciativa": {
+    "positive": [
+      "199"
+    ],
+    "basis": "Суд применяет давность по заявлению стороны."
+  },
+  "moralny-vred-jurlico": {
+    "positive": [],
+    "basis": "Формулировка о гражданине не разрешает прямо вопрос о юридическом лице."
+  },
+  "lease-registration-11-months-no-reg": {
+    "positive": [],
+    "basis": "Нужен переход от здания к нежилому помещению."
+  },
+  "sale-transfer-act-required": {
+    "positive": [
+      "556/1"
+    ],
+    "basis": "Передаточный акт или другой документ."
+  },
+  "servitude-no-registration": {
+    "positive": [],
+    "basis": "Обязанность регистрации сама по себе не устанавливает момент возникновения права."
+  },
+  "construction-warranty-5-years": {
+    "positive": [
+      "755/1"
+    ],
+    "basis": "Возможность увеличить гарантийный срок. Срок обнаружения недостатков не подходит."
+  },
+  "mortgage-survives-sale": {
+    "positive": [
+      "353/1"
+    ],
+    "basis": "Сохранение залога при переходе прав с оговоренными исключениями."
+  },
+  "residential-lease-max-5-years": {
+    "positive": [
+      "683/1"
+    ],
+    "basis": "Максимальный срок найма."
+  },
+  "ai-gov-citation-free-use": {
+    "positive": [
+      "1274/1"
+    ],
+    "basis": "Условия цитирования и реквизиты статьи."
+  },
+  "neustojka-reduction-article": {
+    "positive": [
+      "333"
+    ],
+    "basis": "Полномочие суда при несоразмерности."
+  },
+  "iskovaya-davnost-obshchij": {
+    "positive": [
+      "196"
+    ],
+    "basis": "Указан общий срок."
+  },
+  "prinyatie-nasledstva-srok": {
+    "positive": [
+      "1154/1"
+    ],
+    "basis": "Срок от открытия наследства."
+  },
+  "obyazatelnaya-dolya-razmer": {
+    "positive": [
+      "1149/1"
+    ],
+    "basis": "Нижняя граница обязательной доли."
+  },
+  "public-offer-article-gk": {
+    "positive": [
+      "437/2"
+    ],
+    "basis": "Определение публичной оферты."
+  },
+  "public-contract-article-gk": {
+    "positive": [
+      "426/1"
+    ],
+    "basis": "Определение публичного договора."
+  },
+  "work-contract-essential-terms-deadlines": {
+    "positive": [],
+    "basis": "Сроки названы, но последствия несогласования прямо не указаны."
+  },
+  "liability-for-intent-clause-void": {
+    "positive": [
+      "401"
+    ],
+    "basis": "Умысел и ничтожность заранее заключенного соглашения."
+  },
+  "service-contract-unilateral-refusal-customer": {
+    "positive": [
+      "782/1"
+    ],
+    "basis": "Фактические расходы при отказе заказчика."
+  },
+  "representations-of-circumstances-remedy": {
+    "positive": [
+      "431.2"
+    ],
+    "basis": "Возмещение убытков за недостоверные заверения."
+  },
+  "performance-period-not-specified": {
+    "positive": [],
+    "basis": "Ключ о разумном сроке не совпадает с формулировкой про семь дней после требования в этой редакции."
+  },
+  "penalty-reduction-by-court": {
+    "positive": [
+      "333"
+    ],
+    "basis": "Суд вправе уменьшить неустойку."
+  },
+  "meeting-protocol-mandatory-form-181-2": {
+    "positive": [
+      "181.2/4",
+      "181.2/5"
+    ],
+    "basis": "Вопрос о номере статьи. Подходит любой из двух перечней сведений."
+  },
+  "ooo-osu-notarial-confirmation-art67": {
+    "positive": [
+      "67.1/3"
+    ],
+    "basis": "Правило подтверждения для ООО и исключения."
+  },
+  "contestable-meeting-decision-term": {
+    "positive": [
+      "181.4/5"
+    ],
+    "basis": "Срок оспаривания со дня осведомленности."
+  },
+  "limitation-general-term-gk196": {
+    "positive": [
+      "196"
+    ],
+    "basis": "Правило об общем сроке."
+  },
+  "limitation-start-gk200": {
+    "positive": [
+      "200/1"
+    ],
+    "basis": "Знание о нарушении и надлежащем ответчике."
+  },
+  "interest-unlawful-retention-gk395": {
+    "positive": [
+      "395"
+    ],
+    "basis": "Номер статьи и правило о процентах за просрочку."
+  }
+}
